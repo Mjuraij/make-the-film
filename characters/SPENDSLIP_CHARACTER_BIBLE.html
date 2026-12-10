@@ -5,7 +5,7 @@
   <meta name="generator" content="pandoc" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes" />
   <title>SpendSlip Character Bible</title>
-  <meta name="claude:search" content="A character reference bible for a short advertisement film: identity sheets for three characters with locked appearance tables, portrait photography specs, image-generation prompts, expression-sheet prompts and continuity checklists. Text document with tables and copyable prompt blocks, plus a template for keeping faces consistent across shots.">
+  <meta name="claude:search" content="A character reference bible for a short advertisement film: identity sheets for three characters with locked appearance tables, portrait photography specs, image-generation prompts, expression-sheet and full-body turnaround prompts, and continuity checklists. Text document with tables and copyable prompt blocks, plus a template for keeping faces consistent across shots.">
   <style>
     html {
       color: #1a1a1a;
@@ -183,7 +183,7 @@
 <header id="title-block-header">
 <h1 class="title">SpendSlip Character Bible</h1>
 </header>
-<nav><a href="#faisal-permanent-character-identity-reference">Faisal</a><a href="#faisal-expression-reference-sheet-3--2">Faisal expressions</a><a href="#amina-permanent-character-identity-reference">Amina</a><a href="#amina-expression-reference-sheet-3--2">Amina expressions</a><a href="#faisals-friend-permanent-character-identity-reference">Faisal's Friend</a><a href="#faisals-friend-expression-reference-sheet-3--2">Friend expressions</a><a href="#spendslip-identity-lock-paste-at-the-top-of-every-shot-prompt">Identity Lock</a></nav>
+<nav><a href="#faisal-permanent-character-identity-reference">Faisal</a><a href="#faisal-expression-reference-sheet-3--2">Faisal expressions</a><a href="#faisal-full-body-turnaround-sheet">Faisal turnaround</a><a href="#amina-permanent-character-identity-reference">Amina</a><a href="#amina-expression-reference-sheet-3--2">Amina expressions</a><a href="#faisals-friend-permanent-character-identity-reference">Faisal's Friend</a><a href="#faisals-friend-expression-reference-sheet-3--2">Friend expressions</a><a href="#spendslip-identity-lock-paste-at-the-top-of-every-shot-prompt">Identity Lock</a></nav>
 
 <h1 id="faisal-permanent-character-identity-reference">FAISAL: Permanent
 Character Identity Reference</h1>
@@ -472,6 +472,215 @@ thumbnail size</label></li>
 <p>The script crops each panel to the same 4:5 size, centred, and places
 them on a 3 × 2 grid with thin, even grey gutters. It adds no text or
 labels. Panel order is 1–3 on the top row and 4–6 on the bottom row.</p>
+<h1 id="faisal-full-body-turnaround-sheet">FAISAL: Full-Body Turnaround
+Sheet</h1>
+<p><strong>Identity source:</strong> Faisal's approved anchor portrait
+(<code>faisal_anchor</code>), plus his approved full-body front view
+once it exists (step 1 below). <strong>Setting note:</strong> Faisal is
+a Malayali working professional living in the UAE. His everyday look is
+smart-casual, neat and practical.</p>
+<h2 id="locked-wardrobe-for-this-sheet">Locked wardrobe for this
+sheet</h2>
+<table>
+<thead>
+<tr class="header">
+<th>Item</th>
+<th>Specification</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Top</td>
+<td>Plain navy blue polo shirt (same as the anchor portrait), short
+sleeves, collar flat, top button open, <strong>tucked in neatly</strong>
+or worn untucked; choose once and keep it in every view</td>
+</tr>
+<tr class="even">
+<td>Trousers</td>
+<td>Dark charcoal flat-front chino or formal trousers, slim-straight
+fit, full length, a slight break over the shoes</td>
+</tr>
+<tr class="odd">
+<td>Belt</td>
+<td>Plain dark brown or black leather belt with a simple buckle (only if
+the polo is tucked)</td>
+</tr>
+<tr class="even">
+<td>Shoes</td>
+<td>Simple clean casual sneakers: plain white or off-white leather,
+low-top, minimal stitching</td>
+</tr>
+<tr class="odd">
+<td>Branding</td>
+<td><strong>No logos anywhere</strong>: no polo emblem, no sneaker
+branding, no belt-buckle logo</td>
+</tr>
+<tr class="even">
+<td>Accessories</td>
+<td>None. No watch, no rings, no glasses (unless you add them to his
+main sheet for every shot)</td>
+</tr>
+</tbody>
+</table>
+<h2 id="body-and-posture">Body and posture</h2>
+<ul>
+<li>Average height (about 5'8" / 173 cm) and average build, as in his
+main sheet. About 7.5 heads tall, with realistic proportions: no
+long-legged fashion stretch</li>
+<li>Relaxed natural standing posture, weight even on both feet, feet
+about hip-width apart</li>
+<li>Arms hanging naturally at his sides with hands relaxed and fingers
+loosely curled (not clenched, not in pockets)</li>
+<li>Same posture in every full-body view, so the views line up like a
+real turnaround</li>
+</ul>
+<h2 id="how-to-make-it-without-the-face-and-body-drifting">How to make
+it without the face and body drifting</h2>
+<p>Don't generate the whole sheet in one image. Six figures in one image
+will drift in face, height and clothing. Make each view separately, in
+this order:</p>
+<ol type="1">
+<li><strong>Front full-body first.</strong> Extend the anchor portrait
+downward (outpaint / "expand image" / Midjourney Zoom Out or Pan Down),
+or generate the full body with the anchor as character reference.
+Approve it against the checklist below. <strong>This becomes the body
+anchor</strong> for every other view.</li>
+<li><strong>Three-quarter, then the two profiles, then the
+back.</strong> Generate each from the <strong>face anchor plus the body
+anchor</strong>, with the same camera distance and height.</li>
+<li><strong>Head-and-shoulders:</strong> use the approved anchor
+portrait itself. Don't generate a new one.</li>
+<li>Approve each view, then assemble them with <code>make_grid.py</code>
+(see the end of this sheet).</li>
+</ol>
+<p>Tools:</p>
+<ul>
+<li><strong>ChatGPT / Gemini image editing:</strong> upload the face
+anchor and body anchor together and paste the view prompt.</li>
+<li><strong>Midjourney:</strong>
+<code>--cref &lt;face anchor&gt; --cref &lt;body anchor&gt; --cw 100 --ar 2:3 --style raw</code></li>
+<li><strong>Flux / SDXL:</strong> ControlNet OpenPose (or a mannequin
+turnaround pose sheet) for each angle, plus InstantID / PuLID on the
+face anchor. The pose control keeps his height and stance identical
+across views.</li>
+</ul>
+<h2 id="shared-lock-paste-before-every-view-prompt">Shared lock (paste
+before every view prompt)</h2>
+<pre><code>Full-body photograph of Faisal, the same man as in the attached reference images. Keep him exactly the same person:
+identical face shape and proportions, eyes, nose, lips, eyebrows, medium-brown skin tone, short black hair with the
+subtle left side part and same hairline, full neatly trimmed 8–10 mm black beard and moustache with the same density,
+cheek lines and neckline, average height about 5&#39;8&quot;, average build, realistic 7.5-head proportions.
+Wearing a plain navy blue polo shirt neatly tucked in, a plain dark brown leather belt, dark charcoal flat-front
+trousers and clean plain white low-top leather sneakers, with no logos on any item.
+Relaxed natural standing posture, weight even, feet hip-width apart, arms hanging naturally at his sides.
+Neutral light grey seamless studio background with a soft floor shadow, soft even studio lighting.
+Full-body fashion photography, camera at mid-body height, about 85mm-equivalent from a distance, the whole figure in frame
+from head to shoes with a small margin, the same camera distance and figure size as the other views.
+Photorealistic 4K, realistic fabric texture, natural skin texture, accurate anatomy and hands.
+VIEW:</code></pre>
+<h2 id="view-prompts">View prompts</h2>
+<table>
+<thead>
+<tr class="header">
+<th>#</th>
+<th>View</th>
+<th>Add after <code>VIEW:</code></th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>1</td>
+<td><strong>Front</strong></td>
+<td><code>Facing the camera directly, looking straight into the lens with a neutral relaxed expression.</code></td>
+</tr>
+<tr class="even">
+<td>2</td>
+<td><strong>Left profile</strong></td>
+<td><code>Turned 90 degrees so his LEFT side faces the camera; he looks straight ahead along his own line, not at the camera. His left side part is visible.</code></td>
+</tr>
+<tr class="odd">
+<td>3</td>
+<td><strong>Right profile</strong></td>
+<td><code>Turned 90 degrees so his RIGHT side faces the camera; he looks straight ahead along his own line, not at the camera.</code></td>
+</tr>
+<tr class="even">
+<td>4</td>
+<td><strong>Back</strong></td>
+<td><code>Turned fully away from the camera, showing the back of his head, the tapered hairline at his nape, the back of the polo and trousers, and the heels of the sneakers.</code></td>
+</tr>
+<tr class="odd">
+<td>5</td>
+<td><strong>Three-quarter</strong></td>
+<td><code>Body turned about 45 degrees to camera-left, head turned slightly toward the camera, eyes to the lens, relaxed neutral expression.</code></td>
+</tr>
+<tr class="even">
+<td>6</td>
+<td><strong>Head and shoulders</strong></td>
+<td><em>Use the approved anchor portrait. Don't generate this
+one.</em></td>
+</tr>
+</tbody>
+</table>
+<p><strong>Negative prompt (every view):</strong></p>
+<pre><code>different person, altered face, new face, beautified, airbrushed, skin whitening, younger, older, taller, slimmer,
+muscular, overweight, elongated legs, fashion-model proportions, different hairstyle, different hair part, different beard,
+clean shaven, different shirt colour, untucked shirt, jeans, shorts, blazer, coloured sneakers, branded sneakers, logo,
+text, label, watermark, height chart, hands in pockets, crossed arms, dynamic pose, tilted head, cropped feet,
+cropped head, wide-angle distortion, different background, harsh shadows, mirrored image, extra fingers, deformed hands</code></pre>
+<h2 id="where-turnarounds-usually-go-wrong">Where turnarounds usually go
+wrong</h2>
+<ul>
+<li><strong>Mirrored profiles.</strong> A model often generates one
+profile and flips it for the other side. That flips his <strong>side
+part</strong> too. In the <strong>left</strong> profile the part should
+be visible; in the right profile it's on the far side. Check the part in
+both.</li>
+<li><strong>The beard from the side and back.</strong> The beard must
+keep the same 8–10 mm length, cheek line and <strong>neckline</strong>
+in profile. In the back view, only a hint of beard should show at the
+jaw edges.</li>
+<li><strong>The back of his head.</strong> Short tapered sides and nape,
+the same black and the same length as the front. No sudden longer hair
+at the back.</li>
+<li><strong>Height and scale.</strong> Every full-body view should be
+the same figure height in the frame. Put the views side by side and line
+up head tops and shoe soles. If one view is taller or shorter,
+regenerate it.</li>
+<li><strong>Shoes and logos.</strong> Generators love adding a sneaker
+swoosh or a polo emblem. Reject any view with one.</li>
+<li><strong>Hands.</strong> Count the fingers in every view.</li>
+</ul>
+<h2 id="approve-each-view">Approve each view</h2>
+<p>Compare it with the face anchor and the body anchor side by side:</p>
+<ul class="task-list">
+<li><label><input type="checkbox" />Same face (where visible), skin tone
+and beard length, density and neckline</label></li>
+<li><label><input type="checkbox" />Hair parted on his left, with the
+same hairline and a tapered nape</label></li>
+<li><label><input type="checkbox" />Same height, build and proportions
+as the body anchor</label></li>
+<li><label><input type="checkbox" />Same navy polo (tucked), belt,
+charcoal trousers and white sneakers, with no logos
+anywhere</label></li>
+<li><label><input type="checkbox" />Relaxed stance with arms at his
+sides; the whole figure in frame</label></li>
+<li><label><input type="checkbox" />Same light grey background, light
+direction and soft floor shadow</label></li>
+<li><label><input type="checkbox" />Profiles are not mirror images of
+each other</label></li>
+<li><label><input type="checkbox" />Natural hands with five
+fingers</label></li>
+</ul>
+<h2 id="assembling-the-sheet">Assembling the sheet</h2>
+<p>Name the approved files <code>1_front.png</code>,
+<code>2_left_profile.png</code>, <code>3_right_profile.png</code>,
+<code>4_back.png</code>, <code>5_three_quarter.png</code>,
+<code>6_portrait.png</code> in one folder, then run:</p>
+<pre><code>python3 characters/tools/make_grid.py &lt;folder&gt; faisal_turnaround.png --aspect 2:3 --fit pad</code></pre>
+<p><code>--fit pad</code> keeps every figure whole (no cropped heads or
+shoes) and fills any spare space with each image's own studio grey. The
+portrait panel sits in the same frame size as the full-body views. For a
+single-row turnaround strip, add <code>--cols 6 --rows 1</code>.</p>
 <h1 id="amina-permanent-character-identity-reference">AMINA: Permanent
 Character Identity Reference</h1>
 <p><strong>Production:</strong> SpendSlip (Malayalam cinematic family
