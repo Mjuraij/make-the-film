@@ -25,6 +25,7 @@ SHEETS=(
   locations/petrol-station/PETROL_STATION.md
   scenes/README.md
   scenes/01_SALARY_MORNING.md
+  scenes/01_SALARY_MORNING_VIDEO.md
   scenes/02_THE_PARCEL.md
   scenes/03_LOW_BALANCE.md
   scenes/04_AMINA_NOTICES.md

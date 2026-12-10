@@ -5,7 +5,7 @@ Shot-by-shot references for the scenes with characters. Each scene sheet uses th
 ## Story calendar
 | Scene | Day | Time | Where | What happens |
 |---|---|---|---|---|
-| **01 Salary morning** | 1st of the month | about 7:00 | Bedroom | Faisal wakes, sees "Salary credited", smiles with relief |
+| **01 Salary morning** | 1st of the month | about 7:00 | Bedroom | Faisal wakes, sees "Salary credited", smiles with relief. **Video plan:** `01_SALARY_MORNING_VIDEO.md` (7 s, 9:16, Malayalam line) |
 | **02 The parcel** | Around the 19th | Early evening | Living room (Evening light) | Faisal opens a delivered parcel and browses for more |
 | **03 Low balance** | 20th | Late night (about 23:40) | Living room (Night light) | Faisal checks his balance: confusion, then worry and disbelief |
 | **04 Amina notices** | 20th, moments later | Late night | Living room (Night light) | Amina sits beside him; he looks up from the phone toward her |
@@ -34,6 +34,7 @@ Shot-by-shot references for the scenes with characters. Each scene sheet uses th
 | File | Used in | Shows |
 |---|---|---|
 | `salary_notification.svg` / `.png` | Scene 01, shot 3 | Lock screen, 7:02, "Salary credited: AED 9,500.00" from a generic "Bank" |
+| `salary_notification_anim.mp4` | Scene 01 video | 5 s, 24 fps, 1180 × 2556: the screen is black for 0.5 s, wakes, and the notification eases in at about 1.0 s, then holds |
 | `shopping_app.svg` / `.png` | Scene 02, shot 3 | A generic shopping app with **no text or brand**: search, banner, product tiles (sneaker, watch, bag, perfume) |
 | `low_balance.svg` / `.png` | Scene 03, shot 4 | A generic dark-theme banking app, 23:41: "Available balance AED 312.40", "3% of this month's salary left · 10 days to payday", and the month's spending (online shopping, restaurant, fuel, groceries, card) |
 
