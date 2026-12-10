@@ -5,7 +5,7 @@
   <meta name="generator" content="pandoc" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes" />
   <title>SpendSlip Character Bible</title>
-  <meta name="claude:search" content="A character reference bible for a short advertisement film: identity sheets for three characters with locked appearance tables, portrait photography specs, image-generation prompts and continuity checklists. Text document with tables and copyable prompt blocks, plus a template for keeping faces consistent across shots.">
+  <meta name="claude:search" content="A character reference bible for a short advertisement film: identity sheets for three characters with locked appearance tables, portrait photography specs, image-generation prompts, expression-sheet prompts and continuity checklists. Text document with tables and copyable prompt blocks, plus a template for keeping faces consistent across shots.">
   <style>
     html {
       color: #1a1a1a;
@@ -183,7 +183,7 @@
 <header id="title-block-header">
 <h1 class="title">SpendSlip Character Bible</h1>
 </header>
-<nav><a href="#faisal-permanent-character-identity-reference">Faisal</a><a href="#amina-permanent-character-identity-reference">Amina</a><a href="#faisals-friend-permanent-character-identity-reference">Faisal's Friend</a><a href="#spendslip-identity-lock-paste-at-the-top-of-every-shot-prompt">Identity Lock</a></nav>
+<nav><a href="#faisal-permanent-character-identity-reference">Faisal</a><a href="#faisal-expression-reference-sheet-3--2">Faisal expressions</a><a href="#amina-permanent-character-identity-reference">Amina</a><a href="#amina-expression-reference-sheet-3--2">Amina expressions</a><a href="#faisals-friend-permanent-character-identity-reference">Faisal's Friend</a><a href="#spendslip-identity-lock-paste-at-the-top-of-every-shot-prompt">Identity Lock</a></nav>
 
 <h1 id="faisal-permanent-character-identity-reference">FAISAL: Permanent
 Character Identity Reference</h1>
@@ -364,6 +364,114 @@ not greying)</label></li>
 <li><label><input type="checkbox" />No logos on clothing</label></li>
 <li><label><input type="checkbox" />Shot is not mirrored</label></li>
 </ul>
+<h1 id="faisal-expression-reference-sheet-3--2">FAISAL: Expression
+Reference Sheet (3 × 2)</h1>
+<p><strong>Identity source:</strong> Faisal's approved anchor portrait
+(<code>faisal_anchor</code>). Every panel is an edit of that one face,
+never a new generation.</p>
+<h2 id="how-to-make-it-without-the-face-drifting">How to make it without
+the face drifting</h2>
+<p>Don't generate all six in one image. Models drift when they draw six
+faces at once, and the faces stop matching. Instead:</p>
+<ol type="1">
+<li>Start every panel from <strong>the same anchor image</strong>.</li>
+<li>Change <strong>only the expression</strong>, one panel at a time:
+<ul>
+<li><strong>ChatGPT / Gemini image editing:</strong> upload the anchor
+and paste the panel's edit prompt below.</li>
+<li><strong>Midjourney:</strong>
+<code>--cref &lt;anchor URL&gt; --cw 100 --ar 4:5 --style raw</code>, or
+use Vary (Region) on the face only.</li>
+<li><strong>Flux / SDXL:</strong> img2img from the anchor at low denoise
+(0.35–0.5) plus InstantID / PuLID on the anchor.</li>
+</ul></li>
+<li>Check each result side by side with the anchor (section "Approve
+each panel"). Regenerate any panel that drifts.</li>
+<li>Assemble the six approved panels into the grid with
+<code>characters/tools/make_grid.py</code>. That gives a pixel-perfect
+alignment and keeps any text off the images.</li>
+</ol>
+<h2 id="shared-lock-paste-before-every-panel-prompt">Shared lock (paste
+before every panel prompt)</h2>
+<pre><code>Edit the attached photograph of Faisal. Keep him exactly the same person: identical face shape and proportions,
+eyes, nose, lips, eyebrows, medium-brown skin tone, short black hair with the subtle left side part and same hairline,
+full neatly trimmed 8–10 mm black beard and moustache with the same density and cheek lines, same navy blue plain
+polo shirt with no logos, same head-and-shoulders front-facing framing, same neutral grey studio background,
+same soft cinematic lighting, photorealistic skin texture. Change ONLY his facial expression as follows:</code></pre>
+<h2 id="panel-prompts">Panel prompts</h2>
+<table>
+<thead>
+<tr class="header">
+<th>#</th>
+<th>Expression</th>
+<th>Edit prompt (after the shared lock)</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>1</td>
+<td><strong>Happy</strong>: salary day</td>
+<td><code>A genuine natural smile with teeth slightly showing, bright eyes with smile lines at the corners, eyebrows slightly raised. Joyful and relieved.</code></td>
+</tr>
+<tr class="even">
+<td>2</td>
+<td><strong>Carefree</strong>: casual everyday spending</td>
+<td><code>A relaxed face with a subtle easy closed-mouth smile, soft relaxed eyes, eyebrows neutral. Unbothered and casual.</code></td>
+</tr>
+<tr class="odd">
+<td>3</td>
+<td><strong>Confused</strong></td>
+<td><code>Eyebrows slightly furrowed and drawn together, questioning eyes, lips gently pressed together. Puzzled, trying to work something out.</code></td>
+</tr>
+<tr class="even">
+<td>4</td>
+<td><strong>Shocked</strong>: unexpectedly low bank balance</td>
+<td><code>Eyes widened, eyebrows raised high, mouth slightly open. Sudden surprise and dismay, not cartoonish.</code></td>
+</tr>
+<tr class="odd">
+<td>5</td>
+<td><strong>Thoughtful</strong></td>
+<td><code>Head still facing the camera, eyes looking slightly downward, a subtle forehead crease, lips relaxed and closed. Reflective and considering.</code></td>
+</tr>
+<tr class="even">
+<td>6</td>
+<td><strong>Confident</strong>: after discovering SpendSlip</td>
+<td><code>A relaxed face with a gentle genuine smile, calm steady eyes looking into the camera, shoulders relaxed. Assured and at ease.</code></td>
+</tr>
+</tbody>
+</table>
+<p><strong>Negative prompt (every panel):</strong></p>
+<pre><code>different person, altered face, new face, beautified, airbrushed, skin whitening, younger, older, different hairstyle,
+different hair part, different beard, clean shaven, different shirt, logo, text, label, watermark, exaggerated cartoon
+expression, head turned, tilted head, different background, different lighting, mirrored image</code></pre>
+<h2 id="approve-each-panel">Approve each panel</h2>
+<p>Compare it with the anchor at the same size, side by side:</p>
+<ul class="task-list">
+<li><label><input type="checkbox" />Same face shape, eyes, nose and
+eyebrows (expression aside)</label></li>
+<li><label><input type="checkbox" />Same skin tone, with no
+lightening</label></li>
+<li><label><input type="checkbox" />Same beard length, density and cheek
+lines</label></li>
+<li><label><input type="checkbox" />Hair parted on his left, with the
+same hairline</label></li>
+<li><label><input type="checkbox" />Same navy polo, grey background and
+light direction</label></li>
+<li><label><input type="checkbox" />Head size and position close to the
+anchor's</label></li>
+<li><label><input type="checkbox" />The expression reads clearly at
+thumbnail size</label></li>
+<li><label><input type="checkbox" />Not mirrored</label></li>
+</ul>
+<h2 id="assembling-the-grid">Assembling the grid</h2>
+<p>Name the approved files <code>1_happy.png</code>,
+<code>2_carefree.png</code>, <code>3_confused.png</code>,
+<code>4_shocked.png</code>, <code>5_thoughtful.png</code>,
+<code>6_confident.png</code> and put them in one folder, then run:</p>
+<pre><code>python3 characters/tools/make_grid.py &lt;folder&gt; faisal_expressions.png</code></pre>
+<p>The script crops each panel to the same 4:5 size, centred, and places
+them on a 3 × 2 grid with thin, even grey gutters. It adds no text or
+labels. Panel order is 1–3 on the top row and 4–6 on the bottom row.</p>
 <h1 id="amina-permanent-character-identity-reference">AMINA: Permanent
 Character Identity Reference</h1>
 <p><strong>Production:</strong> SpendSlip (Malayalam cinematic family
@@ -447,8 +555,8 @@ shots anyway, so the asymmetries in her face stay consistent.</p>
 <h2 id="2-reference-wardrobe-master-portrait-only-1">2. Reference
 wardrobe (master portrait only)</h2>
 <ul>
-<li>Simple modest Kerala-style home kurta in <strong>pastel beige or
-light peach</strong> (choose one and keep it in the master)</li>
+<li>Simple modest Kerala-style home kurta in <strong>pastel
+peach</strong> (locked; use this colour in every shot)</li>
 <li>Plain fabric (cotton or cotton-blend), round or simple modest
 neckline, no heavy embroidery</li>
 <li><strong>No logos, no text, no prints</strong></li>
@@ -481,7 +589,7 @@ medium-brown natural skin with warm undertone, soft oval face with gently rounde
 almond-shaped eyes, naturally shaped medium-thick black eyebrows, natural medium-width nose with a soft rounded tip,
 natural lips, realistic facial proportions. Long thick naturally black hair with a neat natural middle part,
 smooth and loose, falling behind her shoulders. Average build.
-Wearing a simple modest pastel beige Kerala-style home kurta, plain cotton fabric, no logos, no prints.
+Wearing a simple modest pastel peach Kerala-style home kurta, plain cotton fabric, no logos, no prints.
 Front-facing head-and-shoulders portrait, looking directly into the camera, natural gentle warm smile,
 caring, intelligent and kind expression. Minimal natural makeup, small plain gold stud earrings.
 Soft cinematic studio lighting, large softbox key light 45 degrees camera-left, gentle fill, subtle rim light on the hair,
@@ -502,8 +610,7 @@ bokeh background, blurry, low resolution</code></pre>
 upscale</li>
 <li>Flux / SDXL: CFG about 3.5 (Flux) or 5–6 (SDXL), 30–40 steps, a
 photographic checkpoint</li>
-<li>To use light peach instead of beige, change only the words "pastel
-beige" in the prompt</li>
+<li>Kurta colour is locked to pastel peach</li>
 </ul>
 <h2 id="5-keeping-amina-the-same-in-every-shot">5. Keeping Amina the
 same in every shot</h2>
@@ -550,6 +657,122 @@ jewellery matches the anchor</label></li>
 <li><label><input type="checkbox" />In shots with Faisal, neither face
 has drifted toward the other</label></li>
 </ul>
+<h1 id="amina-expression-reference-sheet-3--2">AMINA: Expression
+Reference Sheet (3 × 2)</h1>
+<p><strong>Identity source:</strong> Amina's approved anchor portrait
+(<code>amina_anchor</code>). Every panel is an edit of that one face,
+never a new generation. <strong>Wardrobe locked for this sheet:</strong>
+simple <strong>pastel peach</strong> modest Kerala-style home kurta, no
+logos and no prints.</p>
+<h2 id="how-to-make-it-without-the-face-drifting-1">How to make it
+without the face drifting</h2>
+<p>Don't generate all six in one image. Models drift when they draw six
+faces at once, and the faces stop matching. Instead:</p>
+<ol type="1">
+<li>Start every panel from <strong>the same anchor image</strong>.</li>
+<li>Change <strong>only the expression</strong>, one panel at a time:
+<ul>
+<li><strong>ChatGPT / Gemini image editing:</strong> upload the anchor
+and paste the panel's edit prompt below.</li>
+<li><strong>Midjourney:</strong>
+<code>--cref &lt;anchor URL&gt; --cw 100 --ar 4:5 --style raw</code>, or
+use Vary (Region) on the face only.</li>
+<li><strong>Flux / SDXL:</strong> img2img from the anchor at low denoise
+(0.35–0.5) plus InstantID / PuLID on the anchor.</li>
+</ul></li>
+<li>Check each result side by side with the anchor (section "Approve
+each panel"). Regenerate any panel that drifts.</li>
+<li>Assemble the six approved panels with
+<code>characters/tools/make_grid.py</code>.</li>
+</ol>
+<h2 id="shared-lock-paste-before-every-panel-prompt-1">Shared lock
+(paste before every panel prompt)</h2>
+<pre><code>Edit the attached photograph of Amina. Keep her exactly the same person: identical soft oval face shape and
+proportions, eyes, nose, lips, eyebrows, natural medium-brown skin tone, long thick naturally black hair with the
+same centre part, same hairline, falling behind her shoulders, same minimal natural makeup, same small plain gold
+stud earrings, same simple pastel peach Kerala-style home kurta with no logos, same head-and-shoulders front-facing
+framing, same neutral grey studio background, same soft cinematic lighting, natural photorealistic skin texture.
+Change ONLY her facial expression as follows:</code></pre>
+<h2 id="panel-prompts-1">Panel prompts</h2>
+<table>
+<thead>
+<tr class="header">
+<th>#</th>
+<th>Expression</th>
+<th>Edit prompt (after the shared lock)</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>1</td>
+<td><strong>Normal</strong></td>
+<td><code>A relaxed neutral expression, lips softly closed, eyes calm and looking into the camera, eyebrows at rest.</code></td>
+</tr>
+<tr class="even">
+<td>2</td>
+<td><strong>Caring</strong></td>
+<td><code>A gentle loving closed-mouth smile, soft warm eyes, eyebrows relaxed and slightly lifted at the inner corners. Tender and nurturing.</code></td>
+</tr>
+<tr class="odd">
+<td>3</td>
+<td><strong>Curious</strong></td>
+<td><code>Eyebrows slightly raised, eyes bright and interested, lips relaxed with the faintest hint of a smile. Engaged, wanting to know more.</code></td>
+</tr>
+<tr class="even">
+<td>4</td>
+<td><strong>Concerned</strong></td>
+<td><code>Eyebrows slightly furrowed and drawn together, eyes worried but gentle, lips softly pressed. Caring worry, not fear or anger.</code></td>
+</tr>
+<tr class="odd">
+<td>5</td>
+<td><strong>Listening</strong></td>
+<td><code>Attentive, steady eyes looking into the camera, calm face, lips closed, a very slight forward attentiveness. Patient and present.</code></td>
+</tr>
+<tr class="even">
+<td>6</td>
+<td><strong>Happy</strong></td>
+<td><code>A genuine warm smile with teeth slightly showing, eyes crinkling with smile lines, cheeks lifted. Joyful and natural.</code></td>
+</tr>
+</tbody>
+</table>
+<p><strong>Negative prompt (every panel):</strong></p>
+<pre><code>different person, altered face, new face, beautified, airbrushed, heavy makeup, skin whitening, younger, older,
+different hairstyle, side part, hair tied up, hair over shoulders, different earrings, different kurta colour, beige kurta,
+logo, text, label, watermark, exaggerated expression, head turned, tilted head, different background,
+different lighting, mirrored image</code></pre>
+<blockquote>
+<p>Panels 1 and 5 are close, so keep them apart. <strong>Normal</strong>
+is at rest; <strong>Listening</strong> is actively attentive: eyes
+engaged, eyebrows a touch lifted, a slight forward lean. If they look
+identical side by side, push Listening a little further.</p>
+</blockquote>
+<h2 id="approve-each-panel-1">Approve each panel</h2>
+<p>Compare it with the anchor at the same size, side by side:</p>
+<ul class="task-list">
+<li><label><input type="checkbox" />Same face shape, eyes, nose, lips
+and eyebrows (expression aside)</label></li>
+<li><label><input type="checkbox" />Same skin tone, with no
+lightening</label></li>
+<li><label><input type="checkbox" />Hair has a centre part, the same
+hairline and falls behind the shoulders</label></li>
+<li><label><input type="checkbox" />Same earrings and
+makeup</label></li>
+<li><label><input type="checkbox" />Same peach kurta, grey background
+and light direction</label></li>
+<li><label><input type="checkbox" />Head size and position close to the
+anchor's</label></li>
+<li><label><input type="checkbox" />The expression reads clearly at
+thumbnail size, and panels 1 and 5 differ</label></li>
+<li><label><input type="checkbox" />Not mirrored</label></li>
+</ul>
+<h2 id="assembling-the-grid-1">Assembling the grid</h2>
+<p>Name the approved files <code>1_normal.png</code>,
+<code>2_caring.png</code>, <code>3_curious.png</code>,
+<code>4_concerned.png</code>, <code>5_listening.png</code>,
+<code>6_happy.png</code> in one folder, then run:</p>
+<pre><code>python3 characters/tools/make_grid.py &lt;folder&gt; amina_expressions.png</code></pre>
+<p>Panels 1–3 go on the top row and 4–6 on the bottom row, each cropped
+to the same 4:5 size, with even grey gutters and no text.</p>
 <h1 id="faisals-friend-permanent-character-identity-reference">FAISAL'S
 FRIEND: Permanent Character Identity Reference</h1>
 <p><strong>Production:</strong> SpendSlip (Malayalam cinematic

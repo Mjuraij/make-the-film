@@ -25,7 +25,7 @@
 > Small details to keep constant: no visible jewellery except optional small plain gold stud earrings. If earrings are used once, use them in every shot. A centre part has no mirroring problem, but don't mirror shots anyway, so the asymmetries in her face stay consistent.
 
 ## 2. Reference wardrobe (master portrait only)
-- Simple modest Kerala-style home kurta in **pastel beige or light peach** (choose one and keep it in the master)
+- Simple modest Kerala-style home kurta in **pastel peach** (locked; use this colour in every shot)
 - Plain fabric (cotton or cotton-blend), round or simple modest neckline, no heavy embroidery
 - **No logos, no text, no prints**
 
@@ -50,7 +50,7 @@ medium-brown natural skin with warm undertone, soft oval face with gently rounde
 almond-shaped eyes, naturally shaped medium-thick black eyebrows, natural medium-width nose with a soft rounded tip,
 natural lips, realistic facial proportions. Long thick naturally black hair with a neat natural middle part,
 smooth and loose, falling behind her shoulders. Average build.
-Wearing a simple modest pastel beige Kerala-style home kurta, plain cotton fabric, no logos, no prints.
+Wearing a simple modest pastel peach Kerala-style home kurta, plain cotton fabric, no logos, no prints.
 Front-facing head-and-shoulders portrait, looking directly into the camera, natural gentle warm smile,
 caring, intelligent and kind expression. Minimal natural makeup, small plain gold stud earrings.
 Soft cinematic studio lighting, large softbox key light 45 degrees camera-left, gentle fill, subtle rim light on the hair,
@@ -74,7 +74,7 @@ bokeh background, blurry, low resolution
 - Aspect ratio 4:5 (for example 3072×3840) or 3:4
 - Midjourney: add `--ar 4:5 --style raw --stylize 50`, then upscale
 - Flux / SDXL: CFG about 3.5 (Flux) or 5–6 (SDXL), 30–40 steps, a photographic checkpoint
-- To use light peach instead of beige, change only the words "pastel beige" in the prompt
+- Kurta colour is locked to pastel peach
 
 ## 5. Keeping Amina the same in every shot
 1. Generate 8–12 candidates from the master prompt and pick **one** as the canonical face. That image is the identity anchor from then on.
