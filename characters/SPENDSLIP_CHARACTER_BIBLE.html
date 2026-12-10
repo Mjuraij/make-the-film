@@ -5,7 +5,7 @@
   <meta name="generator" content="pandoc" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes" />
   <title>SpendSlip Character Bible</title>
-  <meta name="claude:search" content="A character reference bible for a short advertisement film: identity sheets for three characters with locked appearance tables, portrait photography specs, image-generation prompts, expression-sheet and full-body turnaround prompts, and continuity checklists. Text document with tables and copyable prompt blocks, plus a template for keeping faces consistent across shots.">
+  <meta name="claude:search" content="A character reference bible for a short advertisement film: identity sheets for three characters with locked appearance tables, portrait photography specs, image-generation prompts, expression, turnaround and wardrobe sheets, and continuity checklists. Text document with tables and copyable prompt blocks, plus a template for keeping faces consistent across shots.">
   <style>
     html {
       color: #1a1a1a;
@@ -183,7 +183,7 @@
 <header id="title-block-header">
 <h1 class="title">SpendSlip Character Bible</h1>
 </header>
-<nav><a href="#faisal-permanent-character-identity-reference">Faisal</a><a href="#faisal-expression-reference-sheet-3--2">Faisal expressions</a><a href="#faisal-full-body-turnaround-sheet">Faisal turnaround</a><a href="#amina-permanent-character-identity-reference">Amina</a><a href="#amina-expression-reference-sheet-3--2">Amina expressions</a><a href="#faisals-friend-permanent-character-identity-reference">Faisal's Friend</a><a href="#faisals-friend-expression-reference-sheet-3--2">Friend expressions</a><a href="#spendslip-identity-lock-paste-at-the-top-of-every-shot-prompt">Identity Lock</a></nav>
+<nav><a href="#faisal-permanent-character-identity-reference">Faisal</a><a href="#faisal-expression-reference-sheet-3--2">Faisal expressions</a><a href="#faisal-full-body-turnaround-sheet">Faisal turnaround</a><a href="#faisal-wardrobe-reference-sheet-workplace-outfit">Faisal workplace outfit</a><a href="#amina-permanent-character-identity-reference">Amina</a><a href="#amina-expression-reference-sheet-3--2">Amina expressions</a><a href="#faisals-friend-permanent-character-identity-reference">Faisal's Friend</a><a href="#faisals-friend-expression-reference-sheet-3--2">Friend expressions</a><a href="#spendslip-identity-lock-paste-at-the-top-of-every-shot-prompt">Identity Lock</a></nav>
 
 <h1 id="faisal-permanent-character-identity-reference">FAISAL: Permanent
 Character Identity Reference</h1>
@@ -681,6 +681,204 @@ fingers</label></li>
 shoes) and fills any spare space with each image's own studio grey. The
 portrait panel sits in the same frame size as the full-body views. For a
 single-row turnaround strip, add <code>--cols 6 --rows 1</code>.</p>
+<h1 id="faisal-wardrobe-reference-sheet-workplace-outfit">FAISAL:
+Wardrobe Reference Sheet: Workplace Outfit</h1>
+<p><strong>Identity sources:</strong> Faisal's approved anchor portrait
+(<code>faisal_anchor</code>) and his approved full-body turnaround views
+(<code>FAISAL_TURNAROUND.md</code>). <strong>Rule:</strong> only the
+clothes change. Face, beard, hair, skin tone, height, build and posture
+stay exactly as in his turnaround. <strong>Where it's worn:</strong> his
+workplace scenes. He's an ordinary working professional at a UAE
+hospital or office, neat and practical, not a fashion look.</p>
+<h2 id="locked-workplace-outfit">Locked workplace outfit</h2>
+<table>
+<thead>
+<tr class="header">
+<th>Item</th>
+<th>Specification</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Shirt</td>
+<td>Light blue (soft sky / pale Oxford blue) formal long-sleeve shirt,
+plain solid fabric (cotton poplin or Oxford), regular fit, point collar,
+<strong>top button open, no tie</strong></td>
+</tr>
+<tr class="even">
+<td>Sleeves</td>
+<td>Rolled neatly 2–3 turns to <strong>just below the elbow</strong>,
+both sleeves the same height</td>
+</tr>
+<tr class="odd">
+<td>Tuck</td>
+<td>Neatly tucked in all round, with a smooth waist</td>
+</tr>
+<tr class="even">
+<td>Trousers</td>
+<td>Black formal flat-front trousers, straight fit, full length, a
+slight break over the shoes</td>
+</tr>
+<tr class="odd">
+<td>Belt</td>
+<td>Plain black leather belt, simple silver-tone buckle, no logo</td>
+</tr>
+<tr class="even">
+<td>Shoes</td>
+<td>Simple black leather formal shoes (plain Derby or Oxford), lightly
+polished, black socks</td>
+</tr>
+<tr class="odd">
+<td>Branding</td>
+<td><strong>No logos anywhere</strong>: no shirt emblem, no buckle logo,
+no shoe branding</td>
+</tr>
+<tr class="even">
+<td>Accessories</td>
+<td>None. No watch, no tie, no ID badge (unless the script adds a badge,
+in which case use a blank card with no readable text in every workplace
+shot)</td>
+</tr>
+</tbody>
+</table>
+<h2 id="how-to-make-it-without-faisal-changing">How to make it without
+Faisal changing</h2>
+<p>The safest route is to <strong>change only the clothes on images that
+are already approved</strong>, rather than generating Faisal fresh:</p>
+<table>
+<thead>
+<tr class="header">
+<th>#</th>
+<th>View</th>
+<th>Start from</th>
+<th>Method</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>1</td>
+<td><strong>Full-body front</strong></td>
+<td>Turnaround view 1 (front)</td>
+<td>Clothing edit only. Approve it: this is the <strong>workplace body
+anchor</strong></td>
+</tr>
+<tr class="even">
+<td>2</td>
+<td><strong>Full-body side</strong></td>
+<td>Turnaround view 2 (left profile)</td>
+<td>Clothing edit only</td>
+</tr>
+<tr class="odd">
+<td>3</td>
+<td><strong>Full-body back</strong></td>
+<td>Turnaround view 4 (back)</td>
+<td>Clothing edit only</td>
+</tr>
+<tr class="even">
+<td>4</td>
+<td><strong>Three-quarter</strong></td>
+<td>Turnaround view 5 (three-quarter)</td>
+<td>Clothing edit only</td>
+</tr>
+<tr class="odd">
+<td>5</td>
+<td><strong>Head and shoulders</strong></td>
+<td>The anchor portrait</td>
+<td>Clothing edit only (the navy polo becomes the light blue shirt
+collar)</td>
+</tr>
+<tr class="even">
+<td>6</td>
+<td><strong>Seated office pose</strong></td>
+<td>New pose from the face anchor + workplace body anchor</td>
+<td>Pose generation (see below)</td>
+</tr>
+</tbody>
+</table>
+<p>Because views 1–5 start from approved images, his face, body and
+stance are already correct. The model only redraws the fabric.</p>
+<p>Tools:</p>
+<ul>
+<li><strong>ChatGPT / Gemini image editing:</strong> upload the source
+view and the prompt; say "change only the clothing".</li>
+<li><strong>Midjourney:</strong> Vary (Region) over the clothing only,
+leaving the head and hands unselected.</li>
+<li><strong>Flux / SDXL:</strong> inpaint with a mask over the clothing
+only (neck down to the shoes, excluding hands), plus InstantID / PuLID
+on the face anchor for view 6.</li>
+</ul>
+<h2 id="clothing-edit-prompt-views-15">Clothing-edit prompt (views
+1–5)</h2>
+<pre><code>Edit the attached photograph of Faisal. Change ONLY his clothing. Keep his face, beard, hair, skin tone, body shape,
+height, pose, hands, camera angle, framing, background and lighting exactly as they are.
+New clothing: a plain light blue formal long-sleeve shirt with a point collar, top button open, no tie, sleeves
+neatly rolled two to three turns to just below the elbow, shirt neatly tucked into plain black flat-front formal trousers,
+a plain black leather belt with a simple silver-tone buckle, and simple black leather formal shoes with black socks.
+No logos on any item. Realistic cotton fabric texture with natural creases at the elbows and waist.
+Ordinary, neat UAE office/hospital working professional look. Photorealistic.</code></pre>
+<h2 id="seated-office-pose-prompt-view-6">Seated office pose prompt
+(view 6)</h2>
+<pre><code>Full-body photograph of Faisal, the same man as in the attached reference images: identical face, medium-brown skin,
+short black hair with a subtle left side part, full neatly trimmed 8–10 mm black beard and moustache, average build.
+Wearing exactly the workplace outfit in the attached full-body reference: plain light blue long-sleeve shirt, sleeves
+rolled just below the elbow, top button open, no tie, tucked into black formal trousers with a plain black leather belt,
+black leather formal shoes, no logos.
+He sits on a simple black office chair, facing camera at a slight three-quarter angle, upright but relaxed, both feet flat
+on the floor, forearms resting lightly on his thighs, hands loosely together, looking toward the camera with a
+neutral relaxed expression. Whole figure and chair in frame.
+Neutral light grey seamless studio background with a soft floor shadow, soft natural studio lighting,
+eye-level camera, photorealistic, realistic fabric texture, accurate anatomy and hands.</code></pre>
+<p><strong>Negative prompt (every view):</strong></p>
+<pre><code>different person, altered face, new face, beautified, airbrushed, skin whitening, younger, older, taller, slimmer,
+different hairstyle, different beard, clean shaven, tie, blazer, suit jacket, vest, navy polo, patterned shirt, white shirt,
+dark blue shirt, short sleeves, sleeves rolled above the elbow, unbuttoned shirt, untucked shirt, grey trousers, jeans,
+brown shoes, sneakers, logo, text, label, watermark, readable ID badge, lanyard, watch, hands in pockets,
+different background, harsh shadows, mirrored image, extra fingers, deformed hands, cropped feet</code></pre>
+<h2 id="where-wardrobe-sheets-usually-go-wrong">Where wardrobe sheets
+usually go wrong</h2>
+<ul>
+<li><strong>Shirt colour drift.</strong> Light blue slides toward white
+under bright light or toward darker blue in shadow. Compare all six
+views side by side; they must be the same blue.</li>
+<li><strong>Sleeve height.</strong> Rolled sleeves drift between views:
+one at the elbow, one at mid-forearm. Both sleeves sit just below the
+elbow in every view.</li>
+<li><strong>The edit leaking into the face.</strong> Image editors
+sometimes redraw the face along with the clothes. Compare every face
+with the anchor; if it has changed at all, redo the edit with the face
+excluded.</li>
+<li><strong>Back view:</strong> the shirt yoke and tuck should be
+smooth, with no logo tag at the collar.</li>
+<li><strong>Seated pose:</strong> sitting compresses the body. Check
+that his legs and torso are still in proportion, his trousers ride up
+naturally to show black socks, and the chair is plain and
+unbranded.</li>
+</ul>
+<h2 id="approve-each-view-1">Approve each view</h2>
+<ul class="task-list">
+<li><label><input type="checkbox" />Face, beard, hair and skin tone
+identical to the anchor</label></li>
+<li><label><input type="checkbox" />Height, build and posture identical
+to the matching turnaround view</label></li>
+<li><label><input type="checkbox" />Same light blue shirt in every view,
+top button open, no tie</label></li>
+<li><label><input type="checkbox" />Both sleeves rolled just below the
+elbow</label></li>
+<li><label><input type="checkbox" />Shirt tucked; black belt, trousers
+and shoes</label></li>
+<li><label><input type="checkbox" />No logos, badges or
+accessories</label></li>
+<li><label><input type="checkbox" />Same light grey background and
+lighting as the turnaround</label></li>
+<li><label><input type="checkbox" />Natural hands with five fingers; not
+mirrored</label></li>
+</ul>
+<h2 id="assembling-the-sheet-1">Assembling the sheet</h2>
+<p>Name the approved files <code>1_front.png</code>,
+<code>2_side.png</code>, <code>3_back.png</code>,
+<code>4_three_quarter.png</code>, <code>5_portrait.png</code>,
+<code>6_seated.png</code> in one folder, then run:</p>
+<pre><code>python3 characters/tools/make_grid.py &lt;folder&gt; faisal_wardrobe_work.png --aspect 2:3 --fit pad</code></pre>
 <h1 id="amina-permanent-character-identity-reference">AMINA: Permanent
 Character Identity Reference</h1>
 <p><strong>Production:</strong> SpendSlip (Malayalam cinematic family
