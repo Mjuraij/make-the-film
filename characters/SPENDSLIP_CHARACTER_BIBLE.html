@@ -1,0 +1,831 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="" xml:lang="">
+<head>
+  <meta charset="utf-8" />
+  <meta name="generator" content="pandoc" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes" />
+  <title>SpendSlip Character Bible</title>
+  <style>
+    html {
+      color: #1a1a1a;
+      background-color: #fdfdfd;
+    }
+    body {
+      margin: 0 auto;
+      max-width: 36em;
+      padding-left: 50px;
+      padding-right: 50px;
+      padding-top: 50px;
+      padding-bottom: 50px;
+      hyphens: auto;
+      overflow-wrap: break-word;
+      text-rendering: optimizeLegibility;
+      font-kerning: normal;
+    }
+    @media (max-width: 600px) {
+      body {
+        font-size: 0.9em;
+        padding: 12px;
+      }
+      h1 {
+        font-size: 1.8em;
+      }
+    }
+    @media print {
+      html {
+        background-color: white;
+      }
+      body {
+        background-color: transparent;
+        color: black;
+        font-size: 12pt;
+      }
+      p, h2, h3 {
+        orphans: 3;
+        widows: 3;
+      }
+      h2, h3, h4 {
+        page-break-after: avoid;
+      }
+    }
+    p {
+      margin: 1em 0;
+    }
+    a {
+      color: #1a1a1a;
+    }
+    a:visited {
+      color: #1a1a1a;
+    }
+    img {
+      max-width: 100%;
+    }
+    h1, h2, h3, h4, h5, h6 {
+      margin-top: 1.4em;
+    }
+    h5, h6 {
+      font-size: 1em;
+      font-style: italic;
+    }
+    h6 {
+      font-weight: normal;
+    }
+    ol, ul {
+      padding-left: 1.7em;
+      margin-top: 1em;
+    }
+    li > ol, li > ul {
+      margin-top: 0;
+    }
+    blockquote {
+      margin: 1em 0 1em 1.7em;
+      padding-left: 1em;
+      border-left: 2px solid #e6e6e6;
+      color: #606060;
+    }
+    code {
+      font-family: Menlo, Monaco, Consolas, 'Lucida Console', monospace;
+      font-size: 85%;
+      margin: 0;
+      hyphens: manual;
+    }
+    pre {
+      margin: 1em 0;
+      overflow: auto;
+    }
+    pre code {
+      padding: 0;
+      overflow: visible;
+      overflow-wrap: normal;
+    }
+    .sourceCode {
+     background-color: transparent;
+     overflow: visible;
+    }
+    hr {
+      background-color: #1a1a1a;
+      border: none;
+      height: 1px;
+      margin: 1em 0;
+    }
+    table {
+      margin: 1em 0;
+      border-collapse: collapse;
+      width: 100%;
+      overflow-x: auto;
+      display: block;
+      font-variant-numeric: lining-nums tabular-nums;
+    }
+    table caption {
+      margin-bottom: 0.75em;
+    }
+    tbody {
+      margin-top: 0.5em;
+      border-top: 1px solid #1a1a1a;
+      border-bottom: 1px solid #1a1a1a;
+    }
+    th {
+      border-top: 1px solid #1a1a1a;
+      padding: 0.25em 0.5em 0.25em 0.5em;
+    }
+    td {
+      padding: 0.125em 0.5em 0.25em 0.5em;
+    }
+    header {
+      margin-bottom: 4em;
+      text-align: center;
+    }
+    #TOC li {
+      list-style: none;
+    }
+    #TOC ul {
+      padding-left: 1.3em;
+    }
+    #TOC > ul {
+      padding-left: 0;
+    }
+    #TOC a:not(:hover) {
+      text-decoration: none;
+    }
+    code{white-space: pre-wrap;}
+    span.smallcaps{font-variant: small-caps;}
+    div.columns{display: flex; gap: min(4vw, 1.5em);}
+    div.column{flex: auto; overflow-x: auto;}
+    div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+    /* The extra [class] is a hack that increases specificity enough to
+       override a similar rule in reveal.js */
+    ul.task-list[class]{list-style: none;}
+    ul.task-list li input[type="checkbox"] {
+      font-size: inherit;
+      width: 0.8em;
+      margin: 0 0.8em 0.2em -1.6em;
+      vertical-align: middle;
+    }
+    .display.math{display: block; text-align: center; margin: 0.5rem auto;}
+  </style>
+  <style>
+  body{font-family:system-ui,-apple-system,"Segoe UI",sans-serif;max-width:980px;margin:0 auto;padding:32px 24px;color:#1d2330;background:#f6f5f2;line-height:1.55}
+  h1{font-size:1.6rem;border-top:3px solid #1d2330;padding-top:28px;margin-top:56px}
+  h1:first-of-type{border:none;margin-top:0;padding-top:0}
+  h2{font-size:1.15rem;margin-top:28px;color:#3a4660}
+  table{border-collapse:collapse;width:100%;margin:12px 0;background:#fff;font-size:.93rem}
+  th,td{border:1px solid #d9d6cf;padding:7px 10px;text-align:left;vertical-align:top}
+  th{background:#ece9e2}
+  pre{background:#1d2330;color:#e8e6df;padding:14px;border-radius:6px;white-space:pre-wrap;font-size:.85rem}
+  code{font-size:.88em}
+  blockquote{margin:12px 0;padding:8px 14px;background:#fff6e0;border-left:4px solid #e0a930}
+  nav{background:#fff;border:1px solid #d9d6cf;padding:12px 18px;border-radius:6px}
+  nav a{margin-right:18px;color:#3a4660;font-weight:600}
+  </style>
+</head>
+<body>
+<header id="title-block-header">
+<h1 class="title">SpendSlip Character Bible</h1>
+</header>
+<nav><a href="#faisal-permanent-character-identity-reference">Faisal</a><a href="#amina-permanent-character-identity-reference">Amina</a><a href="#faisals-friend-permanent-character-identity-reference">Faisal's Friend</a><a href="#spendslip-identity-lock-paste-at-the-top-of-every-shot-prompt">Identity Lock</a></nav>
+
+<h1 id="faisal-permanent-character-identity-reference">FAISAL: Permanent
+Character Identity Reference</h1>
+<p><strong>Production:</strong> SpendSlip (Malayalam cinematic
+advertisement) <strong>Status:</strong> LOCKED. Every shot of Faisal
+must match this sheet. Change nothing listed under "Locked
+identity".</p>
+<hr />
+<h2 id="1-locked-identity-never-changes">1. Locked identity (never
+changes)</h2>
+<table>
+<thead>
+<tr class="header">
+<th>Attribute</th>
+<th>Specification</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Name</td>
+<td>Faisal</td>
+</tr>
+<tr class="even">
+<td>Age</td>
+<td>31</td>
+</tr>
+<tr class="odd">
+<td>Ethnicity</td>
+<td>South Indian Malayali man (Kerala)</td>
+</tr>
+<tr class="even">
+<td>Skin tone</td>
+<td>Natural medium-brown Kerala skin, warm undertone, even with natural
+variation. Not lightened, not darkened, not shiny</td>
+</tr>
+<tr class="odd">
+<td>Face shape</td>
+<td>Oval, naturally defined jawline (not chiselled or exaggerated)</td>
+</tr>
+<tr class="even">
+<td>Eyes</td>
+<td>Expressive dark brown, almond-shaped, natural lids, kind and
+attentive look</td>
+</tr>
+<tr class="odd">
+<td>Eyebrows</td>
+<td>Medium-thick, black, natural shape, softly arched, not groomed
+thin</td>
+</tr>
+<tr class="even">
+<td>Nose</td>
+<td>Natural South Indian nose, medium width, straight bridge, realistic
+proportions</td>
+</tr>
+<tr class="odd">
+<td>Hair</td>
+<td>Short black hair, neat, subtle <strong>left</strong> side part,
+short tapered sides, slight natural volume on top</td>
+</tr>
+<tr class="even">
+<td>Beard</td>
+<td>Full but neatly trimmed black beard, about 8–10 mm. Moustache
+connects naturally to the beard. Clean, defined cheek lines and a neat
+neckline</td>
+</tr>
+<tr class="odd">
+<td>Build</td>
+<td>Average height (about 5'8" / 173 cm), average build, realistic
+proportions, not muscular, not heavy</td>
+</tr>
+<tr class="even">
+<td>Personality read</td>
+<td>Friendly, intelligent, approachable. Slightly serious but warm</td>
+</tr>
+</tbody>
+</table>
+<blockquote>
+<p>Side part direction: <strong>left</strong> (his left). Mirroring a
+shot flips the part, so never mirror Faisal's shots.</p>
+</blockquote>
+<h2 id="2-reference-wardrobe-master-portrait-only">2. Reference wardrobe
+(master portrait only)</h2>
+<ul>
+<li>Navy blue plain polo shirt, solid colour, <strong>no logos, no text,
+no patterns</strong></li>
+<li>Collar lying flat, top button open</li>
+</ul>
+<h2 id="3-master-portrait-photography-spec">3. Master portrait:
+photography spec</h2>
+<ul>
+<li>Front-facing head-and-shoulders, centred, eyes on the upper
+third</li>
+<li>Looking straight into the lens, neutral relaxed expression with a
+hint of warmth (lips closed, no smile showing teeth)</li>
+<li>Both ears visible, hair not covering the ears</li>
+<li>85mm lens look, f/4 to f/5.6 so the whole face is sharp, camera at
+eye level</li>
+<li>Soft studio key at 45° camera-left through a large softbox, fill at
+about 1:2, subtle hair/rim light</li>
+<li>Plain neutral mid-grey seamless background (about #808080), no
+gradient vignetting</li>
+<li>Natural skin texture and visible pores, no beauty retouching, no
+plastic smoothing</li>
+<li>Output 4K (3840 px on the long side), portrait 4:5 or 3:4</li>
+</ul>
+<hr />
+<h2 id="4-generation-prompt-photorealistic-image-models">4. Generation
+prompt (photorealistic image models)</h2>
+<p><strong>Positive prompt</strong></p>
+<pre><code>Photorealistic professional studio headshot of FAISAL, a 31-year-old South Indian Malayali man from Kerala,
+natural medium-brown skin with warm undertone, oval face with a naturally defined jawline, expressive dark brown
+almond-shaped eyes, medium-thick natural black eyebrows, natural medium-width nose with straight bridge,
+realistic facial proportions. Short neat black hair with a subtle left side part, tapered sides.
+Full but neatly trimmed black beard and moustache, naturally connected, clean cheek lines, neat neckline.
+Average build. Wearing a plain navy blue polo shirt with no logos.
+Front-facing head-and-shoulders portrait, looking directly into the camera, neutral relaxed expression,
+friendly, intelligent, approachable, slightly serious but warm. Both ears visible.
+Soft cinematic studio lighting, large softbox key light 45 degrees camera-left, gentle fill, subtle rim light,
+plain neutral grey seamless background. Shot on 85mm lens at f/5.6, eye level, sharp focus across the face,
+natural skin texture with realistic pores, fine beard hair detail, true-to-life colour, 4K, ultra-detailed,
+professional character reference photograph.</code></pre>
+<p><strong>Negative prompt</strong></p>
+<pre><code>smiling with teeth, tilted head, profile, three-quarter view, sunglasses, hat, logo, text, watermark,
+patterned shirt, airbrushed skin, plastic skin, beauty filter, skin whitening, overly fair skin, oversaturated,
+cartoon, illustration, 3d render, CGI, anime, painting, deformed, asymmetrical eyes, extra fingers,
+long hair, messy hair, stubble only, clean shaven, goatee only, patchy beard, bodybuilder, overweight,
+dramatic harsh shadows, coloured background, gradient background, bokeh background, blurry, low resolution</code></pre>
+<p><strong>Suggested settings</strong></p>
+<ul>
+<li>Aspect ratio 4:5 (for example 3072×3840) or 3:4</li>
+<li>Midjourney: add <code>--ar 4:5 --style raw --stylize 50</code>, then
+upscale</li>
+<li>Flux / SDXL: CFG about 3.5 (Flux) or 5–6 (SDXL), 30–40 steps, a
+photographic checkpoint</li>
+</ul>
+<h2 id="5-keeping-faisal-the-same-in-every-shot">5. Keeping Faisal the
+same in every shot</h2>
+<ol type="1">
+<li>Generate 8–12 candidates from the master prompt and pick
+<strong>one</strong> as the canonical face. That image is the identity
+anchor from then on.</li>
+<li>Build a turnaround from the anchor: front, 3/4 left, 3/4 right,
+profile left, profile right. Keep the same lighting and background.</li>
+<li>Lock the identity for every scene shot using the anchor plus the
+turnaround:
+<ul>
+<li>Midjourney: <code>--cref &lt;anchor URL&gt; --cw 100</code> for the
+face and hair, <code>--cw 0</code> when only the face should carry over
+(a wardrobe change)</li>
+<li>SDXL / Flux: IP-Adapter FaceID or InstantID / PuLID on the anchor,
+or train a character LoRA on 15–25 approved images (trigger word
+<code>faisal_spendslip</code>)</li>
+<li>Video (Kling, Runway, Veo and similar): image-to-video from a still
+that already passes the checklist below</li>
+</ul></li>
+<li>Change only wardrobe, setting, lighting mood and expression per
+scene. Keep the locked identity text from section 1 word for word in
+every prompt.</li>
+</ol>
+<h2 id="6-continuity-checklist-check-every-shot">6. Continuity checklist
+(check every shot)</h2>
+<ul class="task-list">
+<li><label><input type="checkbox" />Skin tone matches the anchor
+(compare side by side, not from memory)</label></li>
+<li><label><input type="checkbox" />Beard length, density and cheek line
+match. No stubble or overgrown look</label></li>
+<li><label><input type="checkbox" />Moustache connects to the
+beard</label></li>
+<li><label><input type="checkbox" />Hair is short and parted on his
+left</label></li>
+<li><label><input type="checkbox" />Eye colour is dark brown, eyebrows
+the same thickness</label></li>
+<li><label><input type="checkbox" />Nose and jawline match the
+anchor</label></li>
+<li><label><input type="checkbox" />Apparent age stays 31 (not younger,
+not greying)</label></li>
+<li><label><input type="checkbox" />Build stays average</label></li>
+<li><label><input type="checkbox" />No logos on clothing</label></li>
+<li><label><input type="checkbox" />Shot is not mirrored</label></li>
+</ul>
+<h1 id="amina-permanent-character-identity-reference">AMINA: Permanent
+Character Identity Reference</h1>
+<p><strong>Production:</strong> SpendSlip (Malayalam cinematic family
+advertisement) <strong>Status:</strong> LOCKED. Every shot of Amina must
+match this sheet. Change nothing listed under "Locked identity".</p>
+<hr />
+<h2 id="1-locked-identity-never-changes-1">1. Locked identity (never
+changes)</h2>
+<table>
+<thead>
+<tr class="header">
+<th>Attribute</th>
+<th>Specification</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Name</td>
+<td>Amina</td>
+</tr>
+<tr class="even">
+<td>Age</td>
+<td>28</td>
+</tr>
+<tr class="odd">
+<td>Ethnicity</td>
+<td>Natural South Indian Malayali woman (Kerala)</td>
+</tr>
+<tr class="even">
+<td>Skin tone</td>
+<td>Medium-brown natural Kerala skin, warm undertone, natural variation.
+Not lightened, not darkened, no glossy or "glass skin" finish</td>
+</tr>
+<tr class="odd">
+<td>Face shape</td>
+<td>Soft oval face, gently rounded cheeks, soft natural jawline</td>
+</tr>
+<tr class="even">
+<td>Eyes</td>
+<td>Expressive dark brown, almond-shaped, warm and attentive. Natural
+lashes, at most a thin line of kajal</td>
+</tr>
+<tr class="odd">
+<td>Eyebrows</td>
+<td>Naturally shaped, medium thickness, black, softly arched, not
+over-plucked</td>
+</tr>
+<tr class="even">
+<td>Nose</td>
+<td>Natural South Indian nose, medium width, soft rounded tip, realistic
+proportions. No nose ring</td>
+</tr>
+<tr class="odd">
+<td>Lips</td>
+<td>Natural medium-full lips, natural colour (no bold lipstick)</td>
+</tr>
+<tr class="even">
+<td>Hair</td>
+<td>Long, thick, naturally black, straight to gently wavy, reaching
+mid-back. <strong>Natural centre (middle) part.</strong> Neat and
+smooth, worn loose and falling <strong>behind the shoulders</strong> in
+the master portrait</td>
+</tr>
+<tr class="odd">
+<td>Build</td>
+<td>Average height (about 5'3" / 160 cm), average build, natural
+proportions</td>
+</tr>
+<tr class="even">
+<td>Personality read</td>
+<td>Gentle, caring, intelligent and warm</td>
+</tr>
+</tbody>
+</table>
+<blockquote>
+<p>Small details to keep constant: no visible jewellery except optional
+small plain gold stud earrings. If earrings are used once, use them in
+every shot. A centre part has no mirroring problem, but don't mirror
+shots anyway, so the asymmetries in her face stay consistent.</p>
+</blockquote>
+<h2 id="2-reference-wardrobe-master-portrait-only-1">2. Reference
+wardrobe (master portrait only)</h2>
+<ul>
+<li>Simple modest Kerala-style home kurta in <strong>pastel beige or
+light peach</strong> (choose one and keep it in the master)</li>
+<li>Plain fabric (cotton or cotton-blend), round or simple modest
+neckline, no heavy embroidery</li>
+<li><strong>No logos, no text, no prints</strong></li>
+</ul>
+<h2 id="3-master-portrait-photography-spec-1">3. Master portrait:
+photography spec</h2>
+<ul>
+<li>Front-facing head-and-shoulders, centred, eyes on the upper
+third</li>
+<li>Looking straight into the lens with a natural gentle smile (lips
+softly parted or closed, only a hint of teeth at most). Warmth reads in
+the eyes</li>
+<li>85mm lens look, f/4 to f/5.6 so the whole face is sharp, camera at
+eye level</li>
+<li>Soft studio key at 45° camera-left through a large softbox, gentle
+fill at about 1:2, subtle rim light to separate her dark hair from the
+background</li>
+<li>Plain neutral mid-grey seamless background (about #808080), no
+gradient vignetting</li>
+<li>Realistic skin texture with visible pores, minimal natural makeup,
+no beauty retouching</li>
+<li>Output 4K (3840 px on the long side), portrait 4:5 or 3:4</li>
+</ul>
+<hr />
+<h2 id="4-generation-prompt-photorealistic-image-models-1">4. Generation
+prompt (photorealistic image models)</h2>
+<p><strong>Positive prompt</strong></p>
+<pre><code>Photorealistic professional studio portrait of AMINA, a 28-year-old natural South Indian Malayali woman from Kerala,
+medium-brown natural skin with warm undertone, soft oval face with gently rounded cheeks, expressive dark brown
+almond-shaped eyes, naturally shaped medium-thick black eyebrows, natural medium-width nose with a soft rounded tip,
+natural lips, realistic facial proportions. Long thick naturally black hair with a neat natural middle part,
+smooth and loose, falling behind her shoulders. Average build.
+Wearing a simple modest pastel beige Kerala-style home kurta, plain cotton fabric, no logos, no prints.
+Front-facing head-and-shoulders portrait, looking directly into the camera, natural gentle warm smile,
+caring, intelligent and kind expression. Minimal natural makeup, small plain gold stud earrings.
+Soft cinematic studio lighting, large softbox key light 45 degrees camera-left, gentle fill, subtle rim light on the hair,
+plain neutral grey seamless background. Shot on 85mm lens at f/5.6, eye level, sharp focus across the face,
+realistic skin texture with natural pores, fine hair detail, true-to-life colour, 4K, ultra-detailed,
+professional character reference photograph.</code></pre>
+<p><strong>Negative prompt</strong></p>
+<pre><code>broad toothy grin, laughing, tilted head, profile, three-quarter view, heavy makeup, bold lipstick, false eyelashes,
+nose ring, heavy jewellery, bindi, logo, text, watermark, printed fabric, heavy embroidery, sari, western clothing,
+airbrushed skin, plastic skin, beauty filter, skin whitening, overly fair skin, oversaturated, cartoon, illustration,
+3d render, CGI, anime, painting, deformed, asymmetrical eyes, side part, short hair, bun, braid, curly frizzy hair,
+dyed hair, hair covering face, dramatic harsh shadows, coloured background, gradient background,
+bokeh background, blurry, low resolution</code></pre>
+<p><strong>Suggested settings</strong></p>
+<ul>
+<li>Aspect ratio 4:5 (for example 3072×3840) or 3:4</li>
+<li>Midjourney: add <code>--ar 4:5 --style raw --stylize 50</code>, then
+upscale</li>
+<li>Flux / SDXL: CFG about 3.5 (Flux) or 5–6 (SDXL), 30–40 steps, a
+photographic checkpoint</li>
+<li>To use light peach instead of beige, change only the words "pastel
+beige" in the prompt</li>
+</ul>
+<h2 id="5-keeping-amina-the-same-in-every-shot">5. Keeping Amina the
+same in every shot</h2>
+<ol type="1">
+<li>Generate 8–12 candidates from the master prompt and pick
+<strong>one</strong> as the canonical face. That image is the identity
+anchor from then on.</li>
+<li>Build a turnaround from the anchor: front, 3/4 left, 3/4 right,
+profile left, profile right. Keep the same lighting and background.</li>
+<li>Lock the identity for every scene shot using the anchor plus the
+turnaround:
+<ul>
+<li>Midjourney: <code>--cref &lt;anchor URL&gt; --cw 100</code> for the
+face and hair, <code>--cw 0</code> when only the face should carry over
+(a wardrobe change)</li>
+<li>SDXL / Flux: IP-Adapter FaceID or InstantID / PuLID on the anchor,
+or train a character LoRA on 15–25 approved images (trigger word
+<code>amina_spendslip</code>)</li>
+<li>Video (Kling, Runway, Veo and similar): image-to-video from a still
+that already passes the checklist below</li>
+</ul></li>
+<li>Change only wardrobe, setting, lighting mood and expression per
+scene. Keep the locked identity text from section 1 word for word in
+every prompt.</li>
+<li><strong>Two-shots with Faisal:</strong> reference both anchors and
+give their relative height (Faisal about 5'8", Amina about 5'3"). Check
+each face separately against its own checklist, because models tend to
+blend two faces into one.</li>
+</ol>
+<h2 id="6-continuity-checklist-check-every-shot-1">6. Continuity
+checklist (check every shot)</h2>
+<ul class="task-list">
+<li><label><input type="checkbox" />Skin tone matches the anchor
+(compare side by side, not from memory)</label></li>
+<li><label><input type="checkbox" />Face shape, eyes, eyebrows and nose
+match the anchor</label></li>
+<li><label><input type="checkbox" />Hair is long, thick and black with a
+centre part (unless a scene deliberately ties it up)</label></li>
+<li><label><input type="checkbox" />Apparent age stays 28</label></li>
+<li><label><input type="checkbox" />Build stays average</label></li>
+<li><label><input type="checkbox" />Makeup stays minimal and natural;
+jewellery matches the anchor</label></li>
+<li><label><input type="checkbox" />No logos on clothing</label></li>
+<li><label><input type="checkbox" />In shots with Faisal, neither face
+has drifted toward the other</label></li>
+</ul>
+<h1 id="faisals-friend-permanent-character-identity-reference">FAISAL'S
+FRIEND: Permanent Character Identity Reference</h1>
+<p><strong>Production:</strong> SpendSlip (Malayalam cinematic
+advertisement) <strong>Scenes:</strong> Workplace cafeteria
+<strong>Status:</strong> LOCKED. Every cafeteria shot must match this
+sheet.</p>
+<blockquote>
+<p>Working name: <strong>"Faisal's Friend"</strong>. If you give him a
+name later, use it as the LoRA/trigger word too (for example
+<code>rahul_spendslip</code>) and keep everything else.</p>
+</blockquote>
+<hr />
+<h2 id="1-locked-identity-never-changes-2">1. Locked identity (never
+changes)</h2>
+<table>
+<thead>
+<tr class="header">
+<th>Attribute</th>
+<th>Specification</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Age</td>
+<td>32</td>
+</tr>
+<tr class="even">
+<td>Ethnicity</td>
+<td>South Indian Malayali man (Kerala)</td>
+</tr>
+<tr class="odd">
+<td>Skin tone</td>
+<td>Medium-brown, warm undertone, natural variation. Not lightened, not
+darkened</td>
+</tr>
+<tr class="even">
+<td>Face shape</td>
+<td><strong>Slightly broad oval face</strong>, fuller cheeks, wider
+rounded jaw (softer and broader than Faisal's)</td>
+</tr>
+<tr class="odd">
+<td>Eyes</td>
+<td>Expressive dark brown, slightly rounder than Faisal's, smile lines
+at the corners when he smiles</td>
+</tr>
+<tr class="even">
+<td>Eyebrows</td>
+<td>Natural, medium-thick, black, fairly straight with a gentle
+arch</td>
+</tr>
+<tr class="odd">
+<td>Nose</td>
+<td>Natural South Indian nose, slightly broader, rounded tip, realistic
+proportions</td>
+</tr>
+<tr class="even">
+<td>Hair</td>
+<td>Short black hair, neatly styled. <strong>Short sides with a little
+volume on top, brushed up and slightly back. No side part</strong></td>
+</tr>
+<tr class="odd">
+<td>Beard</td>
+<td><strong>Short</strong>, well-maintained black beard (about 3–5 mm, a
+short boxed beard) and moustache. Neat cheek and neck lines</td>
+</tr>
+<tr class="even">
+<td>Build</td>
+<td>Average height (about 5'9" / 175 cm), average build, slightly
+broader shoulders than Faisal</td>
+</tr>
+<tr class="odd">
+<td>Personality read</td>
+<td>Friendly, confident, approachable, smiles easily</td>
+</tr>
+</tbody>
+</table>
+<h2 id="2-telling-him-apart-from-faisal">2. Telling him apart from
+Faisal</h2>
+<p>Both are bearded Malayali men in their early thirties, so image
+models will tend to merge them. Keep these differences in every
+shot:</p>
+<table>
+<thead>
+<tr class="header">
+<th></th>
+<th>Faisal</th>
+<th>Faisal's Friend</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Face</td>
+<td>Oval, defined jawline</td>
+<td><strong>Slightly broad oval, fuller cheeks, rounder
+jaw</strong></td>
+</tr>
+<tr class="even">
+<td>Beard</td>
+<td>Full, 8–10 mm</td>
+<td><strong>Short, 3–5 mm</strong></td>
+</tr>
+<tr class="odd">
+<td>Hair</td>
+<td>Subtle left side part</td>
+<td><strong>No part, brushed up and back</strong></td>
+</tr>
+<tr class="even">
+<td>Default expression</td>
+<td>Slightly serious, warm</td>
+<td><strong>Open, natural smile</strong></td>
+</tr>
+<tr class="odd">
+<td>Cafeteria wardrobe</td>
+<td>Navy polo (master portrait)</td>
+<td><strong>Light grey formal shirt</strong></td>
+</tr>
+</tbody>
+</table>
+<h2 id="3-reference-wardrobe-master-portrait-and-cafeteria-scenes">3.
+Reference wardrobe (master portrait and cafeteria scenes)</h2>
+<ul>
+<li>Light grey formal office shirt, long sleeves, plain solid fabric,
+collar neat, top button open, no tie</li>
+<li><strong>No logos, no text, no visible pocket branding</strong></li>
+<li>Optional for cafeteria scenes: a plain lanyard with a blank ID card
+(no readable text or logos). If used once, use it in every cafeteria
+shot</li>
+</ul>
+<h2 id="4-master-portrait-photography-spec">4. Master portrait:
+photography spec</h2>
+<ul>
+<li>Front-facing head-and-shoulders, centred, eyes on the upper
+third</li>
+<li>Looking straight into the lens with a natural friendly smile (a
+light, relaxed smile, teeth slightly visible at most)</li>
+<li>85mm lens look, f/4 to f/5.6 so the whole face is sharp, camera at
+eye level</li>
+<li>Soft cinematic key at 45° camera-left through a large softbox, fill
+at about 1:2, subtle rim light</li>
+<li>Plain neutral mid-grey seamless background (about #808080)</li>
+<li>Realistic facial texture with visible pores and fine beard detail,
+no beauty retouching</li>
+<li>Output 4K (3840 px on the long side), portrait 4:5 or 3:4</li>
+</ul>
+<hr />
+<h2 id="5-generation-prompt-photorealistic-image-models">5. Generation
+prompt (photorealistic image models)</h2>
+<p><strong>Positive prompt</strong></p>
+<pre><code>Photorealistic professional studio portrait of a 32-year-old South Indian Malayali man from Kerala,
+medium-brown skin with warm undertone, slightly broad oval face with fuller cheeks and a rounded jaw,
+expressive dark brown eyes with smile lines, natural medium-thick black eyebrows, natural slightly broad nose
+with a rounded tip, realistic facial proportions. Short neat black hair with short sides and a little volume on top,
+brushed up and slightly back, no side part. Short well-maintained black beard about 4 mm and moustache,
+neat cheek lines. Average build, slightly broad shoulders.
+Wearing a plain light grey formal office shirt with long sleeves, collar neat, top button open, no tie, no logos.
+Front-facing head-and-shoulders portrait, looking directly into the camera, natural friendly smile,
+confident and approachable. Soft cinematic portrait lighting, large softbox key light 45 degrees camera-left,
+gentle fill, subtle rim light, plain neutral grey seamless background. Shot on 85mm lens at f/5.6, eye level,
+sharp focus across the face, realistic skin texture with natural pores, fine beard detail, true-to-life colour,
+4K, ultra-detailed, professional character reference photograph.</code></pre>
+<p><strong>Negative prompt</strong></p>
+<pre><code>long beard, full thick beard, clean shaven, stubble only, side part, long hair, messy hair, slicked-back wet hair,
+narrow face, sharp chiselled jawline, laughing, broad toothy grin, serious expression, tilted head, profile,
+three-quarter view, tie, blazer, suit, polo shirt, t-shirt, patterned shirt, logo, text, watermark, readable ID card,
+airbrushed skin, plastic skin, beauty filter, skin whitening, overly fair skin, oversaturated, cartoon, illustration,
+3d render, CGI, anime, painting, deformed, asymmetrical eyes, bodybuilder, overweight, dramatic harsh shadows,
+coloured background, gradient background, bokeh background, blurry, low resolution</code></pre>
+<p><strong>Suggested settings</strong></p>
+<ul>
+<li>Aspect ratio 4:5 (for example 3072×3840) or 3:4</li>
+<li>Midjourney: add <code>--ar 4:5 --style raw --stylize 50</code>, then
+upscale</li>
+<li>Flux / SDXL: CFG about 3.5 (Flux) or 5–6 (SDXL), 30–40 steps, a
+photographic checkpoint</li>
+</ul>
+<h2 id="6-keeping-him-the-same-in-every-cafeteria-shot">6. Keeping him
+the same in every cafeteria shot</h2>
+<ol type="1">
+<li>Generate 8–12 candidates and pick <strong>one</strong> as the
+canonical face. Put it next to Faisal's anchor before you approve it:
+the two must read as clearly different people at a glance.</li>
+<li>Build a turnaround from the anchor (front, 3/4 left, 3/4 right,
+profiles) with the same lighting.</li>
+<li>Lock the identity in every shot: Midjourney
+<code>--cref &lt;anchor URL&gt; --cw 100</code>; SDXL / Flux with
+InstantID / PuLID or a character LoRA (trigger
+<code>faisalsfriend_spendslip</code>); image-to-video from an approved
+still.</li>
+<li><strong>Cafeteria scene lighting:</strong> for a workplace
+cafeteria, use soft overhead daylight with warm practical lights, and
+keep the shirt reading as light grey (it can drift toward white or blue
+under cool light).</li>
+<li><strong>Two-shots with Faisal:</strong> reference both anchors in
+the same generation, describe each by his differences in section 2, give
+the heights (Faisal about 5'8", friend about 5'9"), then check each face
+against its own sheet.</li>
+</ol>
+<h2 id="7-continuity-checklist-check-every-shot">7. Continuity checklist
+(check every shot)</h2>
+<ul class="task-list">
+<li><label><input type="checkbox" />Skin tone matches the
+anchor</label></li>
+<li><label><input type="checkbox" />Face is broad oval with fuller
+cheeks and does not drift toward Faisal's narrower face</label></li>
+<li><label><input type="checkbox" />Beard is short (3–5 mm), clearly
+shorter than Faisal's</label></li>
+<li><label><input type="checkbox" />Hair is short and brushed up, with
+no side part</label></li>
+<li><label><input type="checkbox" />Apparent age stays 32</label></li>
+<li><label><input type="checkbox" />Shirt is light grey and formal, with
+no logos and no readable ID card text</label></li>
+<li><label><input type="checkbox" />Expression is open and
+friendly</label></li>
+<li><label><input type="checkbox" />In shots with Faisal, the two are
+instantly distinguishable</label></li>
+</ul>
+<h1
+id="spendslip-identity-lock-paste-at-the-top-of-every-shot-prompt">SpendSlip:
+Identity Lock (paste at the top of every shot prompt)</h1>
+<p>Attach the approved anchor images every time:</p>
+<ul>
+<li><strong>FAISAL</strong>: <code>faisal_anchor</code> image</li>
+<li><strong>AMINA</strong>: <code>amina_anchor</code> image</li>
+<li><strong>FRIEND</strong>: <code>friend_anchor</code> image</li>
+</ul>
+<p>Attach only the characters who appear in the shot.</p>
+<hr />
+<h2 id="lock-preamble-copy-word-for-word">Lock preamble (copy word for
+word)</h2>
+<pre><code>Use the attached reference images as strict identity references. The characters are the same real actors in
+every shot of one continuous professional film. Preserve exact facial identity: do not redesign, reinterpret,
+beautify, age, slim, lighten or otherwise modify them. Keep identical face shape and facial proportions; eyes,
+nose, lips and eyebrows; skin tone; hairline and hairstyle; beard shape, length and density; body proportions;
+age and overall appearance. Change only the expression, body position, camera angle and clothing described below.</code></pre>
+<h2
+id="per-character-lines-add-one-for-each-character-in-the-shot">Per-character
+lines (add one for each character in the shot)</h2>
+<pre><code>FAISAL (reference image 1): 31-year-old Malayali man, medium-brown skin, oval face with defined jawline,
+short black hair with a subtle left side part, full neatly trimmed 8–10 mm black beard connected to the moustache,
+average build, about 5&#39;8&quot;.</code></pre>
+<pre><code>AMINA (reference image 2): 28-year-old Malayali woman, medium-brown skin, soft oval face, long thick black hair
+with a centre part, minimal natural makeup, small plain gold stud earrings, average build, about 5&#39;3&quot;.</code></pre>
+<pre><code>FRIEND (reference image 3): 32-year-old Malayali man, medium-brown skin, slightly broad oval face with fuller cheeks,
+short black hair brushed up with no part, short 3–5 mm black beard, average build, about 5&#39;9&quot;.</code></pre>
+<h2 id="scene-block-the-only-part-that-changes">Scene block (the only
+part that changes)</h2>
+<pre><code>SCENE: &lt;location, time of day, lighting mood&gt;
+ACTION: &lt;who does what&gt;
+EXPRESSION: &lt;per character&gt;
+CLOTHING: &lt;per character, only if it changes from their last scene&gt;
+CAMERA: &lt;shot size, angle, lens, movement&gt;</code></pre>
+<h2 id="negative-prompt-add-to-every-shot">Negative prompt (add to every
+shot)</h2>
+<pre><code>different person, face swap, merged faces, altered facial features, beautified, airbrushed, plastic skin,
+skin whitening, lighter skin, younger, older, slimmer, different hairstyle, different hair part, different beard length,
+clean shaven, extra people, logos, text, watermark, cartoon, CGI, mirrored image</code></pre>
+<h2 id="tool-settings-for-the-strongest-lock">Tool settings for the
+strongest lock</h2>
+<ul>
+<li><strong>Midjourney:</strong>
+<code>--cref &lt;anchor URL(s)&gt; --cw 100</code> (use
+<code>--cw 0</code> only for a clothing change),
+<code>--style raw</code></li>
+<li><strong>Flux / SDXL:</strong> InstantID or PuLID with each anchor at
+high identity weight, or a character LoRA per person</li>
+<li><strong>Video (Kling / Runway / Veo):</strong> generate an approved
+still first, check it against the sheets, then animate image-to-video.
+Never use text-only video prompts for these characters</li>
+<li><strong>Shots with two or three characters:</strong> generate each
+face against its own anchor, or regenerate with face fixes per
+character. Multi-person generations are where identities drift and
+merge</li>
+</ul>
+<h2 id="before-approving-any-shot">Before approving any shot</h2>
+<p>Compare each face <strong>side by side with its anchor</strong>, not
+from memory. Use the checklist in that character's reference sheet.
+Reject the shot if any face has drifted, even slightly. Small drift
+compounds across a film.</p>
+</body>
+</html>
