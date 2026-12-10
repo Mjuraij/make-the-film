@@ -183,7 +183,7 @@
 <header id="title-block-header">
 <h1 class="title">SpendSlip Character Bible</h1>
 </header>
-<nav><a href="#faisal-permanent-character-identity-reference">Faisal</a><a href="#faisal-expression-reference-sheet-3--2">Faisal expressions</a><a href="#faisal-full-body-turnaround-sheet">Faisal turnaround</a><a href="#faisal-wardrobe-reference-sheet-workplace-outfit">Faisal workplace outfit</a><a href="#amina-permanent-character-identity-reference">Amina</a><a href="#amina-expression-reference-sheet-3--2">Amina expressions</a><a href="#faisals-friend-permanent-character-identity-reference">Faisal's Friend</a><a href="#faisals-friend-expression-reference-sheet-3--2">Friend expressions</a><a href="#spendslip-identity-lock-paste-at-the-top-of-every-shot-prompt">Identity Lock</a></nav>
+<nav><a href="#faisal-permanent-character-identity-reference">Faisal</a><a href="#faisal-expression-reference-sheet-3--2">Faisal expressions</a><a href="#faisal-full-body-turnaround-sheet">Faisal turnaround</a><a href="#faisal-wardrobe-reference-sheet-workplace-outfit">Faisal workplace outfit</a><a href="#amina-permanent-character-identity-reference">Amina</a><a href="#amina-expression-reference-sheet-3--2">Amina expressions</a><a href="#amina-full-body-turnaround-sheet-home-outfit">Amina turnaround</a><a href="#faisals-friend-permanent-character-identity-reference">Faisal's Friend</a><a href="#faisals-friend-expression-reference-sheet-3--2">Friend expressions</a><a href="#spendslip-identity-lock-paste-at-the-top-of-every-shot-prompt">Identity Lock</a></nav>
 
 <h1 id="faisal-permanent-character-identity-reference">FAISAL: Permanent
 Character Identity Reference</h1>
@@ -1180,6 +1180,219 @@ thumbnail size, and panels 1 and 5 differ</label></li>
 <pre><code>python3 characters/tools/make_grid.py &lt;folder&gt; amina_expressions.png</code></pre>
 <p>Panels 1–3 go on the top row and 4–6 on the bottom row, each cropped
 to the same 4:5 size, with even grey gutters and no text.</p>
+<h1 id="amina-full-body-turnaround-sheet-home-outfit">AMINA: Full-Body
+Turnaround Sheet: Home Outfit</h1>
+<p><strong>Identity source:</strong> Amina's approved anchor portrait
+(<code>amina_anchor</code>), plus her approved full-body front view once
+it exists (step 1 below). <strong>Where it's worn:</strong> her home
+scenes. Modest, elegant, comfortable everyday Kerala-style home
+clothing.</p>
+<h2 id="locked-home-outfit">Locked home outfit</h2>
+<table>
+<thead>
+<tr class="header">
+<th>Item</th>
+<th>Specification</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Kurta</td>
+<td>Simple <strong>pastel peach</strong> Kerala-style home kurta (the
+same peach as her anchor portrait), plain cotton, straight cut,
+<strong>calf length</strong>, <strong>three-quarter sleeves</strong>,
+simple modest round or short-placket neckline, minimal or no
+embroidery</td>
+</tr>
+<tr class="even">
+<td>Trousers</td>
+<td><strong>Matching pastel peach</strong> straight-cut cotton trousers,
+ankle length, relaxed fit</td>
+</tr>
+<tr class="odd">
+<td>Dupatta</td>
+<td><strong>None</strong> (keeps her silhouette and hair clear in every
+view). If the script wants one, add it to every home scene</td>
+</tr>
+<tr class="even">
+<td>Footwear</td>
+<td>Simple flat <strong>beige home slippers</strong> (plain, open-toe,
+no logo)</td>
+</tr>
+<tr class="odd">
+<td>Jewellery</td>
+<td>Small plain gold stud earrings (as in the anchor), nothing else</td>
+</tr>
+<tr class="even">
+<td>Hair</td>
+<td>Long, thick, naturally black, <strong>centre part</strong>, smooth
+and loose, falling <strong>behind her shoulders</strong> to
+mid-back</td>
+</tr>
+<tr class="odd">
+<td>Branding</td>
+<td><strong>No logos anywhere</strong></td>
+</tr>
+</tbody>
+</table>
+<h2 id="body-and-posture-1">Body and posture</h2>
+<ul>
+<li>Average height (about 5'3" / 160 cm), average natural build, as in
+her main sheet. About 7 heads tall, with realistic proportions: no
+fashion-model stretch</li>
+<li>Relaxed, natural, graceful standing posture, weight even, feet close
+together</li>
+<li>Arms hanging naturally at her sides, hands relaxed and fingers
+soft</li>
+<li>The same posture in every standing view, so the views line up like a
+real turnaround</li>
+</ul>
+<h2 id="how-to-make-it-without-her-face-and-body-drifting">How to make
+it without her face and body drifting</h2>
+<p>Don't generate the whole sheet in one image. Make each view
+separately, in this order:</p>
+<ol type="1">
+<li><strong>Front full-body first.</strong> Extend the anchor portrait
+downward (outpaint / "expand image" / Midjourney Zoom Out or Pan Down),
+or generate the full body with the anchor as character reference.
+Approve it: <strong>this becomes her body anchor.</strong></li>
+<li><strong>Three-quarter, then the two side views, then the
+back.</strong> Generate each from the <strong>face anchor plus the body
+anchor</strong>, with the same camera distance and height.</li>
+<li><strong>Seated on a sofa</strong> last, from the face anchor plus
+the body anchor.</li>
+<li>Approve each view, then assemble them with <code>make_grid.py</code>
+(see the end of this sheet).</li>
+</ol>
+<p>Tools:</p>
+<ul>
+<li><strong>ChatGPT / Gemini image editing:</strong> upload the face
+anchor and body anchor together and paste the view prompt.</li>
+<li><strong>Midjourney:</strong>
+<code>--cref &lt;face anchor&gt; --cref &lt;body anchor&gt; --cw 100 --ar 2:3 --style raw</code></li>
+<li><strong>Flux / SDXL:</strong> ControlNet OpenPose (or a mannequin
+turnaround pose sheet) for each angle, plus InstantID / PuLID on the
+face anchor.</li>
+</ul>
+<h2 id="shared-lock-paste-before-every-view-prompt-1">Shared lock (paste
+before every view prompt)</h2>
+<pre><code>Full-body photograph of Amina, the same woman as in the attached reference images. Keep her exactly the same person:
+identical soft oval face and proportions, eyes, nose, lips, eyebrows, natural medium-brown skin tone, long thick naturally
+black hair with the same centre part and hairline, smooth and loose, falling behind her shoulders to mid-back, minimal
+natural makeup, small plain gold stud earrings, average height about 5&#39;3&quot;, average natural build, realistic proportions.
+Wearing a simple pastel peach Kerala-style cotton home kurta, calf length, three-quarter sleeves, modest round neckline,
+with matching pastel peach straight-cut ankle-length cotton trousers and plain flat beige home slippers, no dupatta,
+no logos. Modest, elegant everyday home clothing.
+Neutral light grey seamless studio background with a soft floor shadow, soft studio lighting.
+Full-body photography, camera at mid-body height, about 85mm-equivalent from a distance, the whole figure in frame from
+head to feet with a small margin, the same camera distance and figure size as the other views.
+Photorealistic 4K, realistic cotton fabric texture and drape, natural skin texture, accurate anatomy and hands.
+VIEW:</code></pre>
+<h2 id="view-prompts-1">View prompts</h2>
+<table>
+<thead>
+<tr class="header">
+<th>#</th>
+<th>View</th>
+<th>Add after <code>VIEW:</code></th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>1</td>
+<td><strong>Front</strong></td>
+<td><code>Standing facing the camera directly, relaxed graceful posture, arms at her sides, looking into the lens with a gentle neutral expression.</code></td>
+</tr>
+<tr class="even">
+<td>2</td>
+<td><strong>Left side</strong></td>
+<td><code>Turned 90 degrees so her LEFT side faces the camera, looking straight ahead along her own line, not at the camera. Her long hair falls down her back behind the shoulder.</code></td>
+</tr>
+<tr class="odd">
+<td>3</td>
+<td><strong>Right side</strong></td>
+<td><code>Turned 90 degrees so her RIGHT side faces the camera, looking straight ahead along her own line, not at the camera. Her long hair falls down her back behind the shoulder.</code></td>
+</tr>
+<tr class="even">
+<td>4</td>
+<td><strong>Back</strong></td>
+<td><code>Turned fully away from the camera, showing her long black hair falling smooth and straight to mid-back, the back of the kurta and trousers, and the heels of her slippers.</code></td>
+</tr>
+<tr class="odd">
+<td>5</td>
+<td><strong>Three-quarter</strong></td>
+<td><code>Body turned about 45 degrees to camera-left, head turned gently toward the camera, eyes to the lens, soft warm expression.</code></td>
+</tr>
+<tr class="even">
+<td>6</td>
+<td><strong>Seated on a sofa</strong></td>
+<td><code>Seated naturally on a plain light beige fabric three-seater sofa with no patterned cushions, angled slightly to the camera, upright but relaxed, knees together, feet flat on the floor, hands resting gently in her lap, looking toward the camera with a gentle warm expression. Whole figure and sofa in frame.</code></td>
+</tr>
+</tbody>
+</table>
+<p><strong>Negative prompt (every view):</strong></p>
+<pre><code>different person, altered face, new face, beautified, airbrushed, heavy makeup, skin whitening, younger, older,
+taller, slimmer, curvier, fashion-model proportions, elongated legs, different hairstyle, side part, hair tied up, bun,
+braid, short hair, hair over shoulders in front, different hair colour, beige kurta, white kurta, patterned kurta,
+heavy embroidery, sari, dupatta, western clothing, jeans, heels, sneakers, bare feet, extra jewellery, bangles,
+nose ring, bindi, logo, text, label, watermark, patterned sofa, dynamic pose, tilted head, cropped feet, cropped head,
+wide-angle distortion, different background, harsh shadows, mirrored image, extra fingers, deformed hands</code></pre>
+<h2 id="where-turnarounds-usually-go-wrong-1">Where turnarounds usually
+go wrong</h2>
+<ul>
+<li><strong>Hair length and fall.</strong> Long hair is the thing most
+likely to change between views: mid-back in one, waist length in
+another, falling over a shoulder in a third. It should reach the same
+point on her back in the side and back views, and stay behind her
+shoulders.</li>
+<li><strong>The centre part.</strong> Check it from the three-quarter
+and front; it mustn't drift into a side part.</li>
+<li><strong>Peach drift.</strong> Pastel peach slides toward pink,
+orange or beige under different light. Compare all six views side by
+side; kurta and trousers must be the same peach, and match the
+anchor.</li>
+<li><strong>Kurta length and sleeves.</strong> It's calf length with
+three-quarter sleeves in every view. Generators often shorten it to the
+knee or change the sleeves.</li>
+<li><strong>Height and scale.</strong> Every standing view should be the
+same figure height in the frame. Line up head tops and feet.</li>
+<li><strong>Seated pose.</strong> Sitting compresses the body; check her
+proportions, that the kurta drapes naturally over her knees, and that
+the sofa is plain and unbranded.</li>
+<li><strong>Profiles mirrored.</strong> A centre part doesn't flip, but
+faces are slightly asymmetric. If the two side views look like exact
+mirror images, one was flipped: regenerate it.</li>
+<li><strong>Hands.</strong> Count the fingers in every view.</li>
+</ul>
+<h2 id="approve-each-view-2">Approve each view</h2>
+<p>Compare it with the face anchor and the body anchor side by side:</p>
+<ul class="task-list">
+<li><label><input type="checkbox" />Same face (where visible), skin tone
+and makeup</label></li>
+<li><label><input type="checkbox" />Hair long, black, centre part,
+behind the shoulders, the same length in every view</label></li>
+<li><label><input type="checkbox" />Same height, build and proportions
+as the body anchor</label></li>
+<li><label><input type="checkbox" />Same peach kurta (calf length,
+three-quarter sleeves) and matching peach trousers</label></li>
+<li><label><input type="checkbox" />Beige flat slippers; gold studs
+only; no logos</label></li>
+<li><label><input type="checkbox" />Same light grey background, light
+direction and soft floor shadow</label></li>
+<li><label><input type="checkbox" />Side views are not mirror images of
+each other</label></li>
+<li><label><input type="checkbox" />Natural hands with five
+fingers</label></li>
+</ul>
+<h2 id="assembling-the-sheet-2">Assembling the sheet</h2>
+<p>Name the approved files <code>1_front.png</code>,
+<code>2_left_side.png</code>, <code>3_right_side.png</code>,
+<code>4_back.png</code>, <code>5_three_quarter.png</code>,
+<code>6_seated_sofa.png</code> in one folder, then run:</p>
+<pre><code>python3 characters/tools/make_grid.py &lt;folder&gt; amina_turnaround.png --aspect 2:3 --fit pad</code></pre>
+<p><code>--fit pad</code> keeps every figure whole and fills any spare
+space with each image's own studio grey. For a single-row strip, add
+<code>--cols 6 --rows 1</code>.</p>
 <h1 id="faisals-friend-permanent-character-identity-reference">FAISAL'S
 FRIEND: Permanent Character Identity Reference</h1>
 <p><strong>Production:</strong> SpendSlip (Malayalam cinematic
