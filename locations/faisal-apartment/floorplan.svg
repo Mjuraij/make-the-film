@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 700" font-family="Helvetica, Arial, sans-serif">
+<rect width="100%" height="100%" fill="#fbf8f2"/>
+<text x="60" y="34" font-size="20" font-weight="700" fill="#3b2f25">Faisal's apartment: living and dining (plan, 1 grid square = 1 m)</text>
+<line x1="60" y1="70" x2="60" y2="550.0" stroke="#ece4d6" stroke-width="1"/>
+<line x1="160" y1="70" x2="160" y2="550.0" stroke="#ece4d6" stroke-width="1"/>
+<line x1="260" y1="70" x2="260" y2="550.0" stroke="#ece4d6" stroke-width="1"/>
+<line x1="360" y1="70" x2="360" y2="550.0" stroke="#ece4d6" stroke-width="1"/>
+<line x1="460" y1="70" x2="460" y2="550.0" stroke="#ece4d6" stroke-width="1"/>
+<line x1="560" y1="70" x2="560" y2="550.0" stroke="#ece4d6" stroke-width="1"/>
+<line x1="660" y1="70" x2="660" y2="550.0" stroke="#ece4d6" stroke-width="1"/>
+<line x1="760" y1="70" x2="760" y2="550.0" stroke="#ece4d6" stroke-width="1"/>
+<line x1="860" y1="70" x2="860" y2="550.0" stroke="#ece4d6" stroke-width="1"/>
+<line x1="60" y1="70" x2="860.0" y2="70" stroke="#ece4d6" stroke-width="1"/>
+<line x1="60" y1="170" x2="860.0" y2="170" stroke="#ece4d6" stroke-width="1"/>
+<line x1="60" y1="270" x2="860.0" y2="270" stroke="#ece4d6" stroke-width="1"/>
+<line x1="60" y1="370" x2="860.0" y2="370" stroke="#ece4d6" stroke-width="1"/>
+<line x1="60" y1="470" x2="860.0" y2="470" stroke="#ece4d6" stroke-width="1"/>
+<rect x="60" y="70" width="800.0" height="480.0" fill="#f3ece0" fill-opacity="0.6"/>
+<rect x="60" y="70" width="800.0" height="480.0" fill="none" stroke="#3b2f25" stroke-width="10"/>
+<line x1="150.0" y1="70" x2="330.0" y2="70" stroke="#cfe3ee" stroke-width="12"/>
+<line x1="150.0" y1="70" x2="330.0" y2="70" stroke="#6f97ad" stroke-width="3"/>
+<polyline points="130.0,78.0 140.0,86.0 150.0,78.0 160.0,86.0 170.0,78.0 180.0,86.0 190.0,78.0 200.0,86.0 210.0,78.0 220.0,86.0 230.0,78.0 240.0,86.0 250.0,78.0 260.0,86.0 270.0,78.0 280.0,86.0 290.0,78.0 300.0,86.0 310.0,78.0 320.0,86.0 330.0,78.0 340.0,86.0 350.00000000000006,78.0" fill="none" stroke="#b89a76" stroke-width="3"/>
+<line x1="540.0" y1="70" x2="780.0" y2="70" stroke="#cfe3ee" stroke-width="12"/>
+<line x1="540.0" y1="70" x2="780.0" y2="70" stroke="#6f97ad" stroke-width="3"/>
+<polyline points="520.0,78.0 530.0,86.0 540.0,78.0 550.0,86.0 560.0,78.0 570.0,86.0 579.9999999999999,78.0 590.0,86.0 600.0,78.0 610.0,86.0 620.0,78.0 629.9999999999999,86.0 640.0,78.0 650.0,86.0 660.0,78.0 670.0,86.0 679.9999999999999,78.0 690.0,86.0 700.0,78.0 710.0,86.0 720.0,78.0 729.9999999999999,86.0 740.0,78.0 750.0,86.0 760.0,78.0 770.0,86.0 779.9999999999999,78.0 790.0,86.0 800.0,78.0" fill="none" stroke="#b89a76" stroke-width="3"/>
+<line x1="90.0" y1="550.0" x2="180.0" y2="550.0" stroke="#fbf8f2" stroke-width="12"/>
+<path d="M 90.0 550.0 L 90.0 460.0 A 90.0 90.0 0 0 1 180.0 550.0" fill="none" stroke="#3b2f25" stroke-width="2" stroke-dasharray="5 4"/>
+<line x1="60" y1="120.0" x2="60" y2="220.0" stroke="#fbf8f2" stroke-width="12"/>
+<line x1="860.0" y1="220.0" x2="860.0" y2="320.0" stroke="#fbf8f2" stroke-width="12"/>
+<rect x="580.0" y="454.99999999999994" width="220.00000000000003" height="95.0" rx="6" fill="#d9cbb5" stroke="#6b5440" stroke-width="2"/>
+<text x="690.0000000000001" y="507.49999999999994" font-size="13" text-anchor="middle" fill="#3b2f25">3-seat sofa</text>
+<rect x="580.0" y="525.0" width="220.00000000000003" height="25.0" fill="#c4b298" stroke="#6b5440" stroke-width="1"/>
+<rect x="635.0" y="345.0" width="110.00000000000001" height="60.0" rx="6" fill="#c49a6c" stroke="#6b5440" stroke-width="2"/>
+<text x="690.0" y="372.0" font-size="12" text-anchor="middle" fill="#3b2f25">coffee</text>
+<text x="690.0" y="388.0" font-size="12" text-anchor="middle" fill="#3b2f25">table</text>
+<rect x="525.0" y="490.0" width="45.0" height="45.0" rx="6" fill="#c49a6c" stroke="#6b5440" stroke-width="2"/>
+<circle cx="547.5" cy="512.5" r="11" fill="#ffe3a3" stroke="#6b5440" stroke-width="1.5"/>
+<circle cx="828.0" cy="515.0" r="13" fill="#ffe3a3" stroke="#6b5440" stroke-width="1.5"/>
+<rect x="180.0" y="250.0" width="120.0" height="80.0" rx="6" fill="#c49a6c" stroke="#6b5440" stroke-width="2"/>
+<text x="239.99999999999997" y="287.0" font-size="12" text-anchor="middle" fill="#3b2f25">dining</text>
+<text x="239.99999999999997" y="303.0" font-size="12" text-anchor="middle" fill="#3b2f25">table</text>
+<rect x="188.0" y="215.0" width="44.0" height="35.0" rx="6" fill="#a87d52" stroke="#6b5440" stroke-width="2"/>
+<rect x="188.0" y="330.0" width="44.0" height="35.0" rx="6" fill="#a87d52" stroke="#6b5440" stroke-width="2"/>
+<rect x="248.0" y="215.0" width="44.0" height="35.0" rx="6" fill="#a87d52" stroke="#6b5440" stroke-width="2"/>
+<rect x="248.0" y="330.0" width="44.0" height="35.0" rx="6" fill="#a87d52" stroke="#6b5440" stroke-width="2"/>
+<rect x="210.0" y="509.99999999999994" width="100.0" height="40.0" rx="6" fill="#c49a6c" stroke="#6b5440" stroke-width="2"/>
+<text x="260.0" y="535.0" font-size="11" text-anchor="middle" fill="#3b2f25">shoe cabinet</text>
+<circle cx="515.0" cy="110.0" r="15" fill="#7d9b6a" stroke="#4f6a40" stroke-width="2"/>
+<circle cx="335.0" cy="520.0" r="15" fill="#7d9b6a" stroke="#4f6a40" stroke-width="2"/>
+<circle cx="825.0" cy="112.0" r="15" fill="#7d9b6a" stroke="#4f6a40" stroke-width="2"/>
+<rect x="53" y="283.0" width="14" height="14" fill="#8a5a3c" transform="rotate(45 60 290.0)"/>
+<text x="74" y="294.0" font-size="12" text-anchor="start" fill="#8a5a3c" font-weight="700">wall clock</text>
+<rect x="683.0" y="543.0" width="14" height="14" fill="#8a5a3c" transform="rotate(45 690.0 550.0)"/>
+<text x="690.0" y="538.0" font-size="12" text-anchor="middle" fill="#8a5a3c" font-weight="700">family photos</text>
+<rect x="433.0" y="63" width="14" height="14" fill="#8a5a3c" transform="rotate(45 440.0 70)"/>
+<text x="440.0" y="94" font-size="12" text-anchor="middle" fill="#8a5a3c" font-weight="700">split AC (high)</text>
+<text x="330.0" y="190.0" font-size="15" text-anchor="middle" fill="#9a8468" font-style="italic">DINING</text>
+<text x="520.0" y="440.0" font-size="15" text-anchor="middle" fill="#9a8468" font-style="italic">LIVING</text>
+<text x="135.0" y="578.0" font-size="13" text-anchor="middle" fill="#3b2f25" font-weight="700">ENTRANCE</text>
+<text x="50" y="170.0" font-size="12" text-anchor="middle" fill="#3b2f25" transform="rotate(-90 46 170.0)">to kitchen</text>
+<text x="878.0" y="270.0" font-size="12" text-anchor="middle" fill="#3b2f25" transform="rotate(90 878.0 270.0)">to bedrooms</text>
+<text x="240.0" y="60" font-size="12" text-anchor="middle" fill="#4f7890">window + curtains</text>
+<text x="660.0" y="60" font-size="12" text-anchor="middle" fill="#4f7890">window + curtains</text>
+<path d="M 815.0 145.0 L 756.9775157958661 272.4103266096631 L 676.5321692391791 124.34425396184777 Z" fill="#c0392b" fill-opacity="0.13" stroke="#c0392b" stroke-width="1.5" stroke-dasharray="4 3"/>
+<circle cx="815.0" cy="145.0" r="13" fill="#c0392b"/>
+<text x="815.0" y="150.0" font-size="14" font-weight="700" text-anchor="middle" fill="#fff">A</text>
+<path d="M 145.0 495.0 L 193.1968461722973 363.55775405508354 L 284.6352474926027 505.09938897555634 Z" fill="#2457a6" fill-opacity="0.13" stroke="#2457a6" stroke-width="1.5" stroke-dasharray="4 3"/>
+<circle cx="145.0" cy="495.0" r="13" fill="#2457a6"/>
+<text x="145.0" y="500.0" font-size="14" font-weight="700" text-anchor="middle" fill="#fff">B</text>
+<path d="M 690.0 190.0 L 774.2541032412868 301.80897140662097 L 605.7458967587133 301.808971406621 Z" fill="#7a3fa0" fill-opacity="0.13" stroke="#7a3fa0" stroke-width="1.5" stroke-dasharray="4 3"/>
+<circle cx="690.0" cy="190.0" r="13" fill="#7a3fa0"/>
+<text x="690.0" y="195.0" font-size="14" font-weight="700" text-anchor="middle" fill="#fff">C</text>
+<path d="M 435.0 290.0 L 323.191028593379 374.25410324128677 L 323.191028593379 205.7458967587133 Z" fill="#1d7a5a" fill-opacity="0.13" stroke="#1d7a5a" stroke-width="1.5" stroke-dasharray="4 3"/>
+<circle cx="435.0" cy="290.0" r="13" fill="#1d7a5a"/>
+<text x="435.0" y="295.0" font-size="14" font-weight="700" text-anchor="middle" fill="#fff">D</text>
+<circle cx="70" cy="612.0" r="10" fill="#c0392b"/><text x="70" y="617.0" font-size="12" font-weight="700" text-anchor="middle" fill="#fff">A</text>
+<text x="88" y="617.0" font-size="14" fill="#3b2f25">Master wide: NE corner looking SW</text>
+<circle cx="490" cy="612.0" r="10" fill="#2457a6"/><text x="490" y="617.0" font-size="12" font-weight="700" text-anchor="middle" fill="#fff">B</text>
+<text x="508" y="617.0" font-size="14" fill="#3b2f25">Reverse wide: from entrance looking NE</text>
+<circle cx="70" cy="642.0" r="10" fill="#7a3fa0"/><text x="70" y="647.0" font-size="12" font-weight="700" text-anchor="middle" fill="#fff">C</text>
+<text x="88" y="647.0" font-size="14" fill="#3b2f25">Sofa coverage: looking S</text>
+<circle cx="490" cy="642.0" r="10" fill="#1d7a5a"/><text x="490" y="647.0" font-size="12" font-weight="700" text-anchor="middle" fill="#fff">D</text>
+<text x="508" y="647.0" font-size="14" fill="#3b2f25">Dining coverage: looking W</text>
+<text x="860.0" y="682.0" font-size="12" text-anchor="end" fill="#9a8468">North is up. Room 8.0 m × 4.8 m. Ceiling 2.7 m.</text>
+</svg>

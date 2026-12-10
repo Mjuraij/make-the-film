@@ -1,196 +1,195 @@
 <!DOCTYPE html>
-<html xmlns="http://www.w3.org/1999/xhtml" lang="" xml:lang="">
+<html xmlns="http://www.w3.org/1999/xhtml" lang xml:lang>
 <head>
   <meta charset="utf-8" />
   <meta name="generator" content="pandoc" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes" />
   <title>SpendSlip Character Bible</title>
-  <meta name="claude:search" content="A character reference bible for a short advertisement film: identity sheets for three characters with locked appearance tables, portrait photography specs, image-generation prompts, expression, turnaround and wardrobe sheets, and continuity checklists. Text document with tables and copyable prompt blocks, plus a template for keeping faces consistent across shots.">
+  <meta name="claude:search" content="A production bible for a short advertisement film: identity sheets for three characters, expression, turnaround and wardrobe sheets, and a location sheet with a floor plan of the family apartment, plus image-generation prompts and continuity checklists. Text document with tables, copyable prompt blocks and a room plan.">
   <style>
-    html {
-      color: #1a1a1a;
-      background-color: #fdfdfd;
-    }
-    body {
-      margin: 0 auto;
-      max-width: 36em;
-      padding-left: 50px;
-      padding-right: 50px;
-      padding-top: 50px;
-      padding-bottom: 50px;
-      hyphens: auto;
-      overflow-wrap: break-word;
-      text-rendering: optimizeLegibility;
-      font-kerning: normal;
-    }
-    @media (max-width: 600px) {
-      body {
-        font-size: 0.9em;
-        padding: 12px;
-      }
-      h1 {
-        font-size: 1.8em;
-      }
-    }
-    @media print {
-      html {
-        background-color: white;
-      }
-      body {
-        background-color: transparent;
-        color: black;
-        font-size: 12pt;
-      }
-      p, h2, h3 {
-        orphans: 3;
-        widows: 3;
-      }
-      h2, h3, h4 {
-        page-break-after: avoid;
-      }
-    }
-    p {
-      margin: 1em 0;
-    }
-    a {
-      color: #1a1a1a;
-    }
-    a:visited {
-      color: #1a1a1a;
-    }
-    img {
-      max-width: 100%;
-    }
-    h1, h2, h3, h4, h5, h6 {
-      margin-top: 1.4em;
-    }
-    h5, h6 {
-      font-size: 1em;
-      font-style: italic;
-    }
-    h6 {
-      font-weight: normal;
-    }
-    ol, ul {
-      padding-left: 1.7em;
-      margin-top: 1em;
-    }
-    li > ol, li > ul {
-      margin-top: 0;
-    }
-    blockquote {
-      margin: 1em 0 1em 1.7em;
-      padding-left: 1em;
-      border-left: 2px solid #e6e6e6;
-      color: #606060;
-    }
-    code {
-      font-family: Menlo, Monaco, Consolas, 'Lucida Console', monospace;
-      font-size: 85%;
-      margin: 0;
-      hyphens: manual;
-    }
-    pre {
-      margin: 1em 0;
-      overflow: auto;
-    }
-    pre code {
-      padding: 0;
-      overflow: visible;
-      overflow-wrap: normal;
-    }
-    .sourceCode {
-     background-color: transparent;
-     overflow: visible;
-    }
-    hr {
-      background-color: #1a1a1a;
-      border: none;
-      height: 1px;
-      margin: 1em 0;
-    }
-    table {
-      margin: 1em 0;
-      border-collapse: collapse;
-      width: 100%;
-      overflow-x: auto;
-      display: block;
-      font-variant-numeric: lining-nums tabular-nums;
-    }
-    table caption {
-      margin-bottom: 0.75em;
-    }
-    tbody {
-      margin-top: 0.5em;
-      border-top: 1px solid #1a1a1a;
-      border-bottom: 1px solid #1a1a1a;
-    }
-    th {
-      border-top: 1px solid #1a1a1a;
-      padding: 0.25em 0.5em 0.25em 0.5em;
-    }
-    td {
-      padding: 0.125em 0.5em 0.25em 0.5em;
-    }
-    header {
-      margin-bottom: 4em;
-      text-align: center;
-    }
-    #TOC li {
-      list-style: none;
-    }
-    #TOC ul {
-      padding-left: 1.3em;
-    }
-    #TOC > ul {
-      padding-left: 0;
-    }
-    #TOC a:not(:hover) {
-      text-decoration: none;
-    }
-    code{white-space: pre-wrap;}
-    span.smallcaps{font-variant: small-caps;}
-    div.columns{display: flex; gap: min(4vw, 1.5em);}
-    div.column{flex: auto; overflow-x: auto;}
-    div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
-    /* The extra [class] is a hack that increases specificity enough to
-       override a similar rule in reveal.js */
-    ul.task-list[class]{list-style: none;}
-    ul.task-list li input[type="checkbox"] {
-      font-size: inherit;
-      width: 0.8em;
-      margin: 0 0.8em 0.2em -1.6em;
-      vertical-align: middle;
-    }
-    .display.math{display: block; text-align: center; margin: 0.5rem auto;}
-  </style>
+html {
+color: #1a1a1a;
+background-color: #fdfdfd;
+}
+body {
+margin: 0 auto;
+max-width: 36em;
+padding-left: 50px;
+padding-right: 50px;
+padding-top: 50px;
+padding-bottom: 50px;
+hyphens: auto;
+overflow-wrap: break-word;
+text-rendering: optimizeLegibility;
+font-kerning: normal;
+}
+@media (max-width: 600px) {
+body {
+font-size: 0.9em;
+padding: 12px;
+}
+h1 {
+font-size: 1.8em;
+}
+}
+@media print {
+html {
+background-color: white;
+}
+body {
+background-color: transparent;
+color: black;
+font-size: 12pt;
+}
+p, h2, h3 {
+orphans: 3;
+widows: 3;
+}
+h2, h3, h4 {
+page-break-after: avoid;
+}
+}
+p {
+margin: 1em 0;
+}
+a {
+color: #1a1a1a;
+}
+a:visited {
+color: #1a1a1a;
+}
+img {
+max-width: 100%;
+}
+h1, h2, h3, h4, h5, h6 {
+margin-top: 1.4em;
+}
+h5, h6 {
+font-size: 1em;
+font-style: italic;
+}
+h6 {
+font-weight: normal;
+}
+ol, ul {
+padding-left: 1.7em;
+margin-top: 1em;
+}
+li > ol, li > ul {
+margin-top: 0;
+}
+blockquote {
+margin: 1em 0 1em 1.7em;
+padding-left: 1em;
+border-left: 2px solid #e6e6e6;
+color: #606060;
+}
+code {
+font-family: Menlo, Monaco, Consolas, 'Lucida Console', monospace;
+font-size: 85%;
+margin: 0;
+hyphens: manual;
+}
+pre {
+margin: 1em 0;
+overflow: auto;
+}
+pre code {
+padding: 0;
+overflow: visible;
+overflow-wrap: normal;
+}
+.sourceCode {
+background-color: transparent;
+overflow: visible;
+}
+hr {
+background-color: #1a1a1a;
+border: none;
+height: 1px;
+margin: 1em 0;
+}
+table {
+margin: 1em 0;
+border-collapse: collapse;
+width: 100%;
+overflow-x: auto;
+display: block;
+font-variant-numeric: lining-nums tabular-nums;
+}
+table caption {
+margin-bottom: 0.75em;
+}
+tbody {
+margin-top: 0.5em;
+border-top: 1px solid #1a1a1a;
+border-bottom: 1px solid #1a1a1a;
+}
+th {
+border-top: 1px solid #1a1a1a;
+padding: 0.25em 0.5em 0.25em 0.5em;
+}
+td {
+padding: 0.125em 0.5em 0.25em 0.5em;
+}
+header {
+margin-bottom: 4em;
+text-align: center;
+}
+#TOC li {
+list-style: none;
+}
+#TOC ul {
+padding-left: 1.3em;
+}
+#TOC > ul {
+padding-left: 0;
+}
+#TOC a:not(:hover) {
+text-decoration: none;
+}
+code{white-space: pre-wrap;}
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: min(4vw, 1.5em);}
+div.column{flex: auto; overflow-x: auto;}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+
+ul.task-list[class]{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+font-size: inherit;
+width: 0.8em;
+margin: 0 0.8em 0.2em -1.6em;
+vertical-align: middle;
+}
+.display.math{display: block; text-align: center; margin: 0.5rem auto;}
+</style>
   <style>
-  body{font-family:system-ui,-apple-system,"Segoe UI",sans-serif;max-width:980px;margin:0 auto;padding:32px 24px;color:#1d2330;background:#f6f5f2;line-height:1.55}
-  h1{font-size:1.6rem;border-top:3px solid #1d2330;padding-top:28px;margin-top:56px}
-  h1:first-of-type{border:none;margin-top:0;padding-top:0}
-  h2{font-size:1.15rem;margin-top:28px;color:#3a4660}
-  table{border-collapse:collapse;width:100%;margin:12px 0;background:#fff;font-size:.93rem}
-  th,td{border:1px solid #d9d6cf;padding:7px 10px;text-align:left;vertical-align:top}
-  th{background:#ece9e2}
-  pre{background:#1d2330;color:#e8e6df;padding:14px;border-radius:6px;white-space:pre-wrap;font-size:.85rem}
-  code{font-size:.88em}
-  blockquote{margin:12px 0;padding:8px 14px;background:#fff6e0;border-left:4px solid #e0a930}
-  nav{background:#fff;border:1px solid #d9d6cf;padding:12px 18px;border-radius:6px}
-  nav a{margin-right:18px;color:#3a4660;font-weight:600}
-  </style>
+body{font-family:system-ui,-apple-system,"Segoe UI",sans-serif;max-width:980px;margin:0 auto;padding:32px 24px;color:#1d2330;background:#f6f5f2;line-height:1.55}
+h1{font-size:1.6rem;border-top:3px solid #1d2330;padding-top:28px;margin-top:56px}
+h1:first-of-type{border:none;margin-top:0;padding-top:0}
+h2{font-size:1.15rem;margin-top:28px;color:#3a4660}
+table{border-collapse:collapse;width:100%;margin:12px 0;background:#fff;font-size:.93rem}
+th,td{border:1px solid #d9d6cf;padding:7px 10px;text-align:left;vertical-align:top}
+th{background:#ece9e2}
+pre{background:#1d2330;color:#e8e6df;padding:14px;border-radius:6px;white-space:pre-wrap;font-size:.85rem}
+code{font-size:.88em}
+blockquote{margin:12px 0;padding:8px 14px;background:#fff6e0;border-left:4px solid #e0a930}
+nav{background:#fff;border:1px solid #d9d6cf;padding:12px 18px;border-radius:6px}
+nav a{margin-right:18px;color:#3a4660;font-weight:600}
+</style>
 </head>
 <body>
 <header id="title-block-header">
 <h1 class="title">SpendSlip Character Bible</h1>
 </header>
-<nav><a href="#faisal-permanent-character-identity-reference">Faisal</a><a href="#faisal-expression-reference-sheet-3--2">Faisal expressions</a><a href="#faisal-full-body-turnaround-sheet">Faisal turnaround</a><a href="#faisal-wardrobe-reference-sheet-workplace-outfit">Faisal workplace outfit</a><a href="#amina-permanent-character-identity-reference">Amina</a><a href="#amina-expression-reference-sheet-3--2">Amina expressions</a><a href="#amina-full-body-turnaround-sheet-home-outfit">Amina turnaround</a><a href="#faisals-friend-permanent-character-identity-reference">Faisal's Friend</a><a href="#faisals-friend-expression-reference-sheet-3--2">Friend expressions</a><a href="#faisals-friend-full-body-turnaround-sheet-office-outfit">Friend turnaround</a><a href="#spendslip-identity-lock-paste-at-the-top-of-every-shot-prompt">Identity Lock</a></nav>
+<nav><a href="#faisal-permanent-character-identity-reference">Faisal</a><a href="#faisal-expression-reference-sheet-3--2">Faisal expressions</a><a href="#faisal-full-body-turnaround-sheet">Faisal turnaround</a><a href="#faisal-wardrobe-reference-sheet-workplace-outfit">Faisal workplace outfit</a><a href="#amina-permanent-character-identity-reference">Amina</a><a href="#amina-expression-reference-sheet-3--2">Amina expressions</a><a href="#amina-full-body-turnaround-sheet-home-outfit">Amina turnaround</a><a href="#faisals-friend-permanent-character-identity-reference">Faisal&#39;s Friend</a><a href="#faisals-friend-expression-reference-sheet-3--2">Friend expressions</a><a href="#faisals-friend-full-body-turnaround-sheet-office-outfit">Friend turnaround</a><a href="#location-faisals-apartment-uae">Apartment</a><a href="#spendslip-identity-lock-paste-at-the-top-of-every-shot-prompt">Identity Lock</a></nav>
 
 <h1 id="faisal-permanent-character-identity-reference">FAISAL: Permanent
 Character Identity Reference</h1>
 <p><strong>Production:</strong> SpendSlip (Malayalam cinematic
 advertisement) <strong>Status:</strong> LOCKED. Every shot of Faisal
-must match this sheet. Change nothing listed under "Locked
-identity".</p>
+must match this sheet. Change nothing listed under &quot;Locked
+identity&quot;.</p>
 <hr />
 <h2 id="1-locked-identity-never-changes">1. Locked identity (never
 changes)</h2>
@@ -251,7 +250,7 @@ neckline</td>
 </tr>
 <tr class="odd">
 <td>Build</td>
-<td>Average height (about 5'8" / 173 cm), average build, realistic
+<td>Average height (about 5&#39;8&quot; / 173 cm), average build, realistic
 proportions, not muscular, not heavy</td>
 </tr>
 <tr class="even">
@@ -262,7 +261,7 @@ proportions, not muscular, not heavy</td>
 </table>
 <blockquote>
 <p>Side part direction: <strong>left</strong> (his left). Mirroring a
-shot flips the part, so never mirror Faisal's shots.</p>
+shot flips the part, so never mirror Faisal&#39;s shots.</p>
 </blockquote>
 <h2 id="2-reference-wardrobe-master-portrait-only">2. Reference wardrobe
 (master portrait only)</h2>
@@ -346,47 +345,47 @@ every prompt.</li>
 <h2 id="6-continuity-checklist-check-every-shot">6. Continuity checklist
 (check every shot)</h2>
 <ul class="task-list">
-<li><label><input type="checkbox" />Skin tone matches the anchor
+<li><label><input type="checkbox"></input>Skin tone matches the anchor
 (compare side by side, not from memory)</label></li>
-<li><label><input type="checkbox" />Beard length, density and cheek line
+<li><label><input type="checkbox"></input>Beard length, density and cheek line
 match. No stubble or overgrown look</label></li>
-<li><label><input type="checkbox" />Moustache connects to the
+<li><label><input type="checkbox"></input>Moustache connects to the
 beard</label></li>
-<li><label><input type="checkbox" />Hair is short and parted on his
+<li><label><input type="checkbox"></input>Hair is short and parted on his
 left</label></li>
-<li><label><input type="checkbox" />Eye colour is dark brown, eyebrows
+<li><label><input type="checkbox"></input>Eye colour is dark brown, eyebrows
 the same thickness</label></li>
-<li><label><input type="checkbox" />Nose and jawline match the
+<li><label><input type="checkbox"></input>Nose and jawline match the
 anchor</label></li>
-<li><label><input type="checkbox" />Apparent age stays 31 (not younger,
+<li><label><input type="checkbox"></input>Apparent age stays 31 (not younger,
 not greying)</label></li>
-<li><label><input type="checkbox" />Build stays average</label></li>
-<li><label><input type="checkbox" />No logos on clothing</label></li>
-<li><label><input type="checkbox" />Shot is not mirrored</label></li>
+<li><label><input type="checkbox"></input>Build stays average</label></li>
+<li><label><input type="checkbox"></input>No logos on clothing</label></li>
+<li><label><input type="checkbox"></input>Shot is not mirrored</label></li>
 </ul>
 <h1 id="faisal-expression-reference-sheet-3--2">FAISAL: Expression
 Reference Sheet (3 × 2)</h1>
-<p><strong>Identity source:</strong> Faisal's approved anchor portrait
+<p><strong>Identity source:</strong> Faisal&#39;s approved anchor portrait
 (<code>faisal_anchor</code>). Every panel is an edit of that one face,
 never a new generation.</p>
 <h2 id="how-to-make-it-without-the-face-drifting">How to make it without
 the face drifting</h2>
-<p>Don't generate all six in one image. Models drift when they draw six
+<p>Don&#39;t generate all six in one image. Models drift when they draw six
 faces at once, and the faces stop matching. Instead:</p>
 <ol type="1">
 <li>Start every panel from <strong>the same anchor image</strong>.</li>
 <li>Change <strong>only the expression</strong>, one panel at a time:
 <ul>
 <li><strong>ChatGPT / Gemini image editing:</strong> upload the anchor
-and paste the panel's edit prompt below.</li>
+and paste the panel&#39;s edit prompt below.</li>
 <li><strong>Midjourney:</strong>
 <code>--cref &lt;anchor URL&gt; --cw 100 --ar 4:5 --style raw</code>, or
 use Vary (Region) on the face only.</li>
 <li><strong>Flux / SDXL:</strong> img2img from the anchor at low denoise
 (0.35–0.5) plus InstantID / PuLID on the anchor.</li>
 </ul></li>
-<li>Check each result side by side with the anchor (section "Approve
-each panel"). Regenerate any panel that drifts.</li>
+<li>Check each result side by side with the anchor (section &quot;Approve
+each panel&quot;). Regenerate any panel that drifts.</li>
 <li>Assemble the six approved panels into the grid with
 <code>characters/tools/make_grid.py</code>. That gives a pixel-perfect
 alignment and keeps any text off the images.</li>
@@ -447,21 +446,21 @@ expression, head turned, tilted head, different background, different lighting, 
 <h2 id="approve-each-panel">Approve each panel</h2>
 <p>Compare it with the anchor at the same size, side by side:</p>
 <ul class="task-list">
-<li><label><input type="checkbox" />Same face shape, eyes, nose and
+<li><label><input type="checkbox"></input>Same face shape, eyes, nose and
 eyebrows (expression aside)</label></li>
-<li><label><input type="checkbox" />Same skin tone, with no
+<li><label><input type="checkbox"></input>Same skin tone, with no
 lightening</label></li>
-<li><label><input type="checkbox" />Same beard length, density and cheek
+<li><label><input type="checkbox"></input>Same beard length, density and cheek
 lines</label></li>
-<li><label><input type="checkbox" />Hair parted on his left, with the
+<li><label><input type="checkbox"></input>Hair parted on his left, with the
 same hairline</label></li>
-<li><label><input type="checkbox" />Same navy polo, grey background and
+<li><label><input type="checkbox"></input>Same navy polo, grey background and
 light direction</label></li>
-<li><label><input type="checkbox" />Head size and position close to the
-anchor's</label></li>
-<li><label><input type="checkbox" />The expression reads clearly at
+<li><label><input type="checkbox"></input>Head size and position close to the
+anchor&#39;s</label></li>
+<li><label><input type="checkbox"></input>The expression reads clearly at
 thumbnail size</label></li>
-<li><label><input type="checkbox" />Not mirrored</label></li>
+<li><label><input type="checkbox"></input>Not mirrored</label></li>
 </ul>
 <h2 id="assembling-the-grid">Assembling the grid</h2>
 <p>Name the approved files <code>1_happy.png</code>,
@@ -474,7 +473,7 @@ them on a 3 × 2 grid with thin, even grey gutters. It adds no text or
 labels. Panel order is 1–3 on the top row and 4–6 on the bottom row.</p>
 <h1 id="faisal-full-body-turnaround-sheet">FAISAL: Full-Body Turnaround
 Sheet</h1>
-<p><strong>Identity source:</strong> Faisal's approved anchor portrait
+<p><strong>Identity source:</strong> Faisal&#39;s approved anchor portrait
 (<code>faisal_anchor</code>), plus his approved full-body front view
 once it exists (step 1 below). <strong>Setting note:</strong> Faisal is
 a Malayali working professional living in the UAE. His everyday look is
@@ -524,7 +523,7 @@ main sheet for every shot)</td>
 </table>
 <h2 id="body-and-posture">Body and posture</h2>
 <ul>
-<li>Average height (about 5'8" / 173 cm) and average build, as in his
+<li>Average height (about 5&#39;8&quot; / 173 cm) and average build, as in his
 main sheet. About 7.5 heads tall, with realistic proportions: no
 long-legged fashion stretch</li>
 <li>Relaxed natural standing posture, weight even on both feet, feet
@@ -536,12 +535,12 @@ real turnaround</li>
 </ul>
 <h2 id="how-to-make-it-without-the-face-and-body-drifting">How to make
 it without the face and body drifting</h2>
-<p>Don't generate the whole sheet in one image. Six figures in one image
+<p>Don&#39;t generate the whole sheet in one image. Six figures in one image
 will drift in face, height and clothing. Make each view separately, in
 this order:</p>
 <ol type="1">
 <li><strong>Front full-body first.</strong> Extend the anchor portrait
-downward (outpaint / "expand image" / Midjourney Zoom Out or Pan Down),
+downward (outpaint / &quot;expand image&quot; / Midjourney Zoom Out or Pan Down),
 or generate the full body with the anchor as character reference.
 Approve it against the checklist below. <strong>This becomes the body
 anchor</strong> for every other view.</li>
@@ -549,7 +548,7 @@ anchor</strong> for every other view.</li>
 back.</strong> Generate each from the <strong>face anchor plus the body
 anchor</strong>, with the same camera distance and height.</li>
 <li><strong>Head-and-shoulders:</strong> use the approved anchor
-portrait itself. Don't generate a new one.</li>
+portrait itself. Don&#39;t generate a new one.</li>
 <li>Approve each view, then assemble them with <code>make_grid.py</code>
 (see the end of this sheet).</li>
 </ol>
@@ -616,7 +615,7 @@ VIEW:</code></pre>
 <tr class="even">
 <td>6</td>
 <td><strong>Head and shoulders</strong></td>
-<td><em>Use the approved anchor portrait. Don't generate this
+<td><em>Use the approved anchor portrait. Don&#39;t generate this
 one.</em></td>
 </tr>
 </tbody>
@@ -633,7 +632,7 @@ wrong</h2>
 <li><strong>Mirrored profiles.</strong> A model often generates one
 profile and flips it for the other side. That flips his <strong>side
 part</strong> too. In the <strong>left</strong> profile the part should
-be visible; in the right profile it's on the far side. Check the part in
+be visible; in the right profile it&#39;s on the far side. Check the part in
 both.</li>
 <li><strong>The beard from the side and back.</strong> The beard must
 keep the same 8–10 mm length, cheek line and <strong>neckline</strong>
@@ -653,22 +652,22 @@ swoosh or a polo emblem. Reject any view with one.</li>
 <h2 id="approve-each-view">Approve each view</h2>
 <p>Compare it with the face anchor and the body anchor side by side:</p>
 <ul class="task-list">
-<li><label><input type="checkbox" />Same face (where visible), skin tone
+<li><label><input type="checkbox"></input>Same face (where visible), skin tone
 and beard length, density and neckline</label></li>
-<li><label><input type="checkbox" />Hair parted on his left, with the
+<li><label><input type="checkbox"></input>Hair parted on his left, with the
 same hairline and a tapered nape</label></li>
-<li><label><input type="checkbox" />Same height, build and proportions
+<li><label><input type="checkbox"></input>Same height, build and proportions
 as the body anchor</label></li>
-<li><label><input type="checkbox" />Same navy polo (tucked), belt,
+<li><label><input type="checkbox"></input>Same navy polo (tucked), belt,
 charcoal trousers and white sneakers, with no logos
 anywhere</label></li>
-<li><label><input type="checkbox" />Relaxed stance with arms at his
+<li><label><input type="checkbox"></input>Relaxed stance with arms at his
 sides; the whole figure in frame</label></li>
-<li><label><input type="checkbox" />Same light grey background, light
+<li><label><input type="checkbox"></input>Same light grey background, light
 direction and soft floor shadow</label></li>
-<li><label><input type="checkbox" />Profiles are not mirror images of
+<li><label><input type="checkbox"></input>Profiles are not mirror images of
 each other</label></li>
-<li><label><input type="checkbox" />Natural hands with five
+<li><label><input type="checkbox"></input>Natural hands with five
 fingers</label></li>
 </ul>
 <h2 id="assembling-the-sheet">Assembling the sheet</h2>
@@ -678,17 +677,17 @@ fingers</label></li>
 <code>6_portrait.png</code> in one folder, then run:</p>
 <pre><code>python3 characters/tools/make_grid.py &lt;folder&gt; faisal_turnaround.png --aspect 2:3 --fit pad</code></pre>
 <p><code>--fit pad</code> keeps every figure whole (no cropped heads or
-shoes) and fills any spare space with each image's own studio grey. The
+shoes) and fills any spare space with each image&#39;s own studio grey. The
 portrait panel sits in the same frame size as the full-body views. For a
 single-row turnaround strip, add <code>--cols 6 --rows 1</code>.</p>
 <h1 id="faisal-wardrobe-reference-sheet-workplace-outfit">FAISAL:
 Wardrobe Reference Sheet: Workplace Outfit</h1>
-<p><strong>Identity sources:</strong> Faisal's approved anchor portrait
+<p><strong>Identity sources:</strong> Faisal&#39;s approved anchor portrait
 (<code>faisal_anchor</code>) and his approved full-body turnaround views
 (<code>FAISAL_TURNAROUND.md</code>). <strong>Rule:</strong> only the
 clothes change. Face, beard, hair, skin tone, height, build and posture
-stay exactly as in his turnaround. <strong>Where it's worn:</strong> his
-workplace scenes. He's an ordinary working professional at a UAE
+stay exactly as in his turnaround. <strong>Where it&#39;s worn:</strong> his
+workplace scenes. He&#39;s an ordinary working professional at a UAE
 hospital or office, neat and practical, not a fashion look.</p>
 <h2 id="locked-workplace-outfit">Locked workplace outfit</h2>
 <table>
@@ -800,7 +799,7 @@ stance are already correct. The model only redraws the fabric.</p>
 <p>Tools:</p>
 <ul>
 <li><strong>ChatGPT / Gemini image editing:</strong> upload the source
-view and the prompt; say "change only the clothing".</li>
+view and the prompt; say &quot;change only the clothing&quot;.</li>
 <li><strong>Midjourney:</strong> Vary (Region) over the clothing only,
 leaving the head and hands unselected.</li>
 <li><strong>Flux / SDXL:</strong> inpaint with a mask over the clothing
@@ -856,21 +855,21 @@ unbranded.</li>
 </ul>
 <h2 id="approve-each-view-1">Approve each view</h2>
 <ul class="task-list">
-<li><label><input type="checkbox" />Face, beard, hair and skin tone
+<li><label><input type="checkbox"></input>Face, beard, hair and skin tone
 identical to the anchor</label></li>
-<li><label><input type="checkbox" />Height, build and posture identical
+<li><label><input type="checkbox"></input>Height, build and posture identical
 to the matching turnaround view</label></li>
-<li><label><input type="checkbox" />Same light blue shirt in every view,
+<li><label><input type="checkbox"></input>Same light blue shirt in every view,
 top button open, no tie</label></li>
-<li><label><input type="checkbox" />Both sleeves rolled just below the
+<li><label><input type="checkbox"></input>Both sleeves rolled just below the
 elbow</label></li>
-<li><label><input type="checkbox" />Shirt tucked; black belt, trousers
+<li><label><input type="checkbox"></input>Shirt tucked; black belt, trousers
 and shoes</label></li>
-<li><label><input type="checkbox" />No logos, badges or
+<li><label><input type="checkbox"></input>No logos, badges or
 accessories</label></li>
-<li><label><input type="checkbox" />Same light grey background and
+<li><label><input type="checkbox"></input>Same light grey background and
 lighting as the turnaround</label></li>
-<li><label><input type="checkbox" />Natural hands with five fingers; not
+<li><label><input type="checkbox"></input>Natural hands with five fingers; not
 mirrored</label></li>
 </ul>
 <h2 id="assembling-the-sheet-1">Assembling the sheet</h2>
@@ -883,7 +882,7 @@ mirrored</label></li>
 Character Identity Reference</h1>
 <p><strong>Production:</strong> SpendSlip (Malayalam cinematic family
 advertisement) <strong>Status:</strong> LOCKED. Every shot of Amina must
-match this sheet. Change nothing listed under "Locked identity".</p>
+match this sheet. Change nothing listed under &quot;Locked identity&quot;.</p>
 <hr />
 <h2 id="1-locked-identity-never-changes-1">1. Locked identity (never
 changes)</h2>
@@ -910,7 +909,7 @@ changes)</h2>
 <tr class="even">
 <td>Skin tone</td>
 <td>Medium-brown natural Kerala skin, warm undertone, natural variation.
-Not lightened, not darkened, no glossy or "glass skin" finish</td>
+Not lightened, not darkened, no glossy or &quot;glass skin&quot; finish</td>
 </tr>
 <tr class="odd">
 <td>Face shape</td>
@@ -944,7 +943,7 @@ the master portrait</td>
 </tr>
 <tr class="odd">
 <td>Build</td>
-<td>Average height (about 5'3" / 160 cm), average build, natural
+<td>Average height (about 5&#39;3&quot; / 160 cm), average build, natural
 proportions</td>
 </tr>
 <tr class="even">
@@ -956,7 +955,7 @@ proportions</td>
 <blockquote>
 <p>Small details to keep constant: no visible jewellery except optional
 small plain gold stud earrings. If earrings are used once, use them in
-every shot. A centre part has no mirroring problem, but don't mirror
+every shot. A centre part has no mirroring problem, but don&#39;t mirror
 shots anyway, so the asymmetries in her face stay consistent.</p>
 </blockquote>
 <h2 id="2-reference-wardrobe-master-portrait-only-1">2. Reference
@@ -1043,52 +1042,52 @@ that already passes the checklist below</li>
 scene. Keep the locked identity text from section 1 word for word in
 every prompt.</li>
 <li><strong>Two-shots with Faisal:</strong> reference both anchors and
-give their relative height (Faisal about 5'8", Amina about 5'3"). Check
+give their relative height (Faisal about 5&#39;8&quot;, Amina about 5&#39;3&quot;). Check
 each face separately against its own checklist, because models tend to
 blend two faces into one.</li>
 </ol>
 <h2 id="6-continuity-checklist-check-every-shot-1">6. Continuity
 checklist (check every shot)</h2>
 <ul class="task-list">
-<li><label><input type="checkbox" />Skin tone matches the anchor
+<li><label><input type="checkbox"></input>Skin tone matches the anchor
 (compare side by side, not from memory)</label></li>
-<li><label><input type="checkbox" />Face shape, eyes, eyebrows and nose
+<li><label><input type="checkbox"></input>Face shape, eyes, eyebrows and nose
 match the anchor</label></li>
-<li><label><input type="checkbox" />Hair is long, thick and black with a
+<li><label><input type="checkbox"></input>Hair is long, thick and black with a
 centre part (unless a scene deliberately ties it up)</label></li>
-<li><label><input type="checkbox" />Apparent age stays 28</label></li>
-<li><label><input type="checkbox" />Build stays average</label></li>
-<li><label><input type="checkbox" />Makeup stays minimal and natural;
+<li><label><input type="checkbox"></input>Apparent age stays 28</label></li>
+<li><label><input type="checkbox"></input>Build stays average</label></li>
+<li><label><input type="checkbox"></input>Makeup stays minimal and natural;
 jewellery matches the anchor</label></li>
-<li><label><input type="checkbox" />No logos on clothing</label></li>
-<li><label><input type="checkbox" />In shots with Faisal, neither face
+<li><label><input type="checkbox"></input>No logos on clothing</label></li>
+<li><label><input type="checkbox"></input>In shots with Faisal, neither face
 has drifted toward the other</label></li>
 </ul>
 <h1 id="amina-expression-reference-sheet-3--2">AMINA: Expression
 Reference Sheet (3 × 2)</h1>
-<p><strong>Identity source:</strong> Amina's approved anchor portrait
+<p><strong>Identity source:</strong> Amina&#39;s approved anchor portrait
 (<code>amina_anchor</code>). Every panel is an edit of that one face,
 never a new generation. <strong>Wardrobe locked for this sheet:</strong>
 simple <strong>pastel peach</strong> modest Kerala-style home kurta, no
 logos and no prints.</p>
 <h2 id="how-to-make-it-without-the-face-drifting-1">How to make it
 without the face drifting</h2>
-<p>Don't generate all six in one image. Models drift when they draw six
+<p>Don&#39;t generate all six in one image. Models drift when they draw six
 faces at once, and the faces stop matching. Instead:</p>
 <ol type="1">
 <li>Start every panel from <strong>the same anchor image</strong>.</li>
 <li>Change <strong>only the expression</strong>, one panel at a time:
 <ul>
 <li><strong>ChatGPT / Gemini image editing:</strong> upload the anchor
-and paste the panel's edit prompt below.</li>
+and paste the panel&#39;s edit prompt below.</li>
 <li><strong>Midjourney:</strong>
 <code>--cref &lt;anchor URL&gt; --cw 100 --ar 4:5 --style raw</code>, or
 use Vary (Region) on the face only.</li>
 <li><strong>Flux / SDXL:</strong> img2img from the anchor at low denoise
 (0.35–0.5) plus InstantID / PuLID on the anchor.</li>
 </ul></li>
-<li>Check each result side by side with the anchor (section "Approve
-each panel"). Regenerate any panel that drifts.</li>
+<li>Check each result side by side with the anchor (section &quot;Approve
+each panel&quot;). Regenerate any panel that drifts.</li>
 <li>Assemble the six approved panels with
 <code>characters/tools/make_grid.py</code>.</li>
 </ol>
@@ -1156,21 +1155,21 @@ identical side by side, push Listening a little further.</p>
 <h2 id="approve-each-panel-1">Approve each panel</h2>
 <p>Compare it with the anchor at the same size, side by side:</p>
 <ul class="task-list">
-<li><label><input type="checkbox" />Same face shape, eyes, nose, lips
+<li><label><input type="checkbox"></input>Same face shape, eyes, nose, lips
 and eyebrows (expression aside)</label></li>
-<li><label><input type="checkbox" />Same skin tone, with no
+<li><label><input type="checkbox"></input>Same skin tone, with no
 lightening</label></li>
-<li><label><input type="checkbox" />Hair has a centre part, the same
+<li><label><input type="checkbox"></input>Hair has a centre part, the same
 hairline and falls behind the shoulders</label></li>
-<li><label><input type="checkbox" />Same earrings and
+<li><label><input type="checkbox"></input>Same earrings and
 makeup</label></li>
-<li><label><input type="checkbox" />Same peach kurta, grey background
+<li><label><input type="checkbox"></input>Same peach kurta, grey background
 and light direction</label></li>
-<li><label><input type="checkbox" />Head size and position close to the
-anchor's</label></li>
-<li><label><input type="checkbox" />The expression reads clearly at
+<li><label><input type="checkbox"></input>Head size and position close to the
+anchor&#39;s</label></li>
+<li><label><input type="checkbox"></input>The expression reads clearly at
 thumbnail size, and panels 1 and 5 differ</label></li>
-<li><label><input type="checkbox" />Not mirrored</label></li>
+<li><label><input type="checkbox"></input>Not mirrored</label></li>
 </ul>
 <h2 id="assembling-the-grid-1">Assembling the grid</h2>
 <p>Name the approved files <code>1_normal.png</code>,
@@ -1182,9 +1181,9 @@ thumbnail size, and panels 1 and 5 differ</label></li>
 to the same 4:5 size, with even grey gutters and no text.</p>
 <h1 id="amina-full-body-turnaround-sheet-home-outfit">AMINA: Full-Body
 Turnaround Sheet: Home Outfit</h1>
-<p><strong>Identity source:</strong> Amina's approved anchor portrait
+<p><strong>Identity source:</strong> Amina&#39;s approved anchor portrait
 (<code>amina_anchor</code>), plus her approved full-body front view once
-it exists (step 1 below). <strong>Where it's worn:</strong> her home
+it exists (step 1 below). <strong>Where it&#39;s worn:</strong> her home
 scenes. Modest, elegant, comfortable everyday Kerala-style home
 clothing.</p>
 <h2 id="locked-home-outfit">Locked home outfit</h2>
@@ -1237,7 +1236,7 @@ mid-back</td>
 </table>
 <h2 id="body-and-posture-1">Body and posture</h2>
 <ul>
-<li>Average height (about 5'3" / 160 cm), average natural build, as in
+<li>Average height (about 5&#39;3&quot; / 160 cm), average natural build, as in
 her main sheet. About 7 heads tall, with realistic proportions: no
 fashion-model stretch</li>
 <li>Relaxed, natural, graceful standing posture, weight even, feet close
@@ -1249,11 +1248,11 @@ real turnaround</li>
 </ul>
 <h2 id="how-to-make-it-without-her-face-and-body-drifting">How to make
 it without her face and body drifting</h2>
-<p>Don't generate the whole sheet in one image. Make each view
+<p>Don&#39;t generate the whole sheet in one image. Make each view
 separately, in this order:</p>
 <ol type="1">
 <li><strong>Front full-body first.</strong> Extend the anchor portrait
-downward (outpaint / "expand image" / Midjourney Zoom Out or Pan Down),
+downward (outpaint / &quot;expand image&quot; / Midjourney Zoom Out or Pan Down),
 or generate the full body with the anchor as character reference.
 Approve it: <strong>this becomes her body anchor.</strong></li>
 <li><strong>Three-quarter, then the two side views, then the
@@ -1346,12 +1345,12 @@ another, falling over a shoulder in a third. It should reach the same
 point on her back in the side and back views, and stay behind her
 shoulders.</li>
 <li><strong>The centre part.</strong> Check it from the three-quarter
-and front; it mustn't drift into a side part.</li>
+and front; it mustn&#39;t drift into a side part.</li>
 <li><strong>Peach drift.</strong> Pastel peach slides toward pink,
 orange or beige under different light. Compare all six views side by
 side; kurta and trousers must be the same peach, and match the
 anchor.</li>
-<li><strong>Kurta length and sleeves.</strong> It's calf length with
+<li><strong>Kurta length and sleeves.</strong> It&#39;s calf length with
 three-quarter sleeves in every view. Generators often shorten it to the
 knee or change the sleeves.</li>
 <li><strong>Height and scale.</strong> Every standing view should be the
@@ -1359,7 +1358,7 @@ same figure height in the frame. Line up head tops and feet.</li>
 <li><strong>Seated pose.</strong> Sitting compresses the body; check her
 proportions, that the kurta drapes naturally over her knees, and that
 the sofa is plain and unbranded.</li>
-<li><strong>Profiles mirrored.</strong> A centre part doesn't flip, but
+<li><strong>Profiles mirrored.</strong> A centre part doesn&#39;t flip, but
 faces are slightly asymmetric. If the two side views look like exact
 mirror images, one was flipped: regenerate it.</li>
 <li><strong>Hands.</strong> Count the fingers in every view.</li>
@@ -1367,21 +1366,21 @@ mirror images, one was flipped: regenerate it.</li>
 <h2 id="approve-each-view-2">Approve each view</h2>
 <p>Compare it with the face anchor and the body anchor side by side:</p>
 <ul class="task-list">
-<li><label><input type="checkbox" />Same face (where visible), skin tone
+<li><label><input type="checkbox"></input>Same face (where visible), skin tone
 and makeup</label></li>
-<li><label><input type="checkbox" />Hair long, black, centre part,
+<li><label><input type="checkbox"></input>Hair long, black, centre part,
 behind the shoulders, the same length in every view</label></li>
-<li><label><input type="checkbox" />Same height, build and proportions
+<li><label><input type="checkbox"></input>Same height, build and proportions
 as the body anchor</label></li>
-<li><label><input type="checkbox" />Same peach kurta (calf length,
+<li><label><input type="checkbox"></input>Same peach kurta (calf length,
 three-quarter sleeves) and matching peach trousers</label></li>
-<li><label><input type="checkbox" />Beige flat slippers; gold studs
+<li><label><input type="checkbox"></input>Beige flat slippers; gold studs
 only; no logos</label></li>
-<li><label><input type="checkbox" />Same light grey background, light
+<li><label><input type="checkbox"></input>Same light grey background, light
 direction and soft floor shadow</label></li>
-<li><label><input type="checkbox" />Side views are not mirror images of
+<li><label><input type="checkbox"></input>Side views are not mirror images of
 each other</label></li>
-<li><label><input type="checkbox" />Natural hands with five
+<li><label><input type="checkbox"></input>Natural hands with five
 fingers</label></li>
 </ul>
 <h2 id="assembling-the-sheet-2">Assembling the sheet</h2>
@@ -1391,16 +1390,16 @@ fingers</label></li>
 <code>6_seated_sofa.png</code> in one folder, then run:</p>
 <pre><code>python3 characters/tools/make_grid.py &lt;folder&gt; amina_turnaround.png --aspect 2:3 --fit pad</code></pre>
 <p><code>--fit pad</code> keeps every figure whole and fills any spare
-space with each image's own studio grey. For a single-row strip, add
+space with each image&#39;s own studio grey. For a single-row strip, add
 <code>--cols 6 --rows 1</code>.</p>
-<h1 id="faisals-friend-permanent-character-identity-reference">FAISAL'S
+<h1 id="faisals-friend-permanent-character-identity-reference">FAISAL&#39;S
 FRIEND: Permanent Character Identity Reference</h1>
 <p><strong>Production:</strong> SpendSlip (Malayalam cinematic
 advertisement) <strong>Scenes:</strong> Workplace cafeteria
 <strong>Status:</strong> LOCKED. Every cafeteria shot must match this
 sheet.</p>
 <blockquote>
-<p>Working name: <strong>"Faisal's Friend"</strong>. If you give him a
+<p>Working name: <strong>&quot;Faisal&#39;s Friend&quot;</strong>. If you give him a
 name later, use it as the LoRA/trigger word too (for example
 <code>rahul_spendslip</code>) and keep everything else.</p>
 </blockquote>
@@ -1431,11 +1430,11 @@ darkened</td>
 <tr class="even">
 <td>Face shape</td>
 <td><strong>Slightly broad oval face</strong>, fuller cheeks, wider
-rounded jaw (softer and broader than Faisal's)</td>
+rounded jaw (softer and broader than Faisal&#39;s)</td>
 </tr>
 <tr class="odd">
 <td>Eyes</td>
-<td>Expressive dark brown, slightly rounder than Faisal's, smile lines
+<td>Expressive dark brown, slightly rounder than Faisal&#39;s, smile lines
 at the corners when he smiles</td>
 </tr>
 <tr class="even">
@@ -1460,7 +1459,7 @@ short boxed beard) and moustache. Neat cheek and neck lines</td>
 </tr>
 <tr class="even">
 <td>Build</td>
-<td>Average height (about 5'9" / 175 cm), average build, slightly
+<td>Average height (about 5&#39;9&quot; / 175 cm), average build, slightly
 broader shoulders than Faisal</td>
 </tr>
 <tr class="odd">
@@ -1479,7 +1478,7 @@ shot:</p>
 <tr class="header">
 <th></th>
 <th>Faisal</th>
-<th>Faisal's Friend</th>
+<th>Faisal&#39;s Friend</th>
 </tr>
 </thead>
 <tbody>
@@ -1572,7 +1571,7 @@ photographic checkpoint</li>
 the same in every cafeteria shot</h2>
 <ol type="1">
 <li>Generate 8–12 candidates and pick <strong>one</strong> as the
-canonical face. Put it next to Faisal's anchor before you approve it:
+canonical face. Put it next to Faisal&#39;s anchor before you approve it:
 the two must read as clearly different people at a glance.</li>
 <li>Build a turnaround from the anchor (front, 3/4 left, 3/4 right,
 profiles) with the same lighting.</li>
@@ -1587,38 +1586,38 @@ keep the shirt reading as light grey (it can drift toward white or blue
 under cool light).</li>
 <li><strong>Two-shots with Faisal:</strong> reference both anchors in
 the same generation, describe each by his differences in section 2, give
-the heights (Faisal about 5'8", friend about 5'9"), then check each face
+the heights (Faisal about 5&#39;8&quot;, friend about 5&#39;9&quot;), then check each face
 against its own sheet.</li>
 </ol>
 <h2 id="7-continuity-checklist-check-every-shot">7. Continuity checklist
 (check every shot)</h2>
 <ul class="task-list">
-<li><label><input type="checkbox" />Skin tone matches the
+<li><label><input type="checkbox"></input>Skin tone matches the
 anchor</label></li>
-<li><label><input type="checkbox" />Face is broad oval with fuller
-cheeks and does not drift toward Faisal's narrower face</label></li>
-<li><label><input type="checkbox" />Beard is short (3–5 mm), clearly
-shorter than Faisal's</label></li>
-<li><label><input type="checkbox" />Hair is short and brushed up, with
+<li><label><input type="checkbox"></input>Face is broad oval with fuller
+cheeks and does not drift toward Faisal&#39;s narrower face</label></li>
+<li><label><input type="checkbox"></input>Beard is short (3–5 mm), clearly
+shorter than Faisal&#39;s</label></li>
+<li><label><input type="checkbox"></input>Hair is short and brushed up, with
 no side part</label></li>
-<li><label><input type="checkbox" />Apparent age stays 32</label></li>
-<li><label><input type="checkbox" />Shirt is light grey and formal, with
+<li><label><input type="checkbox"></input>Apparent age stays 32</label></li>
+<li><label><input type="checkbox"></input>Shirt is light grey and formal, with
 no logos and no readable ID card text</label></li>
-<li><label><input type="checkbox" />Expression is open and
+<li><label><input type="checkbox"></input>Expression is open and
 friendly</label></li>
-<li><label><input type="checkbox" />In shots with Faisal, the two are
+<li><label><input type="checkbox"></input>In shots with Faisal, the two are
 instantly distinguishable</label></li>
 </ul>
-<h1 id="faisals-friend-expression-reference-sheet-3--2">FAISAL'S FRIEND:
+<h1 id="faisals-friend-expression-reference-sheet-3--2">FAISAL&#39;S FRIEND:
 Expression Reference Sheet (3 × 2)</h1>
-<p><strong>Identity source:</strong> the Friend's approved anchor
+<p><strong>Identity source:</strong> the Friend&#39;s approved anchor
 portrait (<code>friend_anchor</code>). Every panel is an edit of that
 one face, never a new generation. <strong>Wardrobe locked for this
 sheet:</strong> light grey formal office shirt, long sleeves, top button
 open, no tie, no logos.</p>
 <h2 id="how-to-make-it-without-the-face-drifting-2">How to make it
 without the face drifting</h2>
-<p>Don't generate all six in one image. Models drift when they draw six
+<p>Don&#39;t generate all six in one image. Models drift when they draw six
 faces at once, and the faces stop matching. Instead:</p>
 <ol type="1">
 <li>Start every panel from <strong>the same anchor image</strong>.</li>
@@ -1626,7 +1625,7 @@ faces at once, and the faces stop matching. Instead:</p>
 time:
 <ul>
 <li><strong>ChatGPT / Gemini image editing:</strong> upload the anchor
-and paste the panel's edit prompt below.</li>
+and paste the panel&#39;s edit prompt below.</li>
 <li><strong>Midjourney:</strong>
 <code>--cref &lt;anchor URL&gt; --cw 100 --ar 4:5 --style raw</code>, or
 use Vary (Region) on the face only.</li>
@@ -1635,7 +1634,7 @@ use Vary (Region) on the face only.</li>
 plus InstantID / PuLID on the anchor.</li>
 </ul></li>
 <li>Check each result side by side with the anchor <strong>and with
-Faisal's anchor</strong> (section "Approve each panel"). Regenerate any
+Faisal&#39;s anchor</strong> (section &quot;Approve each panel&quot;). Regenerate any
 panel that drifts.</li>
 <li>Assemble the six approved panels with
 <code>characters/tools/make_grid.py</code>.</li>
@@ -1700,7 +1699,7 @@ expression, tilted head, different background, different lighting, mirrored imag
 <li><strong>Panel 5 (Showing phone):</strong> keep the phone screen
 <strong>blank or with no readable content</strong>. The SpendSlip app
 screen should be composited in post from the real UI. A generated screen
-will show invented text and a fake interface, and that can't be used in
+will show invented text and a fake interface, and that can&#39;t be used in
 an ad. Hands are where generators fail most, so check the fingers.</li>
 <li><strong>Panels 2 and 6:</strong> Friendly is a closed-mouth greeting
 smile; Happy is a broader smile with teeth. If they look alike side by
@@ -1711,23 +1710,23 @@ word, not a gape.</li>
 </ul>
 <h2 id="approve-each-panel-2">Approve each panel</h2>
 <p>Compare it with <strong>his</strong> anchor and with
-<strong>Faisal's</strong> anchor, side by side:</p>
+<strong>Faisal&#39;s</strong> anchor, side by side:</p>
 <ul class="task-list">
-<li><label><input type="checkbox" />Same face shape (broad oval, fuller
+<li><label><input type="checkbox"></input>Same face shape (broad oval, fuller
 cheeks), eyes, nose and eyebrows (expression aside)</label></li>
-<li><label><input type="checkbox" />Same skin tone, with no
+<li><label><input type="checkbox"></input>Same skin tone, with no
 lightening</label></li>
-<li><label><input type="checkbox" />Beard short (3–5 mm), clearly
-shorter than Faisal's</label></li>
-<li><label><input type="checkbox" />Hair brushed up, with no side part
+<li><label><input type="checkbox"></input>Beard short (3–5 mm), clearly
+shorter than Faisal&#39;s</label></li>
+<li><label><input type="checkbox"></input>Hair brushed up, with no side part
 and the same hairline</label></li>
-<li><label><input type="checkbox" />Same light grey shirt, grey
+<li><label><input type="checkbox"></input>Same light grey shirt, grey
 background and light direction</label></li>
-<li><label><input type="checkbox" />Clearly a different person from
+<li><label><input type="checkbox"></input>Clearly a different person from
 Faisal</label></li>
-<li><label><input type="checkbox" />Panel 5: five natural fingers and no
+<li><label><input type="checkbox"></input>Panel 5: five natural fingers and no
 readable phone screen</label></li>
-<li><label><input type="checkbox" />Not mirrored</label></li>
+<li><label><input type="checkbox"></input>Not mirrored</label></li>
 </ul>
 <h2 id="assembling-the-grid-2">Assembling the grid</h2>
 <p>Name the approved files <code>1_normal.png</code>,
@@ -1737,12 +1736,11 @@ readable phone screen</label></li>
 <pre><code>python3 characters/tools/make_grid.py &lt;folder&gt; friend_expressions.png</code></pre>
 <p>Panels 1–3 go on the top row and 4–6 on the bottom row, each cropped
 to the same 4:5 size, with even grey gutters and no text.</p>
-<h1
-id="faisals-friend-full-body-turnaround-sheet-office-outfit">FAISAL'S
+<h1 id="faisals-friend-full-body-turnaround-sheet-office-outfit">FAISAL&#39;S
 FRIEND: Full-Body Turnaround Sheet: Office Outfit</h1>
-<p><strong>Identity source:</strong> the Friend's approved anchor
+<p><strong>Identity source:</strong> the Friend&#39;s approved anchor
 portrait (<code>friend_anchor</code>), plus his approved full-body front
-view once it exists (step 1 below). <strong>Where it's worn:</strong>
+view once it exists (step 1 below). <strong>Where it&#39;s worn:</strong>
 the workplace cafeteria scenes.</p>
 <h2 id="locked-office-outfit">Locked office outfit</h2>
 <table>
@@ -1762,7 +1760,7 @@ button open, no tie</strong></td>
 <tr class="even">
 <td>Sleeves</td>
 <td><strong>Full length, cuffs buttoned at the wrist</strong> (not
-rolled; see "Telling him apart from Faisal" below)</td>
+rolled; see &quot;Telling him apart from Faisal&quot; below)</td>
 </tr>
 <tr class="odd">
 <td>Tuck</td>
@@ -1794,7 +1792,7 @@ text</td>
 </table>
 <h2 id="telling-him-apart-from-faisal-in-the-cafeteria">Telling him
 apart from Faisal in the cafeteria</h2>
-<p>Faisal's workplace outfit is very close to this one (light shirt,
+<p>Faisal&#39;s workplace outfit is very close to this one (light shirt,
 black trousers, belt and shoes). In two-shots the outfits must separate
 them at a glance, as well as their faces:</p>
 <table>
@@ -1828,14 +1826,14 @@ them at a glance, as well as their faces:</p>
 </tr>
 <tr class="odd">
 <td>Height</td>
-<td>About 5'8"</td>
-<td>About 5'9", slightly broader shoulders</td>
+<td>About 5&#39;8&quot;</td>
+<td>About 5&#39;9&quot;, slightly broader shoulders</td>
 </tr>
 </tbody>
 </table>
 <h2 id="body-and-posture-2">Body and posture</h2>
 <ul>
-<li>About 5'9" / 175 cm, average build with slightly broad shoulders, as
+<li>About 5&#39;9&quot; / 175 cm, average build with slightly broad shoulders, as
 in his main sheet. Realistic proportions, about 7.5 heads tall</li>
 <li>Relaxed natural standing posture, weight even, feet hip-width apart,
 arms hanging naturally at his sides</li>
@@ -1846,7 +1844,7 @@ it without his face and body drifting</h2>
 <p>Make each view separately, in this order:</p>
 <ol type="1">
 <li><strong>Front full-body first.</strong> Extend the anchor portrait
-downward (outpaint / "expand image" / Midjourney Zoom Out or Pan Down),
+downward (outpaint / &quot;expand image&quot; / Midjourney Zoom Out or Pan Down),
 or generate the full body with the anchor as character reference.
 Approve it: <strong>this becomes his body anchor.</strong></li>
 <li><strong>Three-quarter, then the two side views, then the
@@ -1855,7 +1853,7 @@ anchor</strong>, with the same camera distance and height.</li>
 <li><strong>Seated at the cafeteria table</strong> last, from the face
 anchor plus the body anchor.</li>
 <li>Check every view against <strong>his</strong> anchor and
-<strong>Faisal's</strong>, then assemble them with
+<strong>Faisal&#39;s</strong>, then assemble them with
 <code>make_grid.py</code>.</li>
 </ol>
 <p>Tools:</p>
@@ -1941,11 +1939,11 @@ leans on the outfit and can make him look like Faisal. Check the beard
 length (short) and hair (brushed up, no part) in every view.</li>
 <li><strong>Shirt colour.</strong> Light grey can drift toward white,
 blue or darker grey. Compare all six views side by side, and against
-Faisal's light blue workplace shirt: the two must not look the
+Faisal&#39;s light blue workplace shirt: the two must not look the
 same.</li>
-<li><strong>Sleeves.</strong> They're full length with buttoned cuffs in
+<li><strong>Sleeves.</strong> They&#39;re full length with buttoned cuffs in
 every view. If a view rolls them up, regenerate it: rolled sleeves are
-Faisal's.</li>
+Faisal&#39;s.</li>
 <li><strong>The phone.</strong> Keep the screen blank with nothing
 readable. The real SpendSlip screen goes in during editing. Check the
 hand holding it: thumb and fingers wrap naturally around the phone.</li>
@@ -1959,23 +1957,23 @@ exact mirror images, one was flipped: regenerate it.</li>
 </ul>
 <h2 id="approve-each-view-3">Approve each view</h2>
 <p>Compare it with <strong>his</strong> anchor and
-<strong>Faisal's</strong> anchor side by side:</p>
+<strong>Faisal&#39;s</strong> anchor side by side:</p>
 <ul class="task-list">
-<li><label><input type="checkbox" />Same face (where visible), skin
+<li><label><input type="checkbox"></input>Same face (where visible), skin
 tone, short 3–5 mm beard and neckline</label></li>
-<li><label><input type="checkbox" />Hair brushed up, with no side part
+<li><label><input type="checkbox"></input>Hair brushed up, with no side part
 and a tapered nape</label></li>
-<li><label><input type="checkbox" />Same height, build and proportions
+<li><label><input type="checkbox"></input>Same height, build and proportions
 as his body anchor</label></li>
-<li><label><input type="checkbox" />Light grey shirt, full-length
+<li><label><input type="checkbox"></input>Light grey shirt, full-length
 sleeves with buttoned cuffs, tucked, no tie</label></li>
-<li><label><input type="checkbox" />Black belt, trousers and shoes; no
+<li><label><input type="checkbox"></input>Black belt, trousers and shoes; no
 logos</label></li>
-<li><label><input type="checkbox" />Clearly a different person from
+<li><label><input type="checkbox"></input>Clearly a different person from
 Faisal</label></li>
-<li><label><input type="checkbox" />Panel 6: blank phone screen, natural
+<li><label><input type="checkbox"></input>Panel 6: blank phone screen, natural
 hand grip, plain table and cup</label></li>
-<li><label><input type="checkbox" />Same light grey background and
+<li><label><input type="checkbox"></input>Same light grey background and
 lighting; side views not mirrored; natural hands</label></li>
 </ul>
 <h2 id="assembling-the-sheet-3">Assembling the sheet</h2>
@@ -1984,8 +1982,317 @@ lighting; side views not mirrored; natural hands</label></li>
 <code>4_back.png</code>, <code>5_three_quarter.png</code>,
 <code>6_seated_cafeteria.png</code> in one folder, then run:</p>
 <pre><code>python3 characters/tools/make_grid.py &lt;folder&gt; friend_turnaround.png --aspect 2:3 --fit pad</code></pre>
-<h1
-id="spendslip-identity-lock-paste-at-the-top-of-every-shot-prompt">SpendSlip:
+<h1 id="location-faisals-apartment-uae">LOCATION: Faisal&#39;s Apartment
+(UAE)</h1>
+<p><strong>Production:</strong> SpendSlip (Malayalam cinematic
+advertisement) <strong>Status:</strong> LOCKED. This is the permanent
+home of Faisal and Amina. Every apartment scene uses this layout,
+furniture, wall colours, curtains and props.</p>
+<p>A modern, modest, comfortable apartment of a Malayali working
+professional in the UAE: a typical mid-rise rental with tiled floors, a
+split AC and a shoe cabinet by the door. Clean and lived-in, never
+luxurious, never cluttered.</p>
+<p><img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA5MjAgNzAwIiBmb250LWZhbWlseT0iSGVsdmV0aWNhLCBBcmlhbCwgc2Fucy1zZXJpZiI+CjxyZWN0IHdpZHRoPSIxMDAlIiBoZWlnaHQ9IjEwMCUiIGZpbGw9IiNmYmY4ZjIiLz4KPHRleHQgeD0iNjAiIHk9IjM0IiBmb250LXNpemU9IjIwIiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjM2IyZjI1Ij5GYWlzYWwncyBhcGFydG1lbnQ6IGxpdmluZyBhbmQgZGluaW5nIChwbGFuLCAxIGdyaWQgc3F1YXJlID0gMSBtKTwvdGV4dD4KPGxpbmUgeDE9IjYwIiB5MT0iNzAiIHgyPSI2MCIgeTI9IjU1MC4wIiBzdHJva2U9IiNlY2U0ZDYiIHN0cm9rZS13aWR0aD0iMSIvPgo8bGluZSB4MT0iMTYwIiB5MT0iNzAiIHgyPSIxNjAiIHkyPSI1NTAuMCIgc3Ryb2tlPSIjZWNlNGQ2IiBzdHJva2Utd2lkdGg9IjEiLz4KPGxpbmUgeDE9IjI2MCIgeTE9IjcwIiB4Mj0iMjYwIiB5Mj0iNTUwLjAiIHN0cm9rZT0iI2VjZTRkNiIgc3Ryb2tlLXdpZHRoPSIxIi8+CjxsaW5lIHgxPSIzNjAiIHkxPSI3MCIgeDI9IjM2MCIgeTI9IjU1MC4wIiBzdHJva2U9IiNlY2U0ZDYiIHN0cm9rZS13aWR0aD0iMSIvPgo8bGluZSB4MT0iNDYwIiB5MT0iNzAiIHgyPSI0NjAiIHkyPSI1NTAuMCIgc3Ryb2tlPSIjZWNlNGQ2IiBzdHJva2Utd2lkdGg9IjEiLz4KPGxpbmUgeDE9IjU2MCIgeTE9IjcwIiB4Mj0iNTYwIiB5Mj0iNTUwLjAiIHN0cm9rZT0iI2VjZTRkNiIgc3Ryb2tlLXdpZHRoPSIxIi8+CjxsaW5lIHgxPSI2NjAiIHkxPSI3MCIgeDI9IjY2MCIgeTI9IjU1MC4wIiBzdHJva2U9IiNlY2U0ZDYiIHN0cm9rZS13aWR0aD0iMSIvPgo8bGluZSB4MT0iNzYwIiB5MT0iNzAiIHgyPSI3NjAiIHkyPSI1NTAuMCIgc3Ryb2tlPSIjZWNlNGQ2IiBzdHJva2Utd2lkdGg9IjEiLz4KPGxpbmUgeDE9Ijg2MCIgeTE9IjcwIiB4Mj0iODYwIiB5Mj0iNTUwLjAiIHN0cm9rZT0iI2VjZTRkNiIgc3Ryb2tlLXdpZHRoPSIxIi8+CjxsaW5lIHgxPSI2MCIgeTE9IjcwIiB4Mj0iODYwLjAiIHkyPSI3MCIgc3Ryb2tlPSIjZWNlNGQ2IiBzdHJva2Utd2lkdGg9IjEiLz4KPGxpbmUgeDE9IjYwIiB5MT0iMTcwIiB4Mj0iODYwLjAiIHkyPSIxNzAiIHN0cm9rZT0iI2VjZTRkNiIgc3Ryb2tlLXdpZHRoPSIxIi8+CjxsaW5lIHgxPSI2MCIgeTE9IjI3MCIgeDI9Ijg2MC4wIiB5Mj0iMjcwIiBzdHJva2U9IiNlY2U0ZDYiIHN0cm9rZS13aWR0aD0iMSIvPgo8bGluZSB4MT0iNjAiIHkxPSIzNzAiIHgyPSI4NjAuMCIgeTI9IjM3MCIgc3Ryb2tlPSIjZWNlNGQ2IiBzdHJva2Utd2lkdGg9IjEiLz4KPGxpbmUgeDE9IjYwIiB5MT0iNDcwIiB4Mj0iODYwLjAiIHkyPSI0NzAiIHN0cm9rZT0iI2VjZTRkNiIgc3Ryb2tlLXdpZHRoPSIxIi8+CjxyZWN0IHg9IjYwIiB5PSI3MCIgd2lkdGg9IjgwMC4wIiBoZWlnaHQ9IjQ4MC4wIiBmaWxsPSIjZjNlY2UwIiBmaWxsLW9wYWNpdHk9IjAuNiIvPgo8cmVjdCB4PSI2MCIgeT0iNzAiIHdpZHRoPSI4MDAuMCIgaGVpZ2h0PSI0ODAuMCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjM2IyZjI1IiBzdHJva2Utd2lkdGg9IjEwIi8+CjxsaW5lIHgxPSIxNTAuMCIgeTE9IjcwIiB4Mj0iMzMwLjAiIHkyPSI3MCIgc3Ryb2tlPSIjY2ZlM2VlIiBzdHJva2Utd2lkdGg9IjEyIi8+CjxsaW5lIHgxPSIxNTAuMCIgeTE9IjcwIiB4Mj0iMzMwLjAiIHkyPSI3MCIgc3Ryb2tlPSIjNmY5N2FkIiBzdHJva2Utd2lkdGg9IjMiLz4KPHBvbHlsaW5lIHBvaW50cz0iMTMwLjAsNzguMCAxNDAuMCw4Ni4wIDE1MC4wLDc4LjAgMTYwLjAsODYuMCAxNzAuMCw3OC4wIDE4MC4wLDg2LjAgMTkwLjAsNzguMCAyMDAuMCw4Ni4wIDIxMC4wLDc4LjAgMjIwLjAsODYuMCAyMzAuMCw3OC4wIDI0MC4wLDg2LjAgMjUwLjAsNzguMCAyNjAuMCw4Ni4wIDI3MC4wLDc4LjAgMjgwLjAsODYuMCAyOTAuMCw3OC4wIDMwMC4wLDg2LjAgMzEwLjAsNzguMCAzMjAuMCw4Ni4wIDMzMC4wLDc4LjAgMzQwLjAsODYuMCAzNTAuMDAwMDAwMDAwMDAwMDYsNzguMCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjYjg5YTc2IiBzdHJva2Utd2lkdGg9IjMiLz4KPGxpbmUgeDE9IjU0MC4wIiB5MT0iNzAiIHgyPSI3ODAuMCIgeTI9IjcwIiBzdHJva2U9IiNjZmUzZWUiIHN0cm9rZS13aWR0aD0iMTIiLz4KPGxpbmUgeDE9IjU0MC4wIiB5MT0iNzAiIHgyPSI3ODAuMCIgeTI9IjcwIiBzdHJva2U9IiM2Zjk3YWQiIHN0cm9rZS13aWR0aD0iMyIvPgo8cG9seWxpbmUgcG9pbnRzPSI1MjAuMCw3OC4wIDUzMC4wLDg2LjAgNTQwLjAsNzguMCA1NTAuMCw4Ni4wIDU2MC4wLDc4LjAgNTcwLjAsODYuMCA1NzkuOTk5OTk5OTk5OTk5OSw3OC4wIDU5MC4wLDg2LjAgNjAwLjAsNzguMCA2MTAuMCw4Ni4wIDYyMC4wLDc4LjAgNjI5Ljk5OTk5OTk5OTk5OTksODYuMCA2NDAuMCw3OC4wIDY1MC4wLDg2LjAgNjYwLjAsNzguMCA2NzAuMCw4Ni4wIDY3OS45OTk5OTk5OTk5OTk5LDc4LjAgNjkwLjAsODYuMCA3MDAuMCw3OC4wIDcxMC4wLDg2LjAgNzIwLjAsNzguMCA3MjkuOTk5OTk5OTk5OTk5OSw4Ni4wIDc0MC4wLDc4LjAgNzUwLjAsODYuMCA3NjAuMCw3OC4wIDc3MC4wLDg2LjAgNzc5Ljk5OTk5OTk5OTk5OTksNzguMCA3OTAuMCw4Ni4wIDgwMC4wLDc4LjAiIGZpbGw9Im5vbmUiIHN0cm9rZT0iI2I4OWE3NiIgc3Ryb2tlLXdpZHRoPSIzIi8+CjxsaW5lIHgxPSI5MC4wIiB5MT0iNTUwLjAiIHgyPSIxODAuMCIgeTI9IjU1MC4wIiBzdHJva2U9IiNmYmY4ZjIiIHN0cm9rZS13aWR0aD0iMTIiLz4KPHBhdGggZD0iTSA5MC4wIDU1MC4wIEwgOTAuMCA0NjAuMCBBIDkwLjAgOTAuMCAwIDAgMSAxODAuMCA1NTAuMCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjM2IyZjI1IiBzdHJva2Utd2lkdGg9IjIiIHN0cm9rZS1kYXNoYXJyYXk9IjUgNCIvPgo8bGluZSB4MT0iNjAiIHkxPSIxMjAuMCIgeDI9IjYwIiB5Mj0iMjIwLjAiIHN0cm9rZT0iI2ZiZjhmMiIgc3Ryb2tlLXdpZHRoPSIxMiIvPgo8bGluZSB4MT0iODYwLjAiIHkxPSIyMjAuMCIgeDI9Ijg2MC4wIiB5Mj0iMzIwLjAiIHN0cm9rZT0iI2ZiZjhmMiIgc3Ryb2tlLXdpZHRoPSIxMiIvPgo8cmVjdCB4PSI1ODAuMCIgeT0iNDU0Ljk5OTk5OTk5OTk5OTk0IiB3aWR0aD0iMjIwLjAwMDAwMDAwMDAwMDAzIiBoZWlnaHQ9Ijk1LjAiIHJ4PSI2IiBmaWxsPSIjZDljYmI1IiBzdHJva2U9IiM2YjU0NDAiIHN0cm9rZS13aWR0aD0iMiIvPgo8dGV4dCB4PSI2OTAuMDAwMDAwMDAwMDAwMSIgeT0iNTA3LjQ5OTk5OTk5OTk5OTk0IiBmb250LXNpemU9IjEzIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmaWxsPSIjM2IyZjI1Ij4zLXNlYXQgc29mYTwvdGV4dD4KPHJlY3QgeD0iNTgwLjAiIHk9IjUyNS4wIiB3aWR0aD0iMjIwLjAwMDAwMDAwMDAwMDAzIiBoZWlnaHQ9IjI1LjAiIGZpbGw9IiNjNGIyOTgiIHN0cm9rZT0iIzZiNTQ0MCIgc3Ryb2tlLXdpZHRoPSIxIi8+CjxyZWN0IHg9IjYzNS4wIiB5PSIzNDUuMCIgd2lkdGg9IjExMC4wMDAwMDAwMDAwMDAwMSIgaGVpZ2h0PSI2MC4wIiByeD0iNiIgZmlsbD0iI2M0OWE2YyIgc3Ryb2tlPSIjNmI1NDQwIiBzdHJva2Utd2lkdGg9IjIiLz4KPHRleHQgeD0iNjkwLjAiIHk9IjM3Mi4wIiBmb250LXNpemU9IjEyIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmaWxsPSIjM2IyZjI1Ij5jb2ZmZWU8L3RleHQ+Cjx0ZXh0IHg9IjY5MC4wIiB5PSIzODguMCIgZm9udC1zaXplPSIxMiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzNiMmYyNSI+dGFibGU8L3RleHQ+CjxyZWN0IHg9IjUyNS4wIiB5PSI0OTAuMCIgd2lkdGg9IjQ1LjAiIGhlaWdodD0iNDUuMCIgcng9IjYiIGZpbGw9IiNjNDlhNmMiIHN0cm9rZT0iIzZiNTQ0MCIgc3Ryb2tlLXdpZHRoPSIyIi8+CjxjaXJjbGUgY3g9IjU0Ny41IiBjeT0iNTEyLjUiIHI9IjExIiBmaWxsPSIjZmZlM2EzIiBzdHJva2U9IiM2YjU0NDAiIHN0cm9rZS13aWR0aD0iMS41Ii8+CjxjaXJjbGUgY3g9IjgyOC4wIiBjeT0iNTE1LjAiIHI9IjEzIiBmaWxsPSIjZmZlM2EzIiBzdHJva2U9IiM2YjU0NDAiIHN0cm9rZS13aWR0aD0iMS41Ii8+CjxyZWN0IHg9IjE4MC4wIiB5PSIyNTAuMCIgd2lkdGg9IjEyMC4wIiBoZWlnaHQ9IjgwLjAiIHJ4PSI2IiBmaWxsPSIjYzQ5YTZjIiBzdHJva2U9IiM2YjU0NDAiIHN0cm9rZS13aWR0aD0iMiIvPgo8dGV4dCB4PSIyMzkuOTk5OTk5OTk5OTk5OTciIHk9IjI4Ny4wIiBmb250LXNpemU9IjEyIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmaWxsPSIjM2IyZjI1Ij5kaW5pbmc8L3RleHQ+Cjx0ZXh0IHg9IjIzOS45OTk5OTk5OTk5OTk5NyIgeT0iMzAzLjAiIGZvbnQtc2l6ZT0iMTIiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZpbGw9IiMzYjJmMjUiPnRhYmxlPC90ZXh0Pgo8cmVjdCB4PSIxODguMCIgeT0iMjE1LjAiIHdpZHRoPSI0NC4wIiBoZWlnaHQ9IjM1LjAiIHJ4PSI2IiBmaWxsPSIjYTg3ZDUyIiBzdHJva2U9IiM2YjU0NDAiIHN0cm9rZS13aWR0aD0iMiIvPgo8cmVjdCB4PSIxODguMCIgeT0iMzMwLjAiIHdpZHRoPSI0NC4wIiBoZWlnaHQ9IjM1LjAiIHJ4PSI2IiBmaWxsPSIjYTg3ZDUyIiBzdHJva2U9IiM2YjU0NDAiIHN0cm9rZS13aWR0aD0iMiIvPgo8cmVjdCB4PSIyNDguMCIgeT0iMjE1LjAiIHdpZHRoPSI0NC4wIiBoZWlnaHQ9IjM1LjAiIHJ4PSI2IiBmaWxsPSIjYTg3ZDUyIiBzdHJva2U9IiM2YjU0NDAiIHN0cm9rZS13aWR0aD0iMiIvPgo8cmVjdCB4PSIyNDguMCIgeT0iMzMwLjAiIHdpZHRoPSI0NC4wIiBoZWlnaHQ9IjM1LjAiIHJ4PSI2IiBmaWxsPSIjYTg3ZDUyIiBzdHJva2U9IiM2YjU0NDAiIHN0cm9rZS13aWR0aD0iMiIvPgo8cmVjdCB4PSIyMTAuMCIgeT0iNTA5Ljk5OTk5OTk5OTk5OTk0IiB3aWR0aD0iMTAwLjAiIGhlaWdodD0iNDAuMCIgcng9IjYiIGZpbGw9IiNjNDlhNmMiIHN0cm9rZT0iIzZiNTQ0MCIgc3Ryb2tlLXdpZHRoPSIyIi8+Cjx0ZXh0IHg9IjI2MC4wIiB5PSI1MzUuMCIgZm9udC1zaXplPSIxMSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzNiMmYyNSI+c2hvZSBjYWJpbmV0PC90ZXh0Pgo8Y2lyY2xlIGN4PSI1MTUuMCIgY3k9IjExMC4wIiByPSIxNSIgZmlsbD0iIzdkOWI2YSIgc3Ryb2tlPSIjNGY2YTQwIiBzdHJva2Utd2lkdGg9IjIiLz4KPGNpcmNsZSBjeD0iMzM1LjAiIGN5PSI1MjAuMCIgcj0iMTUiIGZpbGw9IiM3ZDliNmEiIHN0cm9rZT0iIzRmNmE0MCIgc3Ryb2tlLXdpZHRoPSIyIi8+CjxjaXJjbGUgY3g9IjgyNS4wIiBjeT0iMTEyLjAiIHI9IjE1IiBmaWxsPSIjN2Q5YjZhIiBzdHJva2U9IiM0ZjZhNDAiIHN0cm9rZS13aWR0aD0iMiIvPgo8cmVjdCB4PSI1MyIgeT0iMjgzLjAiIHdpZHRoPSIxNCIgaGVpZ2h0PSIxNCIgZmlsbD0iIzhhNWEzYyIgdHJhbnNmb3JtPSJyb3RhdGUoNDUgNjAgMjkwLjApIi8+Cjx0ZXh0IHg9Ijc0IiB5PSIyOTQuMCIgZm9udC1zaXplPSIxMiIgdGV4dC1hbmNob3I9InN0YXJ0IiBmaWxsPSIjOGE1YTNjIiBmb250LXdlaWdodD0iNzAwIj53YWxsIGNsb2NrPC90ZXh0Pgo8cmVjdCB4PSI2ODMuMCIgeT0iNTQzLjAiIHdpZHRoPSIxNCIgaGVpZ2h0PSIxNCIgZmlsbD0iIzhhNWEzYyIgdHJhbnNmb3JtPSJyb3RhdGUoNDUgNjkwLjAgNTUwLjApIi8+Cjx0ZXh0IHg9IjY5MC4wIiB5PSI1MzguMCIgZm9udC1zaXplPSIxMiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzhhNWEzYyIgZm9udC13ZWlnaHQ9IjcwMCI+ZmFtaWx5IHBob3RvczwvdGV4dD4KPHJlY3QgeD0iNDMzLjAiIHk9IjYzIiB3aWR0aD0iMTQiIGhlaWdodD0iMTQiIGZpbGw9IiM4YTVhM2MiIHRyYW5zZm9ybT0icm90YXRlKDQ1IDQ0MC4wIDcwKSIvPgo8dGV4dCB4PSI0NDAuMCIgeT0iOTQiIGZvbnQtc2l6ZT0iMTIiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZpbGw9IiM4YTVhM2MiIGZvbnQtd2VpZ2h0PSI3MDAiPnNwbGl0IEFDIChoaWdoKTwvdGV4dD4KPHRleHQgeD0iMzMwLjAiIHk9IjE5MC4wIiBmb250LXNpemU9IjE1IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmaWxsPSIjOWE4NDY4IiBmb250LXN0eWxlPSJpdGFsaWMiPkRJTklORzwvdGV4dD4KPHRleHQgeD0iNTIwLjAiIHk9IjQ0MC4wIiBmb250LXNpemU9IjE1IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmaWxsPSIjOWE4NDY4IiBmb250LXN0eWxlPSJpdGFsaWMiPkxJVklORzwvdGV4dD4KPHRleHQgeD0iMTM1LjAiIHk9IjU3OC4wIiBmb250LXNpemU9IjEzIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmaWxsPSIjM2IyZjI1IiBmb250LXdlaWdodD0iNzAwIj5FTlRSQU5DRTwvdGV4dD4KPHRleHQgeD0iNTAiIHk9IjE3MC4wIiBmb250LXNpemU9IjEyIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmaWxsPSIjM2IyZjI1IiB0cmFuc2Zvcm09InJvdGF0ZSgtOTAgNDYgMTcwLjApIj50byBraXRjaGVuPC90ZXh0Pgo8dGV4dCB4PSI4NzguMCIgeT0iMjcwLjAiIGZvbnQtc2l6ZT0iMTIiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZpbGw9IiMzYjJmMjUiIHRyYW5zZm9ybT0icm90YXRlKDkwIDg3OC4wIDI3MC4wKSI+dG8gYmVkcm9vbXM8L3RleHQ+Cjx0ZXh0IHg9IjI0MC4wIiB5PSI2MCIgZm9udC1zaXplPSIxMiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzRmNzg5MCI+d2luZG93ICsgY3VydGFpbnM8L3RleHQ+Cjx0ZXh0IHg9IjY2MC4wIiB5PSI2MCIgZm9udC1zaXplPSIxMiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzRmNzg5MCI+d2luZG93ICsgY3VydGFpbnM8L3RleHQ+CjxwYXRoIGQ9Ik0gODE1LjAgMTQ1LjAgTCA3NTYuOTc3NTE1Nzk1ODY2MSAyNzIuNDEwMzI2NjA5NjYzMSBMIDY3Ni41MzIxNjkyMzkxNzkxIDEyNC4zNDQyNTM5NjE4NDc3NyBaIiBmaWxsPSIjYzAzOTJiIiBmaWxsLW9wYWNpdHk9IjAuMTMiIHN0cm9rZT0iI2MwMzkyYiIgc3Ryb2tlLXdpZHRoPSIxLjUiIHN0cm9rZS1kYXNoYXJyYXk9IjQgMyIvPgo8Y2lyY2xlIGN4PSI4MTUuMCIgY3k9IjE0NS4wIiByPSIxMyIgZmlsbD0iI2MwMzkyYiIvPgo8dGV4dCB4PSI4MTUuMCIgeT0iMTUwLjAiIGZvbnQtc2l6ZT0iMTQiIGZvbnQtd2VpZ2h0PSI3MDAiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZpbGw9IiNmZmYiPkE8L3RleHQ+CjxwYXRoIGQ9Ik0gMTQ1LjAgNDk1LjAgTCAxOTMuMTk2ODQ2MTcyMjk3MyAzNjMuNTU3NzU0MDU1MDgzNTQgTCAyODQuNjM1MjQ3NDkyNjAyNyA1MDUuMDk5Mzg4OTc1NTU2MzQgWiIgZmlsbD0iIzI0NTdhNiIgZmlsbC1vcGFjaXR5PSIwLjEzIiBzdHJva2U9IiMyNDU3YTYiIHN0cm9rZS13aWR0aD0iMS41IiBzdHJva2UtZGFzaGFycmF5PSI0IDMiLz4KPGNpcmNsZSBjeD0iMTQ1LjAiIGN5PSI0OTUuMCIgcj0iMTMiIGZpbGw9IiMyNDU3YTYiLz4KPHRleHQgeD0iMTQ1LjAiIHk9IjUwMC4wIiBmb250LXNpemU9IjE0IiBmb250LXdlaWdodD0iNzAwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmaWxsPSIjZmZmIj5CPC90ZXh0Pgo8cGF0aCBkPSJNIDY5MC4wIDE5MC4wIEwgNzc0LjI1NDEwMzI0MTI4NjggMzAxLjgwODk3MTQwNjYyMDk3IEwgNjA1Ljc0NTg5Njc1ODcxMzMgMzAxLjgwODk3MTQwNjYyMSBaIiBmaWxsPSIjN2EzZmEwIiBmaWxsLW9wYWNpdHk9IjAuMTMiIHN0cm9rZT0iIzdhM2ZhMCIgc3Ryb2tlLXdpZHRoPSIxLjUiIHN0cm9rZS1kYXNoYXJyYXk9IjQgMyIvPgo8Y2lyY2xlIGN4PSI2OTAuMCIgY3k9IjE5MC4wIiByPSIxMyIgZmlsbD0iIzdhM2ZhMCIvPgo8dGV4dCB4PSI2OTAuMCIgeT0iMTk1LjAiIGZvbnQtc2l6ZT0iMTQiIGZvbnQtd2VpZ2h0PSI3MDAiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZpbGw9IiNmZmYiPkM8L3RleHQ+CjxwYXRoIGQ9Ik0gNDM1LjAgMjkwLjAgTCAzMjMuMTkxMDI4NTkzMzc5IDM3NC4yNTQxMDMyNDEyODY3NyBMIDMyMy4xOTEwMjg1OTMzNzkgMjA1Ljc0NTg5Njc1ODcxMzMgWiIgZmlsbD0iIzFkN2E1YSIgZmlsbC1vcGFjaXR5PSIwLjEzIiBzdHJva2U9IiMxZDdhNWEiIHN0cm9rZS13aWR0aD0iMS41IiBzdHJva2UtZGFzaGFycmF5PSI0IDMiLz4KPGNpcmNsZSBjeD0iNDM1LjAiIGN5PSIyOTAuMCIgcj0iMTMiIGZpbGw9IiMxZDdhNWEiLz4KPHRleHQgeD0iNDM1LjAiIHk9IjI5NS4wIiBmb250LXNpemU9IjE0IiBmb250LXdlaWdodD0iNzAwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmaWxsPSIjZmZmIj5EPC90ZXh0Pgo8Y2lyY2xlIGN4PSI3MCIgY3k9IjYxMi4wIiByPSIxMCIgZmlsbD0iI2MwMzkyYiIvPjx0ZXh0IHg9IjcwIiB5PSI2MTcuMCIgZm9udC1zaXplPSIxMiIgZm9udC13ZWlnaHQ9IjcwMCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iI2ZmZiI+QTwvdGV4dD4KPHRleHQgeD0iODgiIHk9IjYxNy4wIiBmb250LXNpemU9IjE0IiBmaWxsPSIjM2IyZjI1Ij5NYXN0ZXIgd2lkZTogTkUgY29ybmVyIGxvb2tpbmcgU1c8L3RleHQ+CjxjaXJjbGUgY3g9IjQ5MCIgY3k9IjYxMi4wIiByPSIxMCIgZmlsbD0iIzI0NTdhNiIvPjx0ZXh0IHg9IjQ5MCIgeT0iNjE3LjAiIGZvbnQtc2l6ZT0iMTIiIGZvbnQtd2VpZ2h0PSI3MDAiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZpbGw9IiNmZmYiPkI8L3RleHQ+Cjx0ZXh0IHg9IjUwOCIgeT0iNjE3LjAiIGZvbnQtc2l6ZT0iMTQiIGZpbGw9IiMzYjJmMjUiPlJldmVyc2Ugd2lkZTogZnJvbSBlbnRyYW5jZSBsb29raW5nIE5FPC90ZXh0Pgo8Y2lyY2xlIGN4PSI3MCIgY3k9IjY0Mi4wIiByPSIxMCIgZmlsbD0iIzdhM2ZhMCIvPjx0ZXh0IHg9IjcwIiB5PSI2NDcuMCIgZm9udC1zaXplPSIxMiIgZm9udC13ZWlnaHQ9IjcwMCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iI2ZmZiI+QzwvdGV4dD4KPHRleHQgeD0iODgiIHk9IjY0Ny4wIiBmb250LXNpemU9IjE0IiBmaWxsPSIjM2IyZjI1Ij5Tb2ZhIGNvdmVyYWdlOiBsb29raW5nIFM8L3RleHQ+CjxjaXJjbGUgY3g9IjQ5MCIgY3k9IjY0Mi4wIiByPSIxMCIgZmlsbD0iIzFkN2E1YSIvPjx0ZXh0IHg9IjQ5MCIgeT0iNjQ3LjAiIGZvbnQtc2l6ZT0iMTIiIGZvbnQtd2VpZ2h0PSI3MDAiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZpbGw9IiNmZmYiPkQ8L3RleHQ+Cjx0ZXh0IHg9IjUwOCIgeT0iNjQ3LjAiIGZvbnQtc2l6ZT0iMTQiIGZpbGw9IiMzYjJmMjUiPkRpbmluZyBjb3ZlcmFnZTogbG9va2luZyBXPC90ZXh0Pgo8dGV4dCB4PSI4NjAuMCIgeT0iNjgyLjAiIGZvbnQtc2l6ZT0iMTIiIHRleHQtYW5jaG9yPSJlbmQiIGZpbGw9IiM5YTg0NjgiPk5vcnRoIGlzIHVwLiBSb29tIDguMCBtIMOXIDQuOCBtLiBDZWlsaW5nIDIuNyBtLjwvdGV4dD4KPC9zdmc+" alt="Floor plan of Faisal&#39;s apartment" /></p>
+<h2 id="1-room-layout-locked">1. Room layout (locked)</h2>
+<p>One open living-and-dining room, <strong>8.0 m × 4.8 m</strong>,
+ceiling 2.7 m. North is up on the plan.</p>
+<table>
+<thead>
+<tr class="header">
+<th>Wall</th>
+<th>What&#39;s on it</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><strong>North</strong></td>
+<td>Two windows with curtains: one over the dining area, one wide window
+in the living area. A white split AC unit mounted high between them</td>
+</tr>
+<tr class="even">
+<td><strong>South</strong></td>
+<td><strong>Entrance door</strong> (west end, opens inward), wooden shoe
+cabinet beside it, then the <strong>sofa</strong> against the wall in
+the living area with <strong>family photos</strong> above it</td>
+</tr>
+<tr class="odd">
+<td><strong>West</strong></td>
+<td>Opening to the kitchen (north end); <strong>wall clock</strong>
+above the dining area</td>
+</tr>
+<tr class="even">
+<td><strong>East</strong></td>
+<td>Opening to the hallway and bedrooms</td>
+</tr>
+</tbody>
+</table>
+<h2 id="2-locked-furniture-and-props">2. Locked furniture and props</h2>
+<table>
+<thead>
+<tr class="header">
+<th>Item</th>
+<th>Specification</th>
+<th>Position</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Walls</td>
+<td><strong>Warm cream</strong> (main walls), with the sofa wall in a
+slightly deeper <strong>warm beige</strong> feature tone. Matte finish,
+plain white ceiling</td>
+<td>All walls</td>
+</tr>
+<tr class="even">
+<td>Floor</td>
+<td>Large <strong>light cream-beige porcelain tiles</strong> (60 × 60
+cm), satin finish, thin light grout lines</td>
+<td>Whole room</td>
+</tr>
+<tr class="odd">
+<td>Sofa</td>
+<td>Three-seat sofa, <strong>warm oatmeal / light greige
+fabric</strong>, clean modern lines, wooden legs, two plain cream
+cushions and one soft terracotta cushion</td>
+<td>South wall, living area</td>
+</tr>
+<tr class="even">
+<td>Coffee table</td>
+<td>Simple rectangular <strong>light oak</strong> table, low, one lower
+shelf, with a small tray, a ceramic bowl and a few magazines</td>
+<td>In front of the sofa</td>
+</tr>
+<tr class="odd">
+<td>Side table and lamp</td>
+<td>Small round light-oak side table with a fabric-shade table lamp
+(warm light)</td>
+<td>West end of the sofa</td>
+</tr>
+<tr class="even">
+<td>Floor lamp</td>
+<td>Slim floor lamp with a linen shade (warm light)</td>
+<td>East end of the sofa</td>
+</tr>
+<tr class="odd">
+<td>Dining table</td>
+<td>Small <strong>light oak</strong> rectangular table (1.2 × 0.8 m),
+<strong>four chairs</strong> in the same wood with cream fabric seats. A
+simple runner and a small fruit bowl on top</td>
+<td>Dining area</td>
+</tr>
+<tr class="even">
+<td>Shoe cabinet</td>
+<td>Low light-oak shoe cabinet with a key bowl on top</td>
+<td>Beside the entrance</td>
+</tr>
+<tr class="odd">
+<td>Curtains</td>
+<td><strong>Two layers</strong>: sheer white voile against the glass,
+plus <strong>warm beige</strong> linen-look drapes on a slim dark metal
+rod, floor length</td>
+<td>Both north windows</td>
+</tr>
+<tr class="even">
+<td>Wall clock</td>
+<td>Simple round clock, light wood frame, white face, plain numerals,
+<strong>no brand</strong></td>
+<td>West wall, above the dining table</td>
+</tr>
+<tr class="odd">
+<td>Family photos</td>
+<td><strong>Three</strong> small light-wood frames in a row</td>
+<td>South wall, above the sofa</td>
+</tr>
+<tr class="even">
+<td>Plants</td>
+<td><strong>Three</strong>: a medium snake plant in a cream pot (living
+window corner, west), a small fiddle-leaf or rubber plant (living window
+corner, east), a small pothos in a cream pot on the floor beside the
+shoe cabinet</td>
+<td>See plan</td>
+</tr>
+<tr class="odd">
+<td>Split AC</td>
+<td>Plain white wall-mounted AC unit, no visible brand</td>
+<td>North wall, high, between the windows</td>
+</tr>
+<tr class="even">
+<td>Ceiling lights</td>
+<td>Flush round ceiling lights, warm white</td>
+<td>Centre of living and dining areas</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Not in the room (keep it that way):</strong> TV wall,
+chandelier, marble, gold or glass finishes, large art, bookshelves full
+of objects, clutter, brand names. If a scene needs a TV, add it once, on
+the east wall, and keep it in every later scene.</p>
+<h3 id="the-family-photographs">The family photographs</h3>
+<p>The three framed photos will be seen in the film, so they must show
+the real characters:</p>
+<ul>
+<li><strong>Before the character anchors exist:</strong> generate the
+frames with <strong>soft, unreadable images</strong> (out of focus or
+glare on the glass).</li>
+<li><strong>Once the anchors are approved:</strong> make three photos
+from them (Faisal and Amina&#39;s wedding, the two of them on a Kerala trip,
+and Amina&#39;s or Faisal&#39;s parents) and composite them into the frames. Use
+the same three photos in every scene.</li>
+</ul>
+<h2 id="3-lighting-states-locked">3. Lighting states (locked)</h2>
+<table>
+<thead>
+<tr class="header">
+<th>State</th>
+<th>Use</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><strong>Day</strong></td>
+<td>Morning to afternoon scenes</td>
+<td>Soft natural UAE daylight through the sheer curtains (drapes open),
+bright and slightly warm, gentle soft shadows across the floor. No harsh
+direct sun beams. Ceiling lights off</td>
+</tr>
+<tr class="even">
+<td><strong>Evening</strong></td>
+<td>Night and after-work scenes</td>
+<td>Drapes closed. Warm 2700K light from the table lamp, floor lamp and
+ceiling lights at low level. Pools of warm light around the sofa and
+dining table, soft shadows, cosy and calm</td>
+</tr>
+</tbody>
+</table>
+<h2 id="4-camera-setups-locked-see-the-plan">4. Camera setups (locked;
+see the plan)</h2>
+<table>
+<thead>
+<tr class="header">
+<th>Setup</th>
+<th>Position</th>
+<th>Looks toward</th>
+<th>Shows</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><strong>A: Master wide</strong></td>
+<td>North-east corner, near the living window</td>
+<td>South-west</td>
+<td>Sofa (foreground left), coffee table, entrance door, shoe cabinet,
+dining table and wall clock in the background. <strong>This is the
+location reference image</strong></td>
+</tr>
+<tr class="even">
+<td><strong>B: Reverse wide</strong></td>
+<td>Just inside the entrance</td>
+<td>North-east</td>
+<td>Dining table in the foreground, windows and curtains, sofa and
+coffee table</td>
+</tr>
+<tr class="odd">
+<td><strong>C: Sofa coverage</strong></td>
+<td>In front of the living window</td>
+<td>South</td>
+<td>Sofa, coffee table, family photos and both lamps</td>
+</tr>
+<tr class="even">
+<td><strong>D: Dining coverage</strong></td>
+<td>Centre of the room</td>
+<td>West</td>
+<td>Dining table and chairs, wall clock, kitchen opening</td>
+</tr>
+</tbody>
+</table>
+<p>Camera: 24mm, eye level (about 1.5 m), level horizon with straight
+verticals, 16:9.</p>
+<h2 id="5-generation-prompt-master-wide-setup-a">5. Generation prompt:
+master wide (setup A)</h2>
+<p><strong>Positive prompt</strong></p>
+<pre><code>Photorealistic cinematic interior location photograph, wide 24mm lens, eye-level camera, 16:9, empty room with no people.
+A modern, modest, comfortable middle-class apartment of a Malayali working professional in the UAE: one open living and dining room.
+Camera stands in the corner by the living-room window looking diagonally across the room.
+Foreground left: a three-seat sofa in warm oatmeal fabric with wooden legs against a warm beige feature wall, two plain cream cushions
+and one soft terracotta cushion, three small light-wood family photo frames in a row above it (photos soft and indistinct),
+a small round light-oak side table with a fabric-shade table lamp at one end and a slim linen floor lamp at the other.
+In front of the sofa a simple low rectangular light-oak coffee table with a lower shelf, a small tray and a ceramic bowl.
+Background: the apartment entrance door with a low light-oak shoe cabinet beside it with a key bowl on top and a small pothos in a cream pot on the floor next to it;
+a small light-oak dining table with four matching chairs with cream fabric seats, a simple runner and a fruit bowl,
+a simple round wooden wall clock with a white face on the cream wall above it, and an opening to the kitchen.
+Warm cream walls, plain white ceiling with flush round lights, large light cream-beige porcelain floor tiles with thin grout lines.
+Floor-length curtains: sheer white voile with warm beige linen drapes on a slim dark metal rod. A white wall-mounted split AC unit.
+A few indoor plants: a snake plant in a cream pot and a small rubber plant. Clean, tidy, lived-in, realistic everyday objects, no clutter.
+Soft natural daylight through the sheer curtains, gentle soft shadows, realistic ambient light.
+Colour palette: warm beige, cream, light wood, subtle brown. Professional production design, straight verticals,
+photorealistic 4K cinematic movie location photography.</code></pre>
+<p><strong>Negative prompt</strong></p>
+<pre><code>people, person, text, logo, brand name, watermark, signage, readable labels, luxury, mansion, villa, marble, gold, chandelier,
+glass staircase, high ceiling, huge windows with skyline view, clutter, mess, many decorations, gallery wall, large art,
+bookshelves, TV wall, dark walls, grey walls, coloured walls, wooden floor, carpet, patterned rug, patterned sofa, leather sofa,
+glass coffee table, round dining table, six chairs, neon, harsh sunlight, harsh shadows, fisheye distortion, tilted verticals,
+cartoon, illustration, 3d render, CGI look, oversaturated, blurry</code></pre>
+<p><strong>Settings:</strong> aspect ratio 16:9 (for example 3840×2160).
+Midjourney <code>--ar 16:9 --style raw --stylize 75</code>; Flux / SDXL
+with a photographic or architectural checkpoint.</p>
+<p><strong>Evening version:</strong> keep the same prompt but replace
+the lighting sentence with:</p>
+<pre><code>Evening: drapes closed, warm 2700K light from the table lamp, floor lamp and dimmed ceiling lights, pools of warm light
+around the sofa and dining table, soft shadows, cosy calm atmosphere, dark night outside.</code></pre>
+<h2 id="6-keeping-the-apartment-the-same-in-every-scene">6. Keeping the
+apartment the same in every scene</h2>
+<ol type="1">
+<li>Generate the <strong>master wide (setup A)</strong> first, in the
+Day state. Generate 8–12 options and pick one. <strong>This is the
+location anchor.</strong></li>
+<li>Make the <strong>Evening</strong> master by editing the approved Day
+master (change only the lighting and close the drapes), not by
+generating a new room.</li>
+<li>Generate setups <strong>B, C and D</strong> with the location anchor
+attached as an image reference, and check every item against the plan:
+same sofa, same table, same curtains, same clock, objects on the right
+walls.</li>
+<li>For the strongest consistency across many shots, build a simple
+<strong>3D blockout</strong> of the room from the plan (Blender, or any
+room planner), render rough views from each setup, and use them as
+<strong>depth or layout guidance</strong> (ControlNet depth / canny with
+Flux or SDXL, or as a structure reference in your tool). The geometry
+then can&#39;t drift between shots.</li>
+<li>For <strong>character scenes</strong>, composite or generate the
+characters into these approved plates, using their own anchors and
+sheets.</li>
+<li>For <strong>video</strong> (Kling, Runway, Veo and similar), start
+every clip from an approved still of this room. Don&#39;t describe the room
+from text alone.</li>
+</ol>
+<h2 id="7-continuity-checklist-check-every-apartment-shot">7. Continuity
+checklist (check every apartment shot)</h2>
+<ul class="task-list">
+<li><label><input type="checkbox"></input>Walls are warm cream, with the beige
+feature wall behind the sofa</label></li>
+<li><label><input type="checkbox"></input>Light cream-beige floor
+tiles</label></li>
+<li><label><input type="checkbox"></input>Oatmeal sofa against the south wall
+with the same three cushions (cream, cream, terracotta)</label></li>
+<li><label><input type="checkbox"></input>Light-oak coffee table, dining table
+and four chairs</label></li>
+<li><label><input type="checkbox"></input>Two-layer curtains (white sheer and
+beige drapes) on both windows</label></li>
+<li><label><input type="checkbox"></input>Wall clock above the dining table;
+three family photos above the sofa</label></li>
+<li><label><input type="checkbox"></input>Shoe cabinet beside the entrance;
+split AC between the windows</label></li>
+<li><label><input type="checkbox"></input>Three plants in the same
+places</label></li>
+<li><label><input type="checkbox"></input>Objects on the correct walls (shots
+are never mirrored)</label></li>
+<li><label><input type="checkbox"></input>Day or Evening lighting matches the
+scene</label></li>
+<li><label><input type="checkbox"></input>No people (for plates), no text, no
+logos, no clutter</label></li>
+</ul>
+<h1 id="spendslip-identity-lock-paste-at-the-top-of-every-shot-prompt">SpendSlip:
 Identity Lock (paste at the top of every shot prompt)</h1>
 <p>Attach the approved anchor images every time:</p>
 <ul>
@@ -2002,8 +2309,7 @@ every shot of one continuous professional film. Preserve exact facial identity: 
 beautify, age, slim, lighten or otherwise modify them. Keep identical face shape and facial proportions; eyes,
 nose, lips and eyebrows; skin tone; hairline and hairstyle; beard shape, length and density; body proportions;
 age and overall appearance. Change only the expression, body position, camera angle and clothing described below.</code></pre>
-<h2
-id="per-character-lines-add-one-for-each-character-in-the-shot">Per-character
+<h2 id="per-character-lines-add-one-for-each-character-in-the-shot">Per-character
 lines (add one for each character in the shot)</h2>
 <pre><code>FAISAL (reference image 1): 31-year-old Malayali man, medium-brown skin, oval face with defined jawline,
 short black hair with a subtle left side part, full neatly trimmed 8–10 mm black beard connected to the moustache,
@@ -2043,7 +2349,7 @@ merge</li>
 </ul>
 <h2 id="before-approving-any-shot">Before approving any shot</h2>
 <p>Compare each face <strong>side by side with its anchor</strong>, not
-from memory. Use the checklist in that character's reference sheet.
+from memory. Use the checklist in that character&#39;s reference sheet.
 Reject the shot if any face has drifted, even slightly. Small drift
 compounds across a film.</p>
 </body>
