@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="ml">
+<head>
+<meta charset="utf-8">
+<title>SpendSlip end card</title>
+<!-- 3840 x 2160 end card. The centre is left EMPTY for the official SpendSlip logo (added in the edit).
+     Add ?guides to the URL to show the logo-safe area as a dashed box (for layout only; never in the film). -->
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Malayalam:wght@500;600&family=Inter:wght@500;600&display=swap" rel="stylesheet">
+<style>
+  html,body{margin:0;width:3840px;height:2160px;overflow:hidden}
+  body{
+    background:
+      radial-gradient(ellipse 60% 55% at 50% 42%, rgba(46,92,160,0.38), rgba(46,92,160,0) 70%),
+      linear-gradient(180deg,#0c1e3d 0%,#0a1832 55%,#071126 100%);
+    color:#fff;position:relative;font-family:"Noto Sans Malayalam","Inter",sans-serif;
+  }
+  .logo{position:absolute;left:50%;top:640px;width:1400px;height:560px;transform:translateX(-50%);box-sizing:border-box}
+  .guides .logo{border:6px dashed rgba(255,255,255,0.45);border-radius:24px}
+  .guides .logo::after{content:"SpendSlip logo area (1400 × 560 px)";position:absolute;inset:0;display:flex;align-items:center;justify-content:center;
+    font:500 56px Inter,sans-serif;color:rgba(255,255,255,0.55)}
+  .ml{position:absolute;left:0;right:0;top:1330px;text-align:center;font-weight:600;font-size:118px;line-height:1.35;letter-spacing:0.5px}
+  .en{position:absolute;left:0;right:0;top:1560px;text-align:center;font:600 64px Inter,sans-serif;letter-spacing:10px;color:#9cc2ff}
+  .rule{position:absolute;left:50%;top:1525px;width:220px;height:4px;transform:translateX(-50%);background:#3f7de0;border-radius:2px}
+</style>
+</head>
+<body>
+  <div class="logo" aria-label="Logo placeholder"></div>
+  <div class="ml">ഓരോ ചെലവും അറിയൂ... സമ്പാദ്യം വളർത്തൂ!</div>
+  <div class="rule"></div>
+  <div class="en">TRACK EVERY EXPENSE. TAKE CONTROL.</div>
+  <script>if (location.search.includes('guides')) document.body.classList.add('guides');</script>
+</body>
+</html>

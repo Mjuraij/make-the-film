@@ -46,7 +46,8 @@ The three framed photos will be seen in the film, so they must show the real cha
 | State | Use | Description |
 |---|---|---|
 | **Day** | Morning to afternoon scenes | Soft natural UAE daylight through the sheer curtains (drapes open), bright and slightly warm, gentle soft shadows across the floor. No harsh direct sun beams. Ceiling lights off |
-| **Evening** | Night and after-work scenes | Drapes closed. Warm 2700K light from the table lamp, floor lamp and ceiling lights at low level. Pools of warm light around the sofa and dining table, soft shadows, cosy and calm |
+| **Evening** | Night and after-work scenes (full spec in `FAISAL_APARTMENT_NIGHT.md`) | Drapes closed, except a narrow gap at the living-room window showing soft city lights. Warm 2700K light from the table lamp, floor lamp and ceiling lights at low level. Pools of warm light around the sofa and dining table, soft shadows, cosy and calm |
+| **Golden hour** | Early evening, before the lamps (scenes 06 and 07) | Drapes open, sheers drawn. Low, warm golden evening glow through the sheers, strongest at the dining window behind the table, giving a soft warm backlight and rim on anyone seated there. Table lamp on low for fill; ceiling lights off |
 
 ## 4. Camera setups (locked; see the plan)
 | Setup | Position | Looks toward | Shows |
@@ -55,6 +56,8 @@ The three framed photos will be seen in the film, so they must show the real cha
 | **B: Reverse wide** | Just inside the entrance | North-east | Dining table in the foreground, windows and curtains, sofa and coffee table |
 | **C: Sofa coverage** | In front of the living window | South | Sofa, coffee table, family photos and both lamps |
 | **D: Dining coverage** | Centre of the room | West | Dining table and chairs, wall clock, kitchen opening |
+| **E: Sofa to window** | In front of the sofa, at seated height | North | Coffee table in the foreground, the living window and curtains beyond |
+| **F: Dining from the south** | Between the shoe cabinet and the dining table, at seated-to-standing height | North | The dining table with the north chairs facing camera, the dining window behind them (backlight), the AC and the living area at the edge of frame |
 
 Camera: 24mm, eye level (about 1.5 m), level horizon with straight verticals, 16:9.
 
