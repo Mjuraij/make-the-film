@@ -9,9 +9,24 @@ Shot-by-shot references for the scenes with characters. Each scene sheet uses th
 | **02 The parcel** | Around the 19th | Early evening | Living room (Evening light) | Faisal opens a delivered parcel and browses for more |
 | **03 Low balance** | 20th | Late night (about 23:40) | Living room (Night light) | Faisal checks his balance: confusion, then worry and disbelief |
 | **04 Amina notices** | 20th, moments later | Late night | Living room (Night light) | Amina sits beside him; he looks up from the phone toward her |
+| **04b At the supermarket** | Early the next month, weekend | Late morning | Supermarket (`locations/supermarket/SUPERMARKET.md`) | Faisal shops for groceries, relaxed and choosing carefully: the start of his new habit |
 | **05 Recording the groceries** | Early the next month, weekend afternoon | Afternoon | Dining area (Day light) | Faisal logs his grocery spend in SpendSlip: focused, then a small satisfied smile |
 | **06 The monthly summary** | End of the next month | Early evening | Dining area (Golden hour) | Faisal shows Amina the SpendSlip summary; they plan next month together |
 | **07 Ending** | Right after scene 06 | Early evening | Dining area (Golden hour) | A happy, playful moment; final shot on the phone; brand end card |
+
+## Photographic look (add to every prompt)
+The target is **real, candid lifestyle photography**, like a premium stock or commercial photo shoot: real camera, real light, real skin. Add this block to the end of every image and video prompt:
+
+```
+Candid lifestyle commercial photograph, shot on a full-frame camera with an 85mm f/1.8 lens, natural available light, shallow depth
+of field with soft creamy background bokeh, true-to-life colours, gentle contrast, natural skin texture with pores and fine detail,
+realistic fabric texture, sharp focus on the eyes, subject naturally mid-moment (not posing for the camera), authentic everyday
+atmosphere, premium advertising photography, photorealistic, 4K.
+```
+
+**Avoid (add to every negative prompt):** `illustration, cartoon, 3d render, CGI, plastic skin, airbrushed, over-smoothed, oversaturated, HDR look, studio-posed, stiff pose, stock-photo smile at camera, uncanny`
+
+**Reference images:** a real photo you like (such as a stock image) is fine as a **style reference** for light, colour and depth of field. Don't use a stock photo's **person** as Faisal or the photo itself in the film unless it's licensed for that use. Faisal's face always comes from his own anchor.
 
 ## Rules for every scene
 1. **Start from the approved empty location plate** for the same camera setup and lighting state (day, evening or night). Don't generate the room again.

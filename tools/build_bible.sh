@@ -23,6 +23,7 @@ SHEETS=(
   locations/office-cafeteria/OFFICE_CAFETERIA.md
   locations/restaurant/RESTAURANT.md
   locations/petrol-station/PETROL_STATION.md
+  locations/supermarket/SUPERMARKET.md
   scenes/README.md
   scenes/01_SALARY_MORNING.md
   scenes/01_SALARY_MORNING_VIDEO.md
