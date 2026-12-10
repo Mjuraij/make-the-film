@@ -183,7 +183,7 @@
 <header id="title-block-header">
 <h1 class="title">SpendSlip Character Bible</h1>
 </header>
-<nav><a href="#faisal-permanent-character-identity-reference">Faisal</a><a href="#faisal-expression-reference-sheet-3--2">Faisal expressions</a><a href="#amina-permanent-character-identity-reference">Amina</a><a href="#amina-expression-reference-sheet-3--2">Amina expressions</a><a href="#faisals-friend-permanent-character-identity-reference">Faisal's Friend</a><a href="#spendslip-identity-lock-paste-at-the-top-of-every-shot-prompt">Identity Lock</a></nav>
+<nav><a href="#faisal-permanent-character-identity-reference">Faisal</a><a href="#faisal-expression-reference-sheet-3--2">Faisal expressions</a><a href="#amina-permanent-character-identity-reference">Amina</a><a href="#amina-expression-reference-sheet-3--2">Amina expressions</a><a href="#faisals-friend-permanent-character-identity-reference">Faisal's Friend</a><a href="#faisals-friend-expression-reference-sheet-3--2">Friend expressions</a><a href="#spendslip-identity-lock-paste-at-the-top-of-every-shot-prompt">Identity Lock</a></nav>
 
 <h1 id="faisal-permanent-character-identity-reference">FAISAL: Permanent
 Character Identity Reference</h1>
@@ -989,6 +989,134 @@ friendly</label></li>
 <li><label><input type="checkbox" />In shots with Faisal, the two are
 instantly distinguishable</label></li>
 </ul>
+<h1 id="faisals-friend-expression-reference-sheet-3--2">FAISAL'S FRIEND:
+Expression Reference Sheet (3 × 2)</h1>
+<p><strong>Identity source:</strong> the Friend's approved anchor
+portrait (<code>friend_anchor</code>). Every panel is an edit of that
+one face, never a new generation. <strong>Wardrobe locked for this
+sheet:</strong> light grey formal office shirt, long sleeves, top button
+open, no tie, no logos.</p>
+<h2 id="how-to-make-it-without-the-face-drifting-2">How to make it
+without the face drifting</h2>
+<p>Don't generate all six in one image. Models drift when they draw six
+faces at once, and the faces stop matching. Instead:</p>
+<ol type="1">
+<li>Start every panel from <strong>the same anchor image</strong>.</li>
+<li>Change <strong>only what the panel asks for</strong>, one panel at a
+time:
+<ul>
+<li><strong>ChatGPT / Gemini image editing:</strong> upload the anchor
+and paste the panel's edit prompt below.</li>
+<li><strong>Midjourney:</strong>
+<code>--cref &lt;anchor URL&gt; --cw 100 --ar 4:5 --style raw</code>, or
+use Vary (Region) on the face only.</li>
+<li><strong>Flux / SDXL:</strong> img2img from the anchor at low denoise
+(0.35–0.5; up to about 0.6 for panel 5, which adds a hand and phone)
+plus InstantID / PuLID on the anchor.</li>
+</ul></li>
+<li>Check each result side by side with the anchor <strong>and with
+Faisal's anchor</strong> (section "Approve each panel"). Regenerate any
+panel that drifts.</li>
+<li>Assemble the six approved panels with
+<code>characters/tools/make_grid.py</code>.</li>
+</ol>
+<h2 id="shared-lock-paste-before-every-panel-prompt-2">Shared lock
+(paste before every panel prompt)</h2>
+<pre><code>Edit the attached photograph of Faisal&#39;s friend. Keep him exactly the same person: identical slightly broad oval face
+with fuller cheeks and rounded jaw, same eyes, nose, lips and eyebrows, same medium-brown skin tone, same short black
+hair brushed up and slightly back with no side part and the same hairline, same short 3–5 mm well-maintained black
+beard and moustache with the same density and cheek lines, same light grey formal long-sleeve office shirt with the
+top button open, no tie, no logos, same head-and-shoulders framing, same neutral grey studio background, same soft
+cinematic lighting, photorealistic skin texture. Change ONLY the following:</code></pre>
+<h2 id="panel-prompts-2">Panel prompts</h2>
+<table>
+<thead>
+<tr class="header">
+<th>#</th>
+<th>Expression</th>
+<th>Edit prompt (after the shared lock)</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>1</td>
+<td><strong>Normal</strong></td>
+<td><code>A relaxed neutral expression, lips closed, calm eyes looking into the camera, eyebrows at rest.</code></td>
+</tr>
+<tr class="even">
+<td>2</td>
+<td><strong>Friendly</strong></td>
+<td><code>A genuine natural closed-mouth smile, warm eyes looking into the camera. Welcoming, like greeting a colleague.</code></td>
+</tr>
+<tr class="odd">
+<td>3</td>
+<td><strong>Talking</strong></td>
+<td><code>Caught mid-sentence: mouth slightly open as if naturally speaking, lips forming a word, eyes engaged with the listener, eyebrows lightly animated.</code></td>
+</tr>
+<tr class="even">
+<td>4</td>
+<td><strong>Explaining</strong></td>
+<td><code>A confident expression with eyebrows slightly raised, eyes direct and assured, mouth closed or just parting. Making a clear point.</code></td>
+</tr>
+<tr class="odd">
+<td>5</td>
+<td><strong>Showing phone</strong></td>
+<td><code>He holds a smartphone up at chest height in one hand, screen angled toward the camera, and looks down toward the phone with a helpful smile. The phone screen is plain dark or softly glowing with no readable text, icons or interface. Keep the head-and-shoulders framing; the hand and phone enter at the bottom of the frame.</code></td>
+</tr>
+<tr class="even">
+<td>6</td>
+<td><strong>Happy</strong></td>
+<td><code>A warm, genuine broad smile with teeth showing, smile lines at the eyes, cheeks lifted. Delighted.</code></td>
+</tr>
+</tbody>
+</table>
+<p><strong>Negative prompt (every panel):</strong></p>
+<pre><code>different person, altered face, new face, Faisal&#39;s face, long beard, full thick beard, side part, beautified,
+airbrushed, skin whitening, younger, older, different hairstyle, different shirt, tie, blazer, logo, text, label,
+watermark, readable phone screen, app interface, brand logo on phone, extra fingers, deformed hand, exaggerated
+expression, tilted head, different background, different lighting, mirrored image</code></pre>
+<h3 id="notes-on-the-harder-panels">Notes on the harder panels</h3>
+<ul>
+<li><strong>Panel 5 (Showing phone):</strong> keep the phone screen
+<strong>blank or with no readable content</strong>. The SpendSlip app
+screen should be composited in post from the real UI. A generated screen
+will show invented text and a fake interface, and that can't be used in
+an ad. Hands are where generators fail most, so check the fingers.</li>
+<li><strong>Panels 2 and 6:</strong> Friendly is a closed-mouth greeting
+smile; Happy is a broader smile with teeth. If they look alike side by
+side, push Happy further.</li>
+<li><strong>Panel 3 (Talking):</strong> a still of speech can look odd.
+Generate several and pick the one where his mouth looks like a real
+word, not a gape.</li>
+</ul>
+<h2 id="approve-each-panel-2">Approve each panel</h2>
+<p>Compare it with <strong>his</strong> anchor and with
+<strong>Faisal's</strong> anchor, side by side:</p>
+<ul class="task-list">
+<li><label><input type="checkbox" />Same face shape (broad oval, fuller
+cheeks), eyes, nose and eyebrows (expression aside)</label></li>
+<li><label><input type="checkbox" />Same skin tone, with no
+lightening</label></li>
+<li><label><input type="checkbox" />Beard short (3–5 mm), clearly
+shorter than Faisal's</label></li>
+<li><label><input type="checkbox" />Hair brushed up, with no side part
+and the same hairline</label></li>
+<li><label><input type="checkbox" />Same light grey shirt, grey
+background and light direction</label></li>
+<li><label><input type="checkbox" />Clearly a different person from
+Faisal</label></li>
+<li><label><input type="checkbox" />Panel 5: five natural fingers and no
+readable phone screen</label></li>
+<li><label><input type="checkbox" />Not mirrored</label></li>
+</ul>
+<h2 id="assembling-the-grid-2">Assembling the grid</h2>
+<p>Name the approved files <code>1_normal.png</code>,
+<code>2_friendly.png</code>, <code>3_talking.png</code>,
+<code>4_explaining.png</code>, <code>5_showing_phone.png</code>,
+<code>6_happy.png</code> in one folder, then run:</p>
+<pre><code>python3 characters/tools/make_grid.py &lt;folder&gt; friend_expressions.png</code></pre>
+<p>Panels 1–3 go on the top row and 4–6 on the bottom row, each cropped
+to the same 4:5 size, with even grey gutters and no text.</p>
 <h1
 id="spendslip-identity-lock-paste-at-the-top-of-every-shot-prompt">SpendSlip:
 Identity Lock (paste at the top of every shot prompt)</h1>
