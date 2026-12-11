@@ -87,7 +87,7 @@ env = np.abs(vo); win = int(0.05 * SR)
 env = np.convolve(env, np.ones(win) / win, "same")
 speaking = (env > 0.01).astype(float)
 k = int(0.35 * SR); speaking = np.convolve(speaking, np.ones(k) / k, "same"); speaking = np.clip(speaking * 1.5, 0, 1)
-mus *= (1 - 0.55 * speaking)[:, None]
+mus *= (1 - 0.6 * speaking)[:, None]
 
 # UI cues: whoosh at every transition, soft pop on each bullet
 for s in TL[1:]:
@@ -102,11 +102,11 @@ for s in TL:
         f = 900 + 500 * np.exp(-tt * 40); pop = np.sin(2 * np.pi * np.cumsum(f) / SR) * np.exp(-tt * 35)
         add(sfx, t0, pop, 0.2, 0.10)
 
-mix = mus * 0.8 + sfx + vo[:, None] * 1.0
+mix = mus * 0.4 + sfx * 0.7 + vo[:, None] * 1.0
 mix *= 0.89 / np.max(np.abs(mix))
 sf.write("build/mix.wav", mix.astype(np.float32), SR, subtype="FLOAT")
 print("mix", mix.shape[0] / SR, "s")
 sp = speaking > 0.9
 db = lambda x: 20 * np.log10(np.sqrt(np.mean(x ** 2)) + 1e-12)
-print("voice rms dB (speaking):", round(db(vo[sp]), 1), " music+sfx under voice:", round(db((mus * 0.8 + sfx)[sp].mean(1)), 1),
-      " music in gaps:", round(db((mus * 0.8 + sfx)[~sp].mean(1)), 1))
+print("voice rms dB (speaking):", round(db(vo[sp]), 1), " music+sfx under voice:", round(db((mus * 0.4 + sfx * 0.7)[sp].mean(1)), 1),
+      " music in gaps:", round(db((mus * 0.4 + sfx * 0.7)[~sp].mean(1)), 1))
